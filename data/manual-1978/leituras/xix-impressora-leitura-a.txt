@@ -1,0 +1,1807 @@
+# DR-70 manual (1978), chapter XIX "PRINTER": transcription
+
+Source: scanned PDF with no text layer. Page images are at 935 x 1209 px. Every printout was re-read from 400 dpi renders (`pdftoppm -r 400 -gray`) and cropped/zoomed where needed.
+Scope: chapter XIX = **PDF pages 234-298** (printed XIX-01 to XIX-65, consecutive, no gaps). PDF 233 is "XVIII-04" (previous chapter). PDF 299 has no page label and is blank apart from binder-tab/punch-hole artefacts; it is not counted in the chapter.
+
+Transcriber: one pass, mechanical reading only. Nothing was computed, corrected or completed from astronomical knowledge. When a value could not be read with confidence it is marked `?` in place and listed in section 5.
+
+## 0. Conventions and legend
+
+- `[KEY]` = a keyboard key shown as a box in the manual. The manual's shift-state wording ("(shift normal)", "(shift lighted)") is copied as printed. On p. XIX-35 the manual says: "(Note: [○] in key sequences means "shift normal"; [◆] means "shift lighted")".
+- Zodiac glyphs: `<ARI> <TAU> <GEM> <CAN> <LEO> <VIR> <LIB> <SCO> <SAG> <CAP> <AQU> <PIS>`.
+- Body glyphs (printer and typeset):
+  - `<SUN>`, `<MOO>`, `<MER>`, `<VEN>`, `<MAR>`, `<JUP>`, `<SAT>`, `<URA>`, `<NEP>`, `<PLU>`: the planet glyphs.
+  - `<NNODE>`: the club-shaped node glyph. The manual typesets it as ☊ and calls it North Node (pp. XIX-06, XIX-14, XIX-15). It is the 11th column of every matrix.
+  - `<SNODE>`: the inverted node glyph. It is never named in the chapter. The label is inferred because it appears as a separate body opposite `<NNODE>` in the chart lists.
+  - `<POF>`: the circle-with-X glyph (⊗). The manual typesets it in the CHART definition (pp. XIX-06, XIX-14) together with the two node glyphs.
+  - `<SNODE?>`: the glyph is too blurred to be sure (see section 5).
+- Aspect glyphs, numbered as on p. XIX-27:
+  - `<CNJ>` = 01 (☌, "conjunctions" per p. XIX-27)
+  - `<OPP>` = 02 (☍)
+  - `<SQR>` = 03 (□)
+  - `<TRI>` = 04 (△; read "trine" on p. XIX-26)
+  - `<SXT>` = 05 (✱; read "sextile" on p. XIX-28)
+  - `<Q>` = 06 (Q)
+  - `<SEP>` = 07 ($ with vertical bar; read "septile" on p. XIX-28)
+  - `<A08>` = 08 (⊼)
+  - `<A09>` = 09 (⊻)
+  - `<SSQ>` = 10 (∠; read "semisquare" on p. XIX-29)
+  - `<SQQ>` = 11 (a square with a stem; "sesquiquadrates" per p. XIX-27)
+  - The chapter gives no names for 06, 08 and 09, so they keep their numbers. `<SQQ?>` means that at reproduction size the glyph cannot be told apart from `<Q>` with certainty.
+- `°` stands for the printer's degree character. In the facsimiles this is a small raised square-dot glyph, close to a `"` at low resolution. `'` and `"` are printed as minute and second ticks.
+- Retrograde and station suffixes: the printer prints a small (reduced-height) `R` or `D`. A raised `+` or `†` (dagger) follows when present. They are transcribed as `R`, `R+`, `R†`, `D+`, `D†`.
+- Zero: the printer uses a slashed/dotted zero that looks like `0`/`8`/`Ø`. It is transcribed as `0` unless an `8` is clearly closed. The doubtful cases are listed in section 5.
+- Layout:
+  - Single-line printouts (headers, position tables) keep the relative column alignment seen on the page. The exact number of spaces is estimated from the 400 dpi crops and can be off by about ±1.
+  - Matrices are re-rendered on a fixed grid. Each cell has three printed lines: for SCAN/A ORB the lines are orb degrees / aspect glyph / orb minutes; for ASP they are hundreds digit / degrees / minutes; for MDPT/PART they are degrees / sign / minutes. The grid keeps the printer's `:` group separators before the SUN, VEN, SAT and PLU columns. The dotted rules are simplified to a single `....` line, and character positions inside a cell are normalised (right-aligned).
+  - Box charts are re-rendered schematically: content and position (which box) are exact; dotted borders are drawn with `.`, `:` and `-`.
+- "Facsimile" means a photographic or halftone reproduction of real dot-matrix paper tape. "Typeset" means the item was set in the manual's own typewriter or typeset font.
+
+## 1. Page table
+
+| pdf_page | printed_page | content |
+|---|---|---|
+| 234 | XIX-01 | Chapter title "XIX. PRINTER", prefatory note, contents: A Setting up (02), B Example (06), C CHART function (14), D TABLE function (24), E PRINT function (37), F LIST function (41) |
+| 235 | XIX-02 | I. Setting up; A. Install paper (3 7/8" adding-machine tape); printer diagram |
+| 236 | XIX-03 | Threading paper; B. Attach cord; C. Pre-test printer |
+| 237 | XIX-04 | D. Interface printer with DR-70 (blue interface belt); diagram |
+| 238 | XIX-05 | Printer maintenance (metal rod, drive cylinder) |
+| 239 | XIX-06 | B. Example: definitions of CHART/TABLE/PRINT/LIST; Alan Leo example; steps one-two ([CHART] [ENTER]) |
+| 240 | XIX-07 | Facsimile natal header with labelled tokens + natal box chart of Alan Leo (blocks 1-2) |
+| 241 | XIX-08 | How to read the square chart (house diagram, succedent houses on corners); Step three: aspects via SCAN, key sequence |
+| 242 | XIX-09 | Facsimile SCAN aspect table, natal (block 3) |
+| 243 | XIX-10 | Step four: secondary progressions; SEC chart (not reproduced); 1° SEC-to-NATAL SCAN table (block 4) |
+| 244 | XIX-11 | Step five: transits; C2-to-C1 SCAN table 1° (block 5) |
+| 245 | XIX-12 | Transits to progressed planets, SCAN table (block 6) |
+| 246 | XIX-13 | Transiting positions table (block 7); "Leave your computer running" |
+| 247 | XIX-14 | C. CHART function: definition, sorting of planets by house, cold-start values |
+| 248 | XIX-15 | Reduced copy of natal header+chart with labels (block 8); house diagram; explanation of dagger and plus |
+| 249 | XIX-16 | Reminding yourself of notation ([C1][NATAL][VEN][ENTER]); summary box of † and +; SEC chart facsimile (block 9) |
+| 250 | XIX-17 | Explanation of SEC header, DR DT; D+ / D† notes; SUN ARC header (block 10) |
+| 251 | XIX-18 | SUN ARC chart (block 11); printing any derived chart; exception: no chart of primary directions; TERT sequence |
+| 252 | XIX-19 | Tertiary header+chart (block 12) |
+| 253 | XIX-20 | Lunar return header+chart (block 13); solar return header+chart (block 14) |
+| 254 | XIX-21 | General procedure for printing charts (steps 1-4), RECL warning |
+| 255 | XIX-22 | Step 5) [CHART] [ENTER]; rest of page blank |
+| 256 | XIX-23 | Full listing of printer notation for the CHART function (typeset table) |
+| 257 | XIX-24 | "B. TABLE FUNCTION" (sic); 1. Tabling positions; natal positions table (block 15) |
+| 258 | XIX-25 | Placidus cusp table H01-H12 (block 16); summary "To TABLE positions" |
+| 259 | XIX-26 | 2. Tabling aspects, a. SCAN; reduced copy of block 3 (block 17); explanation of header tokens |
+| 260 | XIX-27 | SCAN operands; ORB line terms; aspect list 01-11; selective search note; how to read the table |
+| 261 | XIX-28 | Reading continued; reduced copy of block 4 (block 18); septile reading |
+| 262 | XIX-29 | Readings of tables 3 and 4 (semisquare); b. ASP key; ASP table (block 19) |
+| 263 | XIX-30 | Explanation of ASP degree-minute 3-part cells; c. A ORB intro |
+| 264 | XIX-31 | A ORB result (block 20); "never uses the degree-minute format"; summary "To TABLE aspects" |
+| 265 | XIX-32 | 3. Tabling midpoints; natal midpoint table (block 21); first/second operand note |
+| 266 | XIX-33 | Midpoint reading; two-chart midpoint example and table (block 22) |
+| 267 | XIX-34 | Summary "To TABLE midpoints" |
+| 268 | XIX-35 | 4. Tabling Arabian parts; natal parts table (block 23) |
+| 269 | XIX-36 | How to read the parts table; summary "To TABLE Arabian Parts" |
+| 270 | XIX-37 | "C. PRINT Function" (sic); what PRINT prints; 1) harmonics, general formula; Alan Leo date entry |
+| 271 | XIX-38 | Harmonics continued; typeset printed lines (block 46); 2) primary directions intro |
+| 272 | XIX-39 | PRIM header facsimile (block 24); typeset printed lines (block 47); 3) arithmetic with [10B] key |
+| 273 | XIX-40 | 4) Hard copy of experimental sequences; 5) isolated factors (AYAN lines, block 48); summary of PRINT |
+| 274 | XIX-41 | "D. LIST FUNCTION" (sic); definition; Example 1 steps one-three |
+| 275 | XIX-42 | Example 1 steps four-six (*-series #33, #12); typeset LIST header illustration (block 49) |
+| 276 | XIX-43 | LIST facsimiles: Sun position, header, Sun position (block 25); Example 2 begins |
+| 277 | XIX-44 | Example 2 continued; LIST Moon header and position (block 26) |
+| 278 | XIX-45 | Example 2 end; 1.b listing cusps, Example 3 (4-minute interval via [10B]) |
+| 279 | XIX-46 | Example 3 continued; LIST H01 header and value (block 27) |
+| 280 | XIX-47 | Summary "To LIST single positions" |
+| 281 | XIX-48 | 2.a full ephemerides, Example 4; two position tables (blocks 28, 29) |
+| 282 | XIX-49 | 2.b listing tables of aspects, Example 5 (SCAN, 2° orb); first LIST header (block 30) |
+| 283 | XIX-50 | First transit SCAN table, 8.1.1895 (block 31) |
+| 284 | XIX-51 | Second header and SCAN table, 8.2.1895 (block 32) |
+| 285 | XIX-52 | 2) A ORB, Example 6 (45-minute interval via [10B], orb 30') |
+| 286 | XIX-53 | Two A ORB list outputs (blocks 33, 34) |
+| 287 | XIX-54 | A ORB discussion; 3) ASP key list; two ASP tables (blocks 35, 36) |
+| 288 | XIX-55 | Summary of 2b - Listing Tables of Aspects |
+| 289 | XIX-56 | 2c. Listing tables of midpoints, Example 7; table 8.01.1895 (block 37) |
+| 290 | XIX-57 | Table 8.02.1895 (block 38) |
+| 291 | XIX-58 | 2d. Listing tables of Arabian parts, Example 8 (SEC, 40 listings) |
+| 292 | XIX-59 | First SEC-to-natal parts table (block 39); reading; Example 8a begins (*-series #30) |
+| 293 | XIX-60 | *-series #30 box; natal-to-SEC parts table (block 40) |
+| 294 | XIX-61 | Reading of block 40; IMPORTANT note on *-series 30 |
+| 295 | XIX-62 | Listing charts: business-opening example (Hyde Park, MA), steps one-five |
+| 296 | XIX-63 | Listed charts 3.21.1979 and 3.22.1979 (blocks 41, 42) |
+| 297 | XIX-64 | Listed charts 3.28.1979 and 4.03.1979 (blocks 43, 44) |
+| 298 | XIX-65 | Listed chart 4.16.1979 (block 45); closing sentence |
+
+## 2. Printout blocks
+
+The input data used throughout the example section is stated on p. XIX-24 (and repeated on pp. XIX-49 and XIX-06): "Alan Leo's natal chart (8.7.1860), time (5.51.35), latitude (51.29.30) and longitude (0.0.30) should be in C1 on your DR-70. (We are in a Tropical zodiac, with P LON as a coordinate)". The direction of the longitude (W) appears only in the printed header.
+
+### Block 1: natal CHART header (Alan Leo)
+- pdf_page 240, printed XIX-07. Facsimile.
+- Keys (pp. XIX-06, 07): "Step one: Enter Alan Leo's natal information as shown in section VI, steps 1-4", then "(shift lighted) [CHART] [ENTER]". "In 7-10 seconds, DR-70 will print out a header for a natal chart cast in a tropical zodiac".
+- Input: Alan Leo, 8.7.1860, 5.51.35 GMT, 51°29'30"N, 0°00'30"W (as printed). House system: Placidus (header).
+- Callout labels printed beside the facsimile: CHART NUMBER -> `C1`; CHART TYPE -> `NATAL`; ZODIAC TYPE -> `TROP`; COORDINATE -> `P.LONG`; HOUSE SYSTEM -> `PLAC`; SUN POSITION -> `14<LEO>52 45`.
+
+```
+C1 NATAL TROP P.LONG PLAC
+DATE   8.7.1860 GMT     5.51.35
+LAT   51°29'30"N  LONG    0°00'30"W
+14<LEO>52 45
+```
+
+### Block 2: natal box chart (Alan Leo)
+- pdf_page 240, printed XIX-07. Facsimile. It follows block 1: "The printer will be inactive for about one minute while DR-70 calculates and sorts the natal chart. Then the chart will be printed out in one step as it appears below".
+- Callouts: "CUSP, HSE 10" -> `16<TAU>20`; "CUSP, HSE 1" -> `27<LEO>36`. Same input as block 1.
+- House arrangement per p. XIX-08: top row 11 10 9 8; left column 12, 1; right column 7, 6; bottom row 2 3 4 5.
+
+```
+.------------25<GEM>15--------16<TAU>20--------12<ARI>46-----------.
+:<VEN>18<CAN>21R+ :<URA>11<GEM>20  :<MOO>15<ARI>20  :<NEP>29<PIS>04R  :
+:                 :                :<POF>28<ARI>03  :                 :
+:                 :                :<PLU>09<TAU>29R†:                 :
+30<CAN>00---------+----------------+----------------+--------17<PIS>07
+:<SNODE>01<LEO>58R:                                 :                 :
+:<JUP>08<LEO>26   :                                 :                 :
+:<SUN>14<LEO>52   :                                 :                 :
+:<MER>20<LEO>11R  :                                 :                 :
+27<LEO>36---------:                                 :---------27<AQU>36
+:<SAT>27<LEO>36   :                                 :<NNODE>01<AQU>58R:
+17<VIR>07---------+----------------+----------------+--------30<CAP>00
+:                 :                :                :<MAR>20<CAP>10R  :
+'------------12<LIB>46--------16<SCO>20--------25<SAG>15-----------'
+```
+Notes: cusp values sit on the box borders at the junctions. On the top border the centre value 16<TAU>20 is labelled "CUSP, HSE 10", with 25<GEM>15 to its left and 12<ARI>46 to its right. The chart prints no house labels; the order comes from pp. XIX-08 and XIX-15.
+
+### Block 3: SCAN aspect table, natal (Alan Leo)
+- pdf_page 242, printed XIX-09. Facsimile.
+- Keys (p. XIX-08): "(shift normal) [TABLE] only", then "(shift lighted) [<SUN>] [SCAN] [<MOO>] [ENTER]". "DR-70 will print first a header, and then the table of aspects that appears below". Orb: cold-start 10° (p. XIX-27).
+- Same input as block 1.
+
+```
+C1 NATAL TROP P.LONG PLAC 10B
+ <SUN> SCAN <MOO>
+
+ORB      10°00'     10.01     11.11
+```
+```
+        : <SUN>  <MOO>  <MER>: <VEN>  <MAR>  <JUP>: <SAT>  <URA>  <NEP>: <PLU> <NNODE>
+        ..............................................................................
+        :            0      5:     3      5      6:            3      0:     5
+<SUN>   :        <TRI>  <CNJ>: <A09>  <A08>  <CNJ>:        <SXT>  <SQQ>: <SQR>
+        :           28     18:    28     18     27:           33     49:    24
+        ..............................................................................
+        :                   4:     3      4      6:     2      4       :     5      1
+<MOO>   :               <TRI>: <SQR>  <SQR>  <TRI>: <SQQ>  <SXT>       : <A09>    <Q>
+        :                  51:    00     50     55:    45     01       :    51     22
+        ..............................................................................
+        :                    :     1      0       :     7      8      8:
+<MER>   :                    : <A09>  <A08>       : <CNJ>  <SXT>  <A08>:
+        :                    :    50     01       :    25     51     53:
+        ..............................................................................
+        :                    :            1      9:     9      7       :     8
+<VEN>   :                    :        <OPP>  <A09>: <A09>  <A09>       : <SXT>
+        :                    :           50     55:    15     01       :    52
+        ..............................................................................
+        :                    :                    :     7      8      8:
+<MAR>   :                    :                    : <A08>  <A08>  <SXT>:
+        :                    :                    :    25     51     53:
+        ..............................................................................
+        :                    :                    :            2      9:     1      6
+<JUP>   :                    :                    :        <SXT>  <TRI>: <SQR>  <OPP>
+        :                    :                    :           54     22:    03     27
+        ..............................................................................
+        :                    :                    :            4      1:            4
+<SAT>   :                    :                    :          <Q>  <A08>:        <A08>
+        :                    :                    :           16     28:           22
+        ..............................................................................
+        :                    :                    :                   0:     1      9
+<URA>   :                    :                    :                 <Q>: <A09>  <TRI>
+        :                    :                    :                  16:    51     22
+        ..............................................................................
+        :                    :                    :                    :     4      2
+<NEP>   :                    :                    :                    : <SSQ>  <SXT>
+        :                    :                    :                    :    35     54
+        ..............................................................................
+        :                    :                    :                    :            7
+<PLU>   :                    :                    :                    :        <SQR>
+        :                    :                    :                    :           31
+        ..............................................................................
+        :                    :                    :                    :
+<NNODE> :                    :                    :                    :
+        :                    :                    :                    :
+        ..............................................................................
+        : <SUN>  <MOO>  <MER>: <VEN>  <MAR>  <JUP>: <SAT>  <URA>  <NEP>: <PLU> <NNODE>
+```
+
+### Block 4: SEC-to-NATAL SCAN, 1° orb
+- pdf_page 243, printed XIX-10. Facsimile (reduced).
+- Keys: "First, select SECondary as the chart type and enter the new date as shown on pages 06 and 07 of section VI". Then for the table: "First, set the ORB key to 1° as demonstrated on page VI-08", then "(shift normal) [TABLE] only", then "(shift lighted) [SEC] [<SUN>] [SCAN] [NATAL] [<SUN>] [ENTER]".
+- Input: C1 SEC for 8.7.1895 ("the chart is of SECondary progressions for August 7, 1895", p. XIX-10) against C1 NATAL (Alan Leo).
+- Labels: "Natal Planets" (columns); "Progressed Planets" (rows).
+
+```
+C1 SEC TROP P.LONG PLAC 10B <SUN>
+SCAN NATAL <SUN>
+
+ORB      1°00'     10.01     11.11
+```
+```
+        : <SUN>  <MOO>  <MER>: <VEN>  <MAR>  <JUP>: <SAT>  <URA>  <NEP>: <PLU> <NNODE>
+        ..............................................................................
+        :                    :     0              :                    :
+<SUN>   :                    : <SXT>              :                    :
+        :                    :    20              :                    :
+        ..............................................................................
+        :                    :                    :                    :
+<MOO>   :                    :                    :                    :
+        :                    :                    :                    :
+        ..............................................................................
+        :                    :     0             0:                    :     0
+<MER>   :                    : <SEP>         <A09>:                    : <TRI>
+        :                    :    44            37:                    :    26
+        ..............................................................................
+        :                    :                    :                    :
+<VEN>   :                    :                    :                    :
+        :                    :                    :                    :
+        ..............................................................................
+        :                    :                    :                    :
+<MAR>   :                    :                    :                    :
+        :                    :                    :                    :
+        ..............................................................................
+        :            0       :                    :                    :
+<JUP>   :        <TRI>       :                    :                    :
+        :           33       :                    :                    :
+        ..............................................................................
+        :                    :                    :                    :            0
+<SAT>   :                    :                    :                    :        <A08>
+        :                    :                    :                    :           03
+        ..............................................................................
+        :                    :                    :            0      0:
+<URA>   :                    :                    :        <CNJ>    <Q>:
+        :                    :                    :           41     57:
+        ..............................................................................
+        :                    :                    :     0             0:
+<NEP>   :                    :                    : <A08>         <CNJ>:
+        :                    :                    :    39            49:
+        ..............................................................................
+        :                    :                   0:                    :     0
+<PLU>   :                    :               <SQR>:                    : <CNJ>
+        :                    :                  52:                    :    11
+        ..............................................................................
+        :                    :                    :                    :            0
+<NNODE> :                    :                    :                    :        <CNJ>
+        :                    :                    :                    :           55
+        ..............................................................................
+        : <SUN>  <MOO>  <MER>: <VEN>  <MAR>  <JUP>: <SAT>  <URA>  <NEP>: <PLU> <NNODE>
+```
+
+### Block 5: transits (C2) to natal (C1) SCAN, 1° orb
+- pdf_page 244, printed XIX-11. Facsimile (reduced, faint).
+- Keys: "First, perform steps one through four under "Transits" on pages 09 and 10 of section VI", then "(shift normal) [TABLE] (shift lighted) [C2] [<SUN>] [SCAN] [C1] [<SUN>] [ENTER]". "It is still using the 1° orb we set before".
+- Input: C2 = transits (block 7 caption gives 8.7.1895 12:00 GMT); C1 = Alan Leo natal.
+- Labels: "Natal Planets" (columns); "Transiting Planets" (rows). Side caption: "Transits to natal chart (1° orb)".
+
+```
+C2 NATAL TROP P?LONG PLAC 10B
+ <SUN> SCAN C1 <SUN>
+
+ORB      1°00'     10.01     11.11
+```
+```
+        : <SUN>  <MOO>  <MER>: <VEN>  <MAR>  <JUP>: <SAT>  <URA>  <NEP>: <PLU> <NNODE>
+        ..............................................................................
+        :     0      0       :                    :                   0:
+<SUN>   : <CNJ>  <TRI>       :                    :               <SQQ>:
+        :    12     39       :                    :                  37:
+        ..............................................................................
+        :                    :            0       :                    :
+<MOO>   :                    :        <SSQ>       :                    :
+        :                    :           28       :                    :
+        ..............................................................................
+        :                    :                    :            0       :
+<MER>   :                    :                    :        <SEP>       :
+        :                    :                    :           57       :
+        ..............................................................................
+        :                    :                    :                    :
+<VEN>   :                    :                    :                    :
+        :                    :                    :                    :
+        ..............................................................................
+        :                    :            0       :                    :
+<MAR>   :                    :        <SQQ>       :                    :
+        :                    :           44       :                    :
+        ..............................................................................
+        :                    :                    :                    :
+<JUP>   :                    :                    :                    :
+        :                    :                    :                    :
+        ..............................................................................
+        :                   0:                    :                    :            0
+<SAT>   :                 <Q>:                    :                    :        <SQR>
+        :                  42:                    :                    :           29
+        ..............................................................................
+        :            0       :                    :                    :
+<URA>   :        <A08>       :                    :                    :
+        :           36       :                    :                    :
+        ..............................................................................
+        :                    :     0             0:                    :            0
+<NEP>   :                    : <A09>         <SEP>:                    :        <SQQ>
+        :                    :    49            32:                    :           34
+        ..............................................................................
+        :                    :                    :                    :
+<PLU>   :                    :                    :                    :
+        :                    :                    :                    :
+        ..............................................................................
+        :                    :                    :                    :
+<NNODE> :                    :                    :                    :
+        :                    :                    :                    :
+        ..............................................................................
+        : <SUN>  <MOO>  <MER>: <VEN>  <MAR>  <JUP>: <SAT>  <URA>  <NEP>: <PLU> <NNODE>
+```
+
+### Block 6: transits (C2) to progressed (C1 SEC) SCAN, 1° orb
+- pdf_page 245, printed XIX-12. Facsimile.
+- Keys: "(shift normal) [TABLE] (shift lighted) [C2] [NATAL] [<SUN>] [SCAN] [C1] [SEC] [ENTER]" (as printed: no second planet key).
+- Labels: "Progressed Planets" (columns); "Transiting Planets" (rows). Caption: "Transits to Secondary Progressions (1° orb)".
+
+```
+C2 NATAL TROP P.LONG PLAC 10B
+ <SUN> SCAN C1 SEC <SUN>
+
+ORB      1°00'     10.01     11.11
+```
+```
+        : <SUN>  <MOO>  <MER>: <VEN>  <MAR>  <JUP>: <SAT>  <URA>  <NEP>: <PLU> <NNODE>
+        ..............................................................................
+        :                    :                    :                    :
+<SUN>   :                    :                    :                    :
+        :                    :                    :                    :
+        ..............................................................................
+        :                    :                    :                    :
+<MOO>   :                    :                    :                    :
+        :                    :                    :                    :
+        ..............................................................................
+        :     0              :     0              :            0       :
+<MER>   : <SSQ>              : <CNJ>              :        <SEP>       :
+        :    02              :    05              :           16       :
+        ..............................................................................
+        :                    :                    :                    :
+<VEN>   :                    :                    :                    :
+        :                    :                    :                    :
+        ..............................................................................
+        :                    :                    :                    :
+<MAR>   :                    :                    :                    :
+        :                    :                    :                    :
+        ..............................................................................
+        :            0      0:                    :                    :
+<JUP>   :        <CNJ>  <SSQ>:                    :                    :
+        :           59     09:                    :                    :
+        ..............................................................................
+        :                    :                    :     0              :            0
+<SAT>   :                    :                    : <SXT>              :        <SQR>
+        :                    :                    :    31              :           26
+        ..............................................................................
+        :                    :                   0:                    :
+<URA>   :                    :               <SQR>:                    :
+        :                    :                  03:                    :
+        ..............................................................................
+        :                    :                    :                    :
+<NEP>   :                    :                    :                    :
+        :                    :                    :                    :
+        ..............................................................................
+        :                    :     0              :            0       :
+<PLU>   :                    : <SEP>              :        <CNJ>       :
+        :                    :    11              :           32       :
+        ..............................................................................
+        :                    :                    :            0       :
+<NNODE> :                    :                    :        <SQR>       :
+        :                    :                    :           56       :
+        ..............................................................................
+        : <SUN>  <MOO>  <MER>: <VEN>  <MAR>  <JUP>: <SAT>  <URA>  <NEP>: <PLU> <NNODE>
+```
+
+### Block 7: transiting positions table
+- pdf_page 246, printed XIX-13. Facsimile.
+- Keys: "(shift normal) [TABLE] (shift lighted) [ENTER]". "*Note: C2 and NATAL do not need to be pressed as their lights are already lit."
+- Input caption: "Transiting Positions 8.7.1895 12:00 GMT".
+
+```
+C2 NATAL TROP P.LONG PLAC 10B
+<SUN>
+
+<SUN>   = 14<LEO>41 14
+<MOO>   = 05<PIS>38
+<MER>   = 03<LEO>42
+<VEN>   = 26<VIR>26
+<MAR>   = 05<VIR>55
+<JUP>   = 24<CAN>11
+<SAT>   = 01<SCO>29
+<URA>   = 15<SCO>56D?
+<NEP>   = 17<GEM>32
+<PLU>   = 12<GEM>32
+<NNODE> = 12<PIS>57R
+```
+The Uranus suffix is a small `D`-like character followed by a raised mark (see section 5).
+
+### Block 8: reduced copy of the natal header and chart
+- pdf_page 248, printed XIX-15. Facsimile (reduced copy of blocks 1-2).
+- Callouts: "Sun's position to seconds of arc" -> `14<LEO>52 45`; "Midheaven" -> `16<TAU>20`; "Ascendant" -> `27<LEO>36`; "Second house cusp" -> `17<VIR>07`.
+- Content compared with blocks 1-2 at the legible resolution: no difference found. The header reads `C1 NATAL TROP P.LONG PLAC`, with no trailing token. The full body is therefore not repeated here; it is identical to block 2 as far as legible.
+
+```
+C1 NATAL TROP P.LONG PLAC
+DATE   8.7.1860 GMT     5.51.35
+LAT   51°29'30"N  LONG    0°00'30"W
+14<LEO>52 45
+(box chart as in block 2)
+```
+
+### Block 9: secondary progressed chart
+- pdf_page 249, printed XIX-16. Facsimile (reduced).
+- Keys: the chart produced by step four (p. XIX-10): "(shift lighted) [CHART] [ENTER]" after selecting SEC and entering 8.7.1895.
+- Input: Alan Leo, SEC for 8.7.1895.
+
+```
+C1 SEC TROP P.LONG PLAC
+DATE   8.7.1895 GMT     5.51.35
+LAT   51°29'30"N  LONG    0°00'30"W
+DRDT 09.11.1860       5?48?42'
+18<VIR>40 44
+.------------25<CAN>20--------18<GEM>38--------13<TAU>09-----------.
+:<POF>25<CAN>48   :<MOO>23<CAN>12  :<URA>12<GEM>01D†:<PLU>09<TAU>18R  :
+:<SNODE>01<LEO>03 :                :                :                 :
+:<VEN>03<LEO>47   :                :                :                 :
+:<JUP>15<LEO>53   :                :                :                 :
+26<LEO>24---------+----------------+----------------+--------14<ARI>05
+:<SAT>02<VIR>01   :                                 :<NEP>28<PIS>15R  :
+:<MER>09<VIR>02   :                                 :                 :
+:<SUN>18<VIR>40   :                                 :                 :
+21<VIR>17---------:                                 :---------21<PIS>17
+14<LIB>05---------+----------------+----------------+--------26<AQU>24
+:                 :                :<MAR>22<CAP>58D+:<NNODE>01<AQU>03 :
+'------------13<SCO>09--------18<SAG>38--------25<CAP>20-----------'
+```
+The Mars and Uranus suffixes are read as `D+` and `D†` because the manual says so on p. XIX-17: "the "+" that follows Mr. Leo's fourth-house Mars. "D+" means, DSD" and "the "D†" appended to the ninth-house Uranus". On the scan the suffix glyphs themselves are smudged (section 5).
+
+### Block 10: solar arc header
+- pdf_page 250, printed XIX-17. Facsimile.
+- Keys: "(shift lighted) [<SUN> ARC] [CHART] [ENTER]". "In 7-10 seconds the header will appear".
+
+```
+C1 <SUN>ARC TROP P.LONG PLAC
+DATE   8.7.1895 GMT     5.51.35
+LAT   51°29'30"N  LONG    0°00'30"W
+DRDT 08.07.1860       5.51.35
+18<VIR?>40 44
+```
+
+### Block 11: solar arc chart
+- pdf_page 251, printed XIX-18. Facsimile. "Then, in about one minute, the chart will be printed as it appears below" (p. XIX-17).
+
+```
+.------------29<CAN>03--------20<GEM>08--------16<TAU>34-----------.
+:<VEN>22<LEO>09R+ :<URA>15<CAN>08  :<MOO>19<TAU>08  :<NEP>02<TAU>52R  :
+:                 :                :<POF>01<GEM>51  :                 :
+:                 :                :<PLU>13<GEM>17R†:                 :
+03<VIR>48---------+----------------+----------------+--------20<ARI>55
+:<SNODE>05<VIR>46R:                                 :                 :
+:<JUP>12<VIR>14   :                                 :                 :
+:<SUN>18<VIR>40   :                                 :                 :
+:<MER>23<VIR>59R  :                                 :                 :
+01<LIB>24---------:                                 :---------01<ARI>24
+:<SAT>01<LIB>24   :                                 :<NNODE>05<PIS>46R:
+20<LIB>55---------+----------------+----------------+--------03<PIS>48
+:                 :                :                :<MAR>23<AQU>58R  :
+'------------16<SCO>34--------20<SAG>08--------29<CAP>03-----------'
+```
+
+### Block 12: tertiary progressed header and chart
+- pdf_page 252, printed XIX-19. Facsimile.
+- Keys (p. XIX-18): "(shift lighted) [TERT] [CHART] [ENTER]". "Allow as much as two minutes for the header to appear. Then allow another 1-1½ minutes".
+
+```
+C1 TERT TROP P.LONG PLAC
+DATE   8.7.1895 GMT     5.51.35
+LAT   51°29'30"N  LONG    0°00'30"W
+DRDT 06.06.1863       6.25.55
+15<GEM>00 41
+.------------27<ARI>03--------19<PIS>49--------24<AQU>10-----------.
+:<PLU>11<TAU>37   :<NEP>05<ARI>49  :<POF>19<PIS>15  :<MOO>14<AQU>41  :
+:<SNODE>06<GEM>55R:                :                :                 :
+12<GEM>49---------+----------------+----------------+--------05<AQU>19
+:<SUN>15<GEM>00   :                                 :                 :
+:<URA>20<GEM>28   :                                 :                 :
+:<MER>25<GEM>43R  :                                 :                 :
+19<CAN>35---------:                                 :---------19<CAP>35
+:<MAR>24<CAN>10   :                                 :                 :
+:<VEN>25<CAN>46   :                                 :                 :
+05<LEO>19---------+----------------+----------------+--------12<SAG>49
+:                 :                :<SAT>28<VIR>45D+:<NNODE>06<SAG>55R:
+:                 :                :<JUP>17<LIB>33R+:                 :
+'------------24<LEO>10--------19<VIR>49--------27<LIB>03-----------'
+```
+The SAT/JUP pair sits in the box between the bottom-border cusps 19<VIR>49 and 27<LIB>03 (house 4 by the p. XIX-08 scheme), and the NNODE in the bottom-right corner box (house 5).
+
+### Block 13: lunar return header and chart
+- pdf_page 253 (upper), printed XIX-20. Facsimile.
+- Keys: "(shift lighted) [<MOO> RTN] [CHART] [ENTER]". "In 30-60 seconds DR-70 will print the header. Then, in about 1½-2 minutes it will print the chart".
+
+```
+C1 <MOO>RTN TROP P.LONG PLAC
+DATE   8.7.1895 GMT     5.51.35
+LAT   51°29'30"N  LONG    0°00'30"W
+DRDT 08.10 1895    20.31.43
+17<LEO>54 18
+.------------15<CAP>11--------27<SAG>14--------08<SAG>45-----------.
+:                 :                :                :<POF>20<SCO>14   :
+:                 :                :                :<URA>15<SCO>59   :
+08<AQU>17---------+----------------+----------------+--------13<SCO>24
+:<NNODE>13<PIS>00 :                                 :<SAT>01<SCO>41   :
+:                 :                                 :<VEN>28<VIR>25   :
+22<PIS>48---------:                                 :---------22<VIR>48
+:<MOO>15<ARI>20   :                                 :<SNODE>13<VIR>00 :
+:                 :                                 :<MAR>08<VIR>02   :
+:                 :                                 :<SUN>17<LEO>54   :
+:                 :                                 :<MER>10<LEO>27   :
+13<TAU>24---------+----------------+----------------+--------08<LEO>17
+:                 :<PLU>12<GEM>35  :                :<JUP>24<CAN>55   :
+:                 :<NEP>17<GEM>36  :                :                 :
+'------------08<GEM>45--------27<GEM>14--------15<CAN>11-----------'
+```
+
+### Block 14: solar return header and chart
+- pdf_page 253 (lower), printed XIX-20. Facsimile.
+- Keys: "(shift lighted) [<SUN> RTN] [CHART] [ENTER]". "In 15-30 seconds the header will appear. Then, in about 1½ minutes, the solar return chart will be printed".
+
+```
+C1 <SUN>RTN TROP P LONG PLAC
+DATE   8.7.1895 GMT     5.51.35
+LAT   51°29'30"N  LONG    0°00'30"W
+DRDT 08.07 1895    16.48.36
+14<LEO>52 45
+.------------22<SCO>18--------00<SCO>12--------27<VIR>28-----------.
+:                 :<SAT>01<SCO>30  :                :<VEN>26<VIR>34   :
+:                 :<URA>15<SCO>56D+:                :<SNODE>12<VIR>57R:
+:                 :                :                :<MAR>06<VIR>02   :
+:                 :                :                :<SUN>14<LEO>52   :
+09<SAG>33---------+----------------+----------------+--------09<LEO>47
+:                 :                                 :<MER>04<LEO>06   :
+:                 :                                 :<JUP>24<CAN>14   :
+:                 :                                 :<POF>18<CAN>42   :
+25<SAG>35---------:                                 :---------25<GEM>35
+:                 :                                 :<NEP>17<GEM>32   :
+:                 :                                 :<PLU>12<GEM>33   :
+09<AQU>47---------+----------------+----------------+--------09<GEM>33
+:<MOO>08<PIS>00   :                :                :                 :
+:<NNODE>12<PIS>57R:                :                :                 :
+'------------27<PIS>28--------00<TAU>12--------22<TAU>18-----------'
+```
+In the header, the dot in "P LONG" and the dot after "08.07" are not visible on this copy (section 5). The MOO/NNODE pair is in the bottom-left corner box (house 2).
+
+### Block 15: natal positions table
+- pdf_page 257, printed XIX-24. Facsimile.
+- Keys: "(shift normal) [TABLE] (shift lighted) [<SUN>] [ENTER]". Input: Alan Leo natal, C1.
+
+```
+C1 NATAL TROP P.LONG PLAC 10B
+<SUN>
+
+<SUN>   = 14<LEO>52 45
+<MOO>   = 15<ARI>20
+<MER>   = 20<LEO>11R
+<VEN>   = 18<CAN>21R+
+<MAR>   = 20<CAP>10R
+<JUP>   = 08<LEO>26
+<SAT>   = 27<LEO>36
+<URA>   = 11<GEM>20
+<NEP>   = 29<PIS>04R
+<PLU>   = 09<TAU>29R†
+<NNODE> = 01<AQU>58R
+```
+A vertical paste-up line crosses the `=` column; it is not part of the printout.
+
+### Block 16: Placidus cusps table H01-H12
+- pdf_page 258, printed XIX-25. Facsimile.
+- Keys: "first make sure the house dial is set to PLACID, then press: (shift normal) [TABLE] [HSE] [1] [ENTER]". Input: Alan Leo natal (lat/long as block 1).
+
+```
+C1 NATAL TROP P.LONG PLAC 10B
+H01
+
+H01  = 27<LEO>36
+H02  = 17<VIR>07
+H03  = 12<LIB>46
+H04  = 16<SCO>20
+H05  = 25<SAG>15
+H06  = 30<CAP>00
+H07  = 27<AQU>36
+H08  = 17<PIS>07
+H09  = 12<ARI>46
+H10  = 16<TAU>20
+H11  = 25<GEM>15
+H12  = 30<CAN>00
+```
+The labels are `H` plus two digits with a leading zero. Cusps print as degrees + sign + minutes with no seconds. `30<CAP>00` and `30<CAN>00` are printed with the value 30 exactly as shown, not 00 of the next sign (also in block 2).
+
+### Block 17: reduced copy of block 3 (SCAN natal)
+- pdf_page 259, printed XIX-26. Facsimile (reduced). Side caption: "Alan Leo / Natal Aspects / "SCAN" format".
+- Keys restated: "You pressed: (shift normal) [TABLE] (shift lighted) [<SUN>] [SCAN] [<MOO>] [ENTER] and got".
+- Content compared cell by cell with block 3 at the legible resolution: no difference found. Header `C1 NATAL TROP P.LONG PLAC 10B` / ` <SUN> SCAN <MOO>` / `ORB      10°00'     10.01     11.11`; body as block 3.
+
+### Block 18: reduced copy of block 4 (SEC to NATAL SCAN)
+- pdf_page 261, printed XIX-28. Facsimile (reduced). Labels: "Natal Planets", "Secondary Planets". Caption: "Alan Leo SEC aspects to NATAL "SCAN" format 8.7.1895".
+- Content compared with block 4 at the legible resolution: no difference found.
+
+### Block 19: ASP table, natal, degree-minute format
+- pdf_page 262, printed XIX-29. Facsimile (reduced). Caption: "Alan Leo Natal Aspects Degree-minute format".
+- Keys: "(shift normal) [TABLE] (shift lighted) [<SUN>] [ASP] [<MOO>] [ENTER]". "In about a minute".
+
+```
+C1 NATAL TROP P LONG PLAC 10B
+<SUN> ASP <MOO>
+
+```
+(no ORB line)
+```
+        : <SUN>  <MOO>  <MER>: <VEN>  <MAR>  <JUP>: <SAT>  <URA>  <NEP>: <PLU> <NNODE>
+        ..............................................................................
+        :            1       :            1       :                   1:            1
+<SUN>   :           19      5:    26     55      6:    12     63     35:    95     67
+        :           32     18:    32     18     27:    43     33     49:    24     05
+        ..............................................................................
+        :                   1:                   1:     1              :
+<MOO>   :                  24:    93     85     13:    32     55     16:    24     73
+        :                  51:    00     10     05:    15     59     16:    09     22
+        ..............................................................................
+        :                    :            1       :                   1:     1      1
+<MER>   :                    :    31     50     11:     7     68     41:    00     61
+        :                    :    50     00     45:    25     51     07:    42     47
+        ..............................................................................
+        :                    :            1       :                   1:            1
+<VEN>   :                    :           78     20:    39     37     09:    68     66
+        :                    :           10     05:    15     01     17:    52     22
+        ..............................................................................
+        :                    :                   1:     1      1       :     1
+<MAR>   :                    :                  61:    42     41     68:    09     11
+        :                    :                  45:    35     09     53:    18     48
+        ..............................................................................
+        :                    :                    :                   1:            1
+<JUP>   :                    :                    :    19     57     29:    88     73
+        :                    :                    :    10     06     22:    57     33
+        ..............................................................................
+        :                    :                    :                   1:     1      1
+<SAT>   :                    :                    :           76     48:    08     54
+        :                    :                    :           16     32:    07     22
+        ..............................................................................
+        :                    :                    :                    :            1
+<URA>   :                    :                    :                  72:    31     29
+        :                    :                    :                  16:    51     22
+        ..............................................................................
+        :                    :                    :                    :
+<NEP>   :                    :                    :                    :    40     57
+        :                    :                    :                    :    25     06
+        ..............................................................................
+        :                    :                    :                    :
+<PLU>   :                    :                    :                    :           97
+        :                    :                    :                    :           31
+        ..............................................................................
+        :                    :                    :                    :
+<NNODE> :                    :                    :                    :
+        :                    :                    :                    :
+        ..............................................................................
+        : <SUN>  <MOO>  <MER>: <VEN>  <MAR>  <JUP>: <SAT>  <URA>  <NEP>: <PLU> <NNODE>
+```
+
+### Block 20: A ORB, Sun to Moon, orb 10°
+- pdf_page 264, printed XIX-31. Facsimile. The reproduction starts at the ORB line; no header lines are shown.
+- Keys (p. XIX-30): "Set your orb to 10° and press: (shift normal) [TABLE] (shift lighted) [<SUN>] [A ORB] [<MOO>] [ENTER]".
+
+```
+ORB      10°00'     10.01     11.11
+```
+```
+        : <SUN>  <MOO>  <MER>: <VEN>  <MAR>  <JUP>: <SAT>  <URA>  <NEP>: <PLU> <NNODE>
+        ..............................................................................
+        :            0      5:     3      5      6:            3      0:     5
+<SUN>   :        <TRI>  <CNJ>: <A09>  <A08>  <CNJ>:        <SXT>  <SQQ>: <SQR>
+        :           28     18:    28     18     27:           33     49:    24
+        ..............................................................................
+        : <SUN>  <MOO>  <MER>: <VEN>  <MAR>  <JUP>: <SAT>  <URA>  <NEP>: <PLU> <NNODE>
+```
+
+### Block 21: natal midpoints (zodiac format)
+- pdf_page 265, printed XIX-32. Facsimile (reduced). Caption: "Alan Leo Natal Midpoints (Zodiac format)".
+- Keys: "(shift normal) [TABLE] (shift lighted) [C1] [NATAL] [<SUN>] [MDPT] [<MOO>] [ENTER]" (zodiac TROP, coordinate P LON).
+
+```
+C1 NATAL TROP P.LONG PLAC 10B
+<SUN> MID PT <MOO>
+
+```
+```
+        : <SUN>  <MOO>  <MER>: <VEN>  <MAR>  <JUP>: <SAT>  <URA>  <NEP>: <PLU> <NNODE>
+        ..............................................................................
+        :           15     17:    01     02     11:    21     13     06:    27     08
+<SUN>   :        <GEM>  <LEO>: <LEO>  <SCO>  <LEO>: <LEO>  <CAN>  <GEM>: <GEM>  <SCO>
+        :           07     32:    37     32     39:    14     06     58:    11     25
+        ..............................................................................
+        :                  17:    01     02     11:    21     13     07:    27     08
+<MOO>   :               <GEM>: <GEM>  <PIS>  <GEM>: <GEM>  <TAU>  <ARI>: <ARI>  <PIS>
+        :                  46:    51     45     53:    28     20     12:    25     39
+        ..............................................................................
+        :                    :    04     05     14:    23     15     09:    29     11
+<MER>   :                    : <LEO>  <SCO>  <LEO>: <LEO>  <CAN>  <GEM>: <GEM>  <SCO>
+        :                    :    16     11     18:    53     45     37:    50     05
+        ..............................................................................
+        :                    :           19     28:    07     29     23:    13     25
+<VEN>   :                    :        <ARI>  <CAN>: <LEO>  <GEM>  <TAU>: <GEM>  <ARI>
+        :                    :           16     23:    58     50     42:    55     09
+        ..............................................................................
+        :                    :                  29:    08     00     24:    14     26
+<MAR>   :                    :               <LIB>: <SCO>  <ARI>  <AQU>: <PIS> <CAP?>
+        :                    :                  18:    53     45     37:    50     04
+        ..............................................................................
+        :                    :                    :    18     09     03:    23     05
+<JUP>   :                    :                    : <LEO>  <CAN>  <GEM>: <GEM>  <SCO>
+        :                    :                    :    01     53     45:    57     12
+        ..............................................................................
+        :                    :                    :           19     13:    03     14
+<SAT>   :                    :                    :        <CAN>  <GEM>: <CAN>  <SCO>
+        :                    :                    :           28     20:    32     47
+        ..............................................................................
+        :                    :                    :                  05:    25     06
+<URA>   :                    :                    :               <TAU>: <TAU>  <ARI>
+        :                    :                    :                  12:    24     39
+        ..............................................................................
+        :                    :                    :                    :    19     00
+<NEP>   :                    :                    :                    : <ARI>  <PIS>
+        :                    :                    :                    :    16     31
+        ..............................................................................
+        :                    :                    :                    :           20
+<PLU>   :                    :                    :                    :        <PIS>
+        :                    :                    :                    :           44
+        ..............................................................................
+        :                    :                    :                    :
+<NNODE> :                    :                    :                    :
+        :                    :                    :                    :
+        ..............................................................................
+        : <SUN>  <MOO>  <MER>: <VEN>  <MAR>  <JUP>: <SAT>  <URA>  <NEP>: <PLU> <NNODE>
+```
+
+### Block 22: midpoints transits (C2) with natal (C1)
+- pdf_page 266, printed XIX-33. Facsimile (reduced, very faint). Many values are low-confidence (see section 5).
+- Keys: "(shift normal) [TABLE] (shift lighted) [C2] [<SUN>] [MDPT] [C1] [<SUN>] [ENTER]".
+- Input: "Keep Mr. Leo's information in C1, and enter Noon GMT, 8.7.1895 into C2, NATAL".
+
+```
+C2 NATAL TROP P.LONG PLAC 10B
+<SUN> MID PT C1 <SUN>
+
+```
+```
+        : <SUN>  <MOO>  <MER>: <VEN>  <MAR>  <JUP>: <SAT>  <URA>  <NEP>: <PLU> <NNODE>
+        ..............................................................................
+        :    14     15     17:    01    02?     11:    21    13?     06:    27     08
+<SUN>   : <LEO>  <GEM>  <LEO>: <LEO>  <SCO>  <LEO>: <LEO>  <CAN>  <GEM>: <GEM>  <SCO>
+        :    47     01     26:    31     26     33:    0?    01?     53:    05    20?
+        ..............................................................................
+        :    25     25     27:    11     12     22:    01     23     17:   07?     18
+<MOO>   : <TAU>  <PIS>  <TAU>: <TAU>  <AQU>  <TAU>: <GEM>  <ARI>  <PIS>: <ARI>  <AQU>
+        :    15     29     54:    59     54     02:    37     29     21:   33?    48?
+        ..............................................................................
+        :    09     09     11:    26     26     06:    15    07?     01:    21     02
+<MER>   : <LEO>  <GEM>  <LEO>: <CAN>  <LIB>  <LEO>: <LEO>  <CAN>  <GEM>: <GEM>  <SCO>
+        :    18     31     57:    02     56    04?:   39?    31?     23:   36?     50
+        ..............................................................................
+        :    05     05    08?:    22     23     02:    12    03?     27:    17     29
+<VEN>   : <VIR>  <CAN>  <VIR>: <LEO>  <SCO>  <VIR>: <VIR>  <LEO>  <GEM>: <CAN>  <SCO>
+        :    40     53     19:    24    18?     26:   01?     53     45:    5?     12
+        ..............................................................................
+        :    25     25     28:    12     13     22:    01     23     17:    07    19?
+<MAR>   : <LEO>  <GEM>  <LEO>: <LEO>  <SCO>  <LEO>: <VIR>  <CAN>  <GEM>: <CAN>  <SCO>
+        :    24     38     03:    08     03     10:    45     37     29:    42     57
+        ..............................................................................
+        :    04     04     07:    21     22     01:    10     02    25?:    16    28?
+<JUP>   : <LEO>  <GEM>  <LEO>: <CAN>  <LIB>  <LEO>: <LEO>  <CAN>  <TAU>: <GEM>  <ARI>
+        :    32     46     11:    16     11     18:    54     46     38:   50?    05?
+        ..............................................................................
+        :    23     23     25:    09    19?     19:    29     21     15:    05     16
+<SAT>   : <VIR>  <CAP>  <VIR>: <VIR>  <SAG>  <VIR>: <VIR>  <LEO>  <CAP>: <LEO>  <SAG>
+        :    11     25     50:    55     50     57:    33     25     17:    29     44
+        ..............................................................................
+        :    00     00     03:    17     18     27:    06     28     22:    12     23
+<URA>   : <LIB>  <AQU>  <LIB>: <VIR>  <SAG>  <VIR>: <LIB>  <LEO>  <CAP>: <AQU>  <SAG>
+        :    24     38     04:    08    03?     11:    46     38     30:    43     57
+        ..............................................................................
+        :    16     16     18:    02     03     12:    22     14     08:    28     09
+<NEP>   : <CAN>  <TAU>  <CAN>: <CAN>  <ARI>  <CAN>: <CAN>  <GEM>  <TAU>: <TAU>  <ARI>
+        :    12     26     51:    55     51     59:    34     26     18:    30     45
+        ..............................................................................
+        :    13     13     16:    00     01     10:    20     11     05:   26?     07
+<PLU>   : <CAN>  <TAU>  <CAN>: <CAN>  <ARI>  <CAN>: <CAN>  <GEM>  <TAU>: <TAU>  <ARI>
+        :    43     56     22:    27     21     29:    04     56     48:    01     15
+        ..............................................................................
+        :    28     29     01:    15     16     25:    05     27     21:    11     22
+<NNODE> : <TAU>  <PIS>  <GEM>: <TAU>  <AQU>  <TAU>: <GEM>  <ARI>  <PIS>: <ARI>  <AQU>
+        :    55     09     34:    39     34     41:    16     08     39:    13     29
+        ..............................................................................
+        : <SUN>  <MOO>  <MER>: <VEN>  <MAR>  <JUP>: <SAT>  <URA>  <NEP>: <PLU> <NNODE>
+```
+
+### Block 23: Arabian parts, natal
+- pdf_page 268, printed XIX-35. Facsimile (reduced). Caption: "Alan Leo Arabian Parts". The diagonal cells are blank.
+- Keys: "(shift normal) [TABLE] (shift lighted) [<SUN>] [PART] [<MOO>] [ENTER]".
+
+```
+C1 NATAL TROP P.LONG PLAC 10B
+<SUN> PART <MOO> PART H01
+
+```
+```
+        : <SUN>  <MOO>  <MER>: <VEN>  <MAR>  <JUP>: <SAT>  <URA>  <NEP>: <PLU> <NNODE>
+        ..............................................................................
+        :           28     02:    01     02     21:    10     24     11:    22     14
+<SUN>   :        <ARI>  <VIR>: <LEO>  <AQU>  <LEO>: <VIR>  <GEM>  <ARI>: <TAU>  <AQU>
+        :           03     54:    04     53     08:    19     03     47:    12     41
+        ..............................................................................
+        :    27            02:    00     02     20:    09     23     11:    21     14
+<MOO>   : <SAG>         <CAP>: <SAG>  <GEM>  <SAG>: <CAP>  <LIB>  <LEO>: <VIR>  <GEM>
+        :    08            26:    36     26     41:    51     35     19:    44     13
+        ..............................................................................
+        :    22     22       :    25     27     15:    05     18     06:    16     09
+<MER>   : <LEO>  <ARI>       : <CAN>  <CAP>  <LEO>: <VIR>  <GEM>  <ARI>: <TAU>  <AQU>
+        :    17     45       :    45     35     50:    00     44     29:    54     23
+        ..............................................................................
+        :    24     24     29:           29     17:    06     20     08:    18     11
+<VEN>   : <VIR>  <TAU>  <VIR>:        <AQU>  <VIR>: <LIB>  <CAN>  <TAU>: <GEM>  <PIS>
+        :    08     35     26:           25     41:    51     35     19:    44     13
+        ..............................................................................
+        :    22     22     27:    25            15:    05     18     06:    16     09
+<MAR>   : <PIS>  <SCO>  <PIS>: <AQU>         <PIS>: <ARI>  <CAP>  <SCO>: <SAG>  <VIR>
+        :    18     46     36:    46            51:    01     45     29:    54     23
+        ..............................................................................
+        :    04     04     09:    07     09       :    16     00     18:    28     21
+<JUP>   : <VIR>  <TAU>  <VIR>: <LEO>  <AQU>       : <VIR>  <CAN>  <ARI>: <TAU>  <AQU>
+        :    03     30     21:    31     20       :    46     30     14:    39     08
+        ..............................................................................
+        :    14     15     20:    18     20     08:           11     29:    09     01
+<SAT>   : <LEO>  <ARI>  <LEO>: <CAN>  <CAP>  <LEO>:        <GEM>  <PIS>: <TAU>  <AQU>
+        :    53     20     11:    20     10     25:           20     04:    29     58
+        ..............................................................................
+        :    01     01     06:    04     06     24:    13            15:    25     18
+<URA>   : <SCO>  <CAN>  <SCO>: <LIB>  <ARI>  <LIB>: <SCO>         <GEM>: <CAN>  <ARI>
+        :    09     36     27:    36     26     41:    52            20:    45     14
+        ..............................................................................
+        :    13     13     18:    16     18     06:    26     09       :    08     00
+<NEP>   : <CAP>  <VIR>  <CAP>: <SAG>  <GEM>  <CAP>: <CAP>  <SCO>       : <LIB>  <CAN>
+        :    24     52     43:    52     42     57:    07     52       :    01     30
+        ..............................................................................
+        :    02     03     08:    06     08     26:    15     29     17:           20
+<PLU>   : <SAG>  <LEO>  <SAG>: <SCO>  <TAU>  <SCO>: <SAG>  <VIR>  <CAN>:        <TAU>
+        :    59     27     18:    27     17     32:    42     26     11:           05
+        ..............................................................................
+        :    10     10     15:    13     15     04:    23     06     24:    05
+<NNODE> : <PIS>  <SCO>  <PIS>: <AQU>  <LEO>  <PIS>: <PIS>  <CAP>  <LIB>: <SAG>
+        :    30     58     48:    58     48     03:    13     57     41:    06
+        ..............................................................................
+        : <SUN>  <MOO>  <MER>: <VEN>  <MAR>  <JUP>: <SAT>  <URA>  <NEP>: <PLU> <NNODE>
+```
+
+### Block 24: primary directions header (PRINT function)
+- pdf_page 272, printed XIX-39. Facsimile (bold, larger than other facsimiles).
+- Keys: "(shift lighted) [PRIM] (shift normal) [PRINT] [8] [.] [7] [.] [1] [8] [9] [5] [ENTER]".
+
+```
+C1 PRIM TROP DIR P.LONG PLAC 10B
+DATE =   8.7.1895
+```
+
+### Block 25: LIST, Sun position daily (Example 1)
+- pdf_page 276, printed XIX-43. Facsimile (three fragments).
+- Keys (pp. XIX-41/42): "[DATE] [2] [.] [1] [.] [1] [9] [7] [9] [ENTER] [TIME] [1] [2] [ENTER]"; TROP and P LON; NATAL; "(shift lighted) [INTVL] (shift normal) [1] [ENTER]"; "(shift lighted) [*] (shift normal) [3] [3] [0] [0] [ENTER]"; "(shift lighted) [*] (shift normal) [1] [2] [2] [8] [ENTER]"; "(shift lighted) [LIST] [<SUN>] [ENTER]".
+- Input: noon GMT, February 1979 (28 days).
+
+```
+<SUN>   = 12<AQU>01 52
+```
+```
+C1 NATAL DRDT 02.02.1979      12.00
+```
+```
+<SUN>   = 13<AQU>02 46
+```
+The manual glosses these as: "At Noon GMT on February 1, 1979, the Sun is at 12°01'52" of Aquarius" and "...February 2, 1979, the Sun is at 13°02'46" of Aquarius".
+
+### Block 26: LIST, Moon hourly (Example 2)
+- pdf_page 277, printed XIX-44. Facsimile.
+- Keys: date 3.26.1979, time 12; "(shift lighted) [*] (shift normal) [3] [3] [0] [1] [ENTER]"; "*12 24"; "(shift lighted) [LIST] [<MOO>] [ENTER]".
+
+```
+C1 NATAL DRDT 03.26.1979      12.00
+```
+```
+<MOO>   = 12<PIS>54
+```
+Gloss: "At Noon GMT on March 26, 2979 [sic], the Moon is at 12°54' of Pisces.*". The next value is mentioned only in typeset text: "13 <PIS> 31 will be printed".
+
+### Block 27: LIST, Ascendant every 4 minutes (Example 3)
+- pdf_page 279, printed XIX-46. Facsimile.
+- Keys: date 3.26.1979, "[TIME] [1] [2] [ENTER]", lat 42N30, long 76W30; "(shift normal) [4] [10B] [÷] [60] [ENTER]" -> "0.0666666"; "(shift lighted) [INTVL] [ENTER]"; "*3301"; "*1200"; house dial PLACIDUS; "(shift lighted) [LIST] (shift normal) [HSE] [1] [ENTER]".
+
+```
+C1 NATAL DRDT 03.26.1979      12.00
+```
+```
+H01  = 29<ARI>26
+```
+
+### Blocks 28-29: LIST of position tables, full ephemeris (Example 4)
+- pdf_page 281, printed XIX-48. Facsimile, two tables side by side.
+- Keys: date 3.1.1979, time 12 GMT; "*1231"; "(shift normal) [TABLE] (shift lighted) [LIST] [<SUN>] [ENTER]".
+
+Block 28 (left):
+```
+C1 NATAL DRDT 03.01.1979      12.00
+
+C1 NATAL TROP P.LONG PLAC 10B
+<SUN>
+
+<SUN>   = 10<PIS>18 22
+<MOO>   = 18<ARI>47
+<MER>   = 26<PIS>23
+<VEN>   = 27<CAP>25
+<MAR>   = 01<PIS>19
+<JUP>   = 29<CAN>57R
+<SAT>   = 10<VIR>33R
+<URA>   = 20<SCO>59R†
+<NEP>   = 20<SAG>22
+<PLU>   = 18<LIB>48R
+<NNODE> = 17<VIR>27
+```
+Block 29 (right):
+```
+C1 NATAL DRDT 03.02.1979      12.00
+
+C1 NATAL TROP P LONG PLAC 10B
+<SUN>
+
+<SUN>   = 11<PIS>18 35
+<MOO>   = 02<TAU>47
+<MER>   = 27<PIS>57
+<VEN>   = 28<CAP>35
+<MAR>   = 02<PIS>06
+<JUP>   = 29<CAN>53R
+<SAT>   = 10<VIR>29R
+<URA>   = 20<SCO>59R†
+<NEP>   = 20<SAG>23
+<PLU>   = 18<LIB>47R
+<NNODE> = 17<VIR>28
+```
+
+### Block 30: LIST header, transits Example 5
+- pdf_page 282, printed XIX-49. Facsimile (faint).
+- Keys: Alan Leo natal in C1 NATAL; "*1231"; C2 NATAL 8.1.1895, 12 GMT; "(shift normal) [ORB] [2] [ENTER]"; "(shift normal) [TABLE] (shift lighted) [LIST] [C2] [<SUN>] [SCAN] [C1] [<SUN>] [ENTER]".
+
+```
+C2 NATAL DRDT 08.01.1895      12.00
+```
+Gloss: "This indicates Noon GMT on August 1, 1895 as the time and date of the first table."
+
+### Block 31: first listed SCAN table, 2° orb, 8.1.1895
+- pdf_page 283, printed XIX-50. Facsimile. Caption: "Alan Leo Transits to Natal 12:00 GMT 8.1.1895". Labels: "Natal Planets" (columns), "Transiting Planets" (rows).
+
+```
+C2 NATAL TROP P.LONG PLAC 10B
+<SUN> SCAN C1 <SUN>
+
+ORB      2°00'     10.01     11.11
+```
+```
+        : <SUN>  <MOO>  <MER>: <VEN>  <MAR>  <JUP>: <SAT>  <URA>  <NEP>: <PLU> <NNODE>
+        ..............................................................................
+        :                    :                   0:                    :     0
+<SUN>   :                    :               <CNJ>:                    : <SQR>
+        :                    :                  31:                    :    32
+        ..............................................................................
+        :                    :                   0:                    :     1
+<MOO>   :                    :              <SQQ?>:                    :<SQQ?>
+        :                    :                  25:                    :    28
+        ..............................................................................
+        :                    :                    :                    :     1
+<MER>   :                    :                    :                    :   <Q>
+        :                    :                    :                    :    08
+        ..............................................................................
+        :                    :                   1:                    :
+<VEN>   :                    :               <SSQ>:                    :
+        :                    :                  04:                    :
+        ..............................................................................
+        :            1       :     1              :                    :            0
+<MAR>   :       <SQQ?>       : <SSQ>              :                    :        <A08>
+        :           48       :    12              :                    :           10
+        ..............................................................................
+        :                    :                    :                    :     1
+<JUP>   :                    :                    :                    :   <Q>
+        :                    :                    :                    :    24
+        ..............................................................................
+        :                   1:                    :                    :            0
+<SAT>   :                 <Q>:                    :                    :        <SQR>
+        :                  00:                    :                    :           47
+        ..............................................................................
+        :     1      0       :                    :                   1:
+<URA>   : <SQR>  <A08>       :                    :              <SQQ?>:
+        :    00     32       :                    :                  49:
+        ..............................................................................
+        :                    :     0             0:     1              :            0
+<NEP>   :                    : <A09>         <SEP>:   <Q>              :       <SQQ?>
+        :                    :    58            23:    47              :           25
+        ..............................................................................
+        :                    :                    :            1      1:
+<PLU>   :                    :                    :        <CNJ>    <Q>:
+        :                    :                    :           08     24:
+        ..............................................................................
+        :     1      1       :            1       :                    :
+<NNODE> : <A08>  <A09>       :        <SEP>       :                    :
+        :    31     59       :           45       :                    :
+        ..............................................................................
+        : <SUN>  <MOO>  <MER>: <VEN>  <MAR>  <JUP>: <SAT>  <URA>  <NEP>: <PLU> <NNODE>
+```
+
+### Block 32: second listed SCAN table, 8.2.1895
+- pdf_page 284, printed XIX-51. Facsimile. Caption: "Alan Leo Transits to Natal 12:00 GMT 8.2.1895".
+
+```
+C2 NATAL DRDT 08.02.1895      12.00
+
+C2 NATAL TROP P.LONG PLAC 10B
+<SUN> SCAN C1 <SUN>
+
+ORB      2°00'     10.01     11.11
+```
+```
+        : <SUN>  <MOO>  <MER>: <VEN>  <MAR>  <JUP>: <SAT>  <URA>  <NEP>: <PLU> <NNODE>
+        ..............................................................................
+        :                    :                   1:            1       :     0
+<SUN>   :                    :               <CNJ>:        <SXT>       : <SQR>
+        :                    :                  28:           26       :    25
+        ..............................................................................
+        :                   0:                    :                    :
+<MOO>   :              <SQQ?>:                    :                    :
+        :                  19:                    :                    :
+        ..............................................................................
+        :                    :                    :            2       :
+<MER>   :                    :                    :        <SSQ>       :
+        :                    :                    :           00       :
+        ..............................................................................
+        :                    :                   0:                    :     1
+<VEN>   :                    :               <SSQ>:                    :<SQQ?>
+        :                    :                  20:                    :    24
+        ..............................................................................
+        :                    :     0              :                    :            0
+<MAR>   :                    : <SSQ>              :                    :        <A08>
+        :                    :    35              :                    :           48
+        ..............................................................................
+        :                    :                    :                    :     1
+<JUP>   :                    :                    :                    :   <Q>
+        :                    :                    :                    :    37
+        ..............................................................................
+        :                   0:                    :                    :            0
+<SAT>   :                 <Q>:                    :                    :        <SQR>
+        :                  57:                    :                    :           44
+        ..............................................................................
+        :     1      0       :                    :                   1:
+<URA>   : <SQR>  <A08>       :                    :              <SQQ?>:
+        :    01     33       :                    :                  49:
+        ..............................................................................
+        :                    :     0             0:     1              :            0
+<NEP>   :                    : <A09>         <SEP>:   <Q>              :       <SQQ?>
+        :                    :    56            25:    49              :           26
+        ..............................................................................
+        :                    :                    :            1      1:
+<PLU>   :                    :                    :        <CNJ>    <Q>:
+        :                    :                    :           09     25:
+        ..............................................................................
+        :     1              :            1       :            1       :
+<NNODE> : <A08>              :        <SEP>       :        <SQR>       :
+        :    37              :           40       :           56       :
+        ..............................................................................
+        : <SUN>  <MOO>  <MER>: <VEN>  <MAR>  <JUP>: <SAT>  <URA>  <NEP>: <PLU> <NNODE>
+```
+
+### Blocks 33-34: LIST with A ORB, Moon, 45-minute steps (Example 6)
+- pdf_page 286, printed XIX-53. Facsimile.
+- Keys (p. XIX-52): date 3.1.1979 [sic, the example asks for March 26], time 20 GMT; "(shift normal) [4] [5] [10B] [÷] [6] [0] [ENTER]" -> "0.75"; "(shift lighted) [INTVL] [ENTER]"; "*3301"; "*1210"; "(shift normal) [ORB] [.] [3] [0] [ENTER]"; "(shift normal) [TABLE] (shift lighted) [LIST] [<MOO>] [A ORB] [<SUN>] [ENTER]".
+
+Block 33:
+```
+C1 NATAL DRDT 03.01.1979 ST      20.00
+
+C1 NATAL TROP P.LONG PLAC 10B
+<MOO> A-ORB <SUN>
+
+ORB      0°30'     10.01     11.11
+```
+```
+        : <SUN>  <MOO>  <MER>: <VEN>  <MAR>  <JUP>: <SAT>  <URA>  <NEP>: <PLU> <NNODE>
+        ..............................................................................
+        :                    :            0       :                    :
+<MOO>   :                    :        <SEP>       :                    :
+        :                    :           30       :                    :
+        ..............................................................................
+        : <SUN>  <MOO>  <MER>: <VEN>  <MAR>  <JUP>: <SAT>  <URA>  <NEP>: <PLU> <NNODE>
+```
+Gloss: "The Moon is within 30' of a septile to Mars."
+
+Block 34:
+```
+C1 NATAL DRDT 03.01.1979 ST      20°45'
+
+C1 NATAL TROP P.LONG PLAC 10B
+<MOO> A-ORB <SUN>
+
+ORB      0°30'     10.01     11.11
+```
+```
+        : <SUN>  <MOO>  <MER>: <VEN>  <MAR>  <JUP>: <SAT>  <URA>  <NEP>: <PLU> <NNODE>
+        ..............................................................................
+        :                    :                    :                    :
+<MOO>   :                    :                    :                    :
+        :                    :                    :                    :
+        ..............................................................................
+        : <SUN>  <MOO>  <MER>: <VEN>  <MAR>  <JUP>: <SAT>  <URA>  <NEP>: <PLU> <NNODE>
+```
+Gloss: "The next header is for 20°45' GMT = 12:45 P.M. PST ... the Moon is making no aspects within an orb of 30 minutes."
+
+### Blocks 35-36: LIST with ASP (degree-minute)
+- pdf_page 287, printed XIX-54. Facsimile (very small, two tables side by side). Labels: "Natal Planets", "Transiting" (vertical).
+- Keys: "Repeat steps one through six of example 5 (p. XIX- 49). Skip step seven"; "(shift normal) [TABLE] (shift lighted) [LIST] [C2] [<SUN>] [ASP] [C1] [<SUN>] [ENTER]".
+- These are full 11x11 matrices (C2 rows x C1 columns). The placement of the hundreds digit `1` is low-confidence throughout, because at this size it is hard to separate from the `:` column separators.
+
+Block 35 (left):
+```
+C2 NATAL DRDT 08.01.1895      12.00
+
+C2 NATAL TROP P.LONG PLAC 10B
+<SUN> ASP C1 <SUN>
+
+```
+```
+        : <SUN>  <MOO>  <MER>: <VEN>  <MAR>  <JUP>: <SAT>  <URA>  <NEP>: <PLU> <NNODE>
+        ..............................................................................
+        :            1       :            1       :                   1:            1
+<SUN>   :     5     13     11:    20     61      0:    18     57     29:    89     73
+        :    56     36     14:    36     14     31:    39     37     53:    28     02
+        ..............................................................................
+        :     1      1      1:     1             1:     1      1       :     1
+<MOO>   :    28     12     22:    54     27     34:    15     68     96:    36     38
+        :    08     20     50:    40     10     35:    25     19     03:    28     58
+        ..............................................................................
+        :                    :            1       :                   1:            1
+<MER>   :    22     97     27:     4     77     15:    34     41     13:    73     70
+        :    16     17     34:    16     33     49:    59     17     33:    08     39
+        ..............................................................................
+        :            1       :            1       :            1      1:     1      1
+<VEN>   :    37     57     32:    64     17     43:    24     01     73:    32     29
+        :    29     02     11:    01     49     56:    46     02     18:    53     36
+        ..............................................................................
+        :            1       :            1       :                   1:     1      1
+<MAR>   :    17     36     11:    43     38     23:     4     80     53:    12     49
+        :    16     48     57:    48     02     43:    33     49     04:    39     50
+        ..............................................................................
+        :                    :            1       :                   1:            1
+<JUP>   :    22     97     27:     4     77     15:    34     41     13:    73     70
+        :    00     32     18:    32     18     33:    43     33     49:    24     54
+        ..............................................................................
+        :            1       :     1              :            1      1:     1
+<SAT>   :    76     64     71:    02     78     82:    63     39     47:    71     90
+        :    19     09     00:    51     59     46:    36     52     52:    43     47
+        ..............................................................................
+        :            1       :     1              :            1      1:     1
+<URA>   :    91     49     85:    17     64     97:    78     54     33:    73     76
+        :    00     28     42:    32     18     27:    17     33     11:    36     05
+        ..............................................................................
+        :                    :            1       :                    :            1
+<NEP>   :    57     62     62:    30     47     51:    70      6     78:    37     35
+        :    30     03     48:    58     13     03:    13     03     19:    54     25
+        ..............................................................................
+        :                    :            1       :                    :            1
+<PLU>   :    62     57     67:    35     42     55:    75      1     73:    32     30
+        :    25     07     43:    53     17     58:    08     08     24:    59     30
+        ..............................................................................
+        :     1             1:     1             1:     1              :
+<NNODE> :    51     31     56:    24     53     45:    64     87     15:    56     41
+        :    31     59     49:    59     11     04:    14     58     42:    07     23
+        ..............................................................................
+        : <SUN>  <MOO>  <MER>: <VEN>  <MAR>  <JUP>: <SAT>  <URA>  <NEP>: <PLU> <NNODE>
+```
+Block 36 (right):
+```
+C2 NATAL DRDT 08.02.1895      12.00
+
+C2 NATAL TROP P.LONG PLAC 10B
+<SUN> ASP C1 <SUN>
+
+```
+```
+        : <SUN>  <MOO>  <MER>: <VEN>  <MAR>  <JUP>: <SAT>  <URA>  <NEP>: <PLU> <NNODE>
+        ..............................................................................
+        :            1       :            1       :                   1:            1
+<SUN>   :     4     14     10:    21     60      1:    17     58     30:    90     72
+        :    58     33     17:    33     17     28:    42     34     50:    25     04
+        ..............................................................................
+        :     1             1:     1             1:     1      1       :     1
+<MOO>   :    40     99     35:    67     14     47:    27     55     83:    23     26
+        :    37     51     19:    09     41     04:    54     50     34:    59     29
+        ..............................................................................
+        :                    :            1       :                   1:            1
+<MER>   :    20     99     25:     6     75     14:    33     43     15:    74     72
+        :    33     00     51:    00     50     05:    16     00     16:    51     22
+        ..............................................................................
+        :            1       :            1       :            1      1:     1      1
+<VEN>   :    38     57     32:    64     17     44:    25     01     74:    33     28
+        :    12     45     54:    45     05     40:    29     45     01:    36     53
+        ..............................................................................
+        :            1       :            1       :                   1:     1      1
+<MAR>   :    17     37     12:    44     37     24:     5     81     53:    13     49
+        :    53     26     35:    25     24     20:    10     26     42:    17     12
+        ..............................................................................
+        :                    :            1       :                   1:            1
+<JUP>   :    21     97     27:     4     77     15:    34     41     14:    73     71
+        :    47     45     05:    45     05     20:    30     46     02:    37     08
+        ..............................................................................
+        :            1       :     1              :            1      1:     1
+<SAT>   :    76     64     71:    02     78     82:    63     39     47:    71     90
+        :    21     06     03:    54     56     49:    38     54     50:    45     44
+        ..............................................................................
+        :            1       :     1              :            1      1:     1
+<URA>   :    91     49     85:    17     64     97:    78     54     33:    73     76
+        :    01     27     42:    33     17     28:    17     33     11:    36     05
+        ..............................................................................
+        :                    :            1       :                    :            1
+<NEP>   :    57     62     62:    30     47     51:    70      6     78:    37     35
+        :    28     04     46:    56     14     01:    11     05     21:    56     26
+        ..............................................................................
+        :                    :            1       :                    :            1
+<PLU>   :    62     57     67:    35     42     55:    75      1     73:    33     30
+        :    24     08     42:    52     18     57:    07     09     25:    00     30
+        ..............................................................................
+        :     1             1:     1             1:     1              :
+<NNODE> :    51     32     56:    25     53     45:    64     88     15:    56     41
+        :    37     04     55:    04     06     09:    20     04     48:    13     18
+        ..............................................................................
+        : <SUN>  <MOO>  <MER>: <VEN>  <MAR>  <JUP>: <SAT>  <URA>  <NEP>: <PLU> <NNODE>
+```
+
+### Block 37: LIST of midpoint tables, 8.01.1895 (Example 7)
+- pdf_page 289, printed XIX-56. Facsimile (reduced).
+- Keys: "(shift normal) [TABLE] (shift lighted) [LIST] [C2] [<SUN>] [MDPT] [C1] [<SUN>] [ENTER]" "(both C1 and C2 should be NATAL)".
+
+```
+C2 NATAL DRDT 08.01.1895      12.00
+
+C2 NATAL TROP P.LONG PLAC 10B
+<SUN> MID PT C1 <SUN>
+
+```
+```
+        : <SUN>  <MOO>  <MER>: <VEN>  <MAR>  <JUP>: <SAT>  <URA>  <NEP>: <PLU> <NNODE>
+        ..............................................................................
+        :    11     12     14:    28     29     08:    18     10     04:    24     05
+<SUN>   : <LEO>  <GEM>  <LEO>: <CAN>  <LIB>  <LEO>: <LEO>  <CAN>  <GEM>: <GEM>  <SCO>
+        :    54     08     34:    39     33     41:    16     08     00:    13     27
+        ..............................................................................
+        :    18     19     21:    05     06     15:    25     17     11:    01     12
+<MOO>   : <LIB>  <AQU>  <LIB>: <LIB>  <CAP>  <LIB>: <LIB>  <PIS>  <AQU>: <PIS>  <CAP>
+        :    57     11     36:    41     36     43:    18     10     02:    15     29
+        ..............................................................................
+        :    03     03     06:    20     21     00:    10     01     25:    16     27
+<MER>   : <LEO>  <GEM>  <LEO>: <CAN>  <LIB>  <LEO>: <LEO>  <CAN>  <TAU>: <GEM>  <ARI>
+        :    45     59     24:    29     24     31:    06     58     50:    03     18
+        ..............................................................................
+        :    03     03     06:    20     21     00:    09     01     25:    15     27
+<VEN>   : <VIR>  <CAN>  <VIR>: <LEO>  <SCO>  <VIR>: <VIR>  <LEO>  <GEM>: <CAN>  <SCO>
+        :    37     51     16:    21     16     24:    59     51     43:    55     10
+        ..............................................................................
+        :    23     23     26:    10     11     20:    29     21     15:    05     17
+<MAR>   : <LEO>  <GEM>  <LEO>: <LEO>  <SCO>  <LEO>: <LEO>  <CAN>  <GEM>: <CAN>  <SCO>
+        :    31     44     10:    15     09     17:    52     44     36:    49     03
+        ..............................................................................
+        :    03     04     06:    20     21     00:    10     02     25:    16     27
+<JUP>   : <LEO>  <GEM>  <LEO>: <CAN>  <LIB>  <LEO>: <LEO>  <CAN>  <TAU>: <GEM>  <ARI>
+        :    53     07     32:    37     32     39:    14     06     58:    11     25
+        ..............................................................................
+        :    23     23     25:    09     10     19:    29     21     15:    05     16
+<SAT>   : <VIR>  <CAP>  <VIR>: <VIR>  <SAG>  <VIR>: <VIR>  <LEO>  <CAP>: <LEO>  <SAG>
+        :    02     16     41:    46     41     49:    24     16     08:    20     35
+        ..............................................................................
+        :    00     00     03:    17     18     27:    06     28     22:    12     23
+<URA>   : <LIB>  <AQU>  <LIB>: <VIR>  <SAG>  <VIR>: <LIB>  <LEO>  <CAP>: <AQU>  <SAG>
+        :    23     37     02:    07     02     09:    44     36     28:    41     56
+        ..............................................................................
+        :    16     16     18:    02     03     12:    22     14     08:    28     09
+<NEP>   : <CAN>  <TAU>  <CAN>: <CAN>  <ARI>  <CAN>: <CAN>  <GEM>  <TAU>: <TAU>  <ARI>
+        :    00     22     47:    52     47     54:    29     21     14:    26     41
+        ..............................................................................
+        :    13     13     16:    00     01     10:    20     11     05:    25     07
+<PLU>   : <CAN>  <TAU>  <CAN>: <CAN>  <ARI>  <CAN>: <CAN>  <GEM>  <TAU>: <TAU>  <ARI>
+        :    40     54     19:    24     19     27:    02     54     46:    58     13
+        ..............................................................................
+        :    29     29     01:    15     16     25:    05     27     21:    11     22
+<NNODE> : <TAU>  <PIS>  <GEM>: <TAU>  <AQU>  <TAU>: <GEM>  <ARI>  <PIS>: <ARI>  <AQU>
+        :    07     21     46:    51     46     54:    29     21     13:    25     40
+        ..............................................................................
+        : <SUN>  <MOO>  <MER>: <VEN>  <MAR>  <JUP>: <SAT>  <URA>  <NEP>: <PLU> <NNODE>
+```
+
+### Block 38: LIST of midpoint tables, 8.02.1895
+- pdf_page 290, printed XIX-57. Facsimile.
+
+```
+C2 NATAL DRDT 08.02.1895      12.00
+
+C2 NATAL TROP P.LONG PLAC 10B
+<SUN> MID PT C1 <SUN>
+
+```
+```
+        : <SUN>  <MOO>  <MER>: <VEN>  <MAR>  <JUP>: <SAT>  <URA>  <NEP>: <PLU> <NNODE>
+        ..............................................................................
+        :    12     12     15:    29     00     09:    18     10     04:    24     05
+<SUN>   : <LEO>  <GEM>  <LEO>: <CAN>  <SCO>  <LEO>: <LEO>  <CAN>  <GEM>: <GEM>  <SCO>
+        :    23     37     02:    07     02     10:    45     37     29:    41     56
+        ..............................................................................
+        :    25     25     27:    11     12     21:    01     23     17:    07     18
+<MOO>   : <LIB>  <AQU>  <LIB>: <LIB>  <CAP>  <LIB>: <SCO>  <PIS>  <AQU>: <PIS>  <CAP>
+        :    11     25     50:    55     50     58:    33     25     17:    29     44
+        ..............................................................................
+        :    04     04     07:    21     22     01:    10     02     26:    16     28
+<MER>   : <LEO>  <GEM>  <LEO>: <CAN>  <LIB>  <LEO>: <LEO>  <CAN>  <TAU>: <GEM>  <ARI>
+        :    36     50     16:    20     15     23:    58     50     42:    55     09
+        ..............................................................................
+        :    03     04     06:    20     21     00:    10     02     26:    16     27
+<VEN>   : <VIR>  <CAN>  <VIR>: <LEO>  <SCO>  <VIR>: <VIR>  <LEO>  <GEM>: <CAN>  <SCO>
+        :    59     13     38:    43     38     45:    21     13     05:    17     32
+        ..............................................................................
+        :    23     24     26:    10     11     20:    00     22     15:    06     17
+<MAR>   : <LEO>  <GEM>  <LEO>: <LEO>  <SCO>  <LEO>: <VIR>  <CAN>  <GEM>: <CAN>  <SCO>
+        :    49     03     29:    33     28     36:    11     03     55:    08     22
+        ..............................................................................
+        :    03     04     06:    20     21     00:    10     02     26:    16     27
+<JUP>   : <LEO>  <GEM>  <LEO>: <CAN>  <LIB>  <LEO>: <LEO>  <CAN>  <TAU>: <GEM>  <ARI>
+        :    59     13     38:    43     38     46:    21     13     05:    17     32
+        ..............................................................................
+        :    23     23     25:    09     10     19:    29     21     15:    05     16
+<SAT>   : <VIR>  <CAP>  <VIR>: <VIR>  <SAG>  <VIR>: <VIR>  <LEO>  <CAP>: <LEO>  <SAG>
+        :    04     17     43:    47     42     50:    25     17     09:    22     36
+        ..............................................................................
+        :    00     00     03:    17     18     27:    06     28     22:    12     23
+<URA>   : <LIB>  <AQU>  <LIB>: <VIR>  <SAG>  <VIR>: <LIB>  <LEO>  <CAP>: <AQU>  <SAG>
+        :    23     37     02:    07     02     09:    45     37     29:    41     56
+        ..............................................................................
+        :    16     16     18:    02     03     12:    22     14     08:    28     09
+<NEP>   : <CAN>  <TAU>  <CAN>: <CAN>  <ARI>  <CAN>: <CAN>  <GEM>  <TAU>: <TAU>  <ARI>
+        :    09     23     48:    53     48     55:    30     22     14:    27     41
+        ..............................................................................
+        :    13     13     16:    00     01     10:    20     11     05:    25     07
+<PLU>   : <CAN>  <TAU>  <CAN>: <CAN>  <ARI>  <CAN>: <CAN>  <GEM>  <TAU>: <TAU>  <ARI>
+        :    41     55     20:    25     20     27:    02     54     46:    59     13
+        ..............................................................................
+        :    29     29     01:    15     16     25:    05     27     21:    11     22
+<NNODE> : <TAU>  <PIS>  <GEM>: <TAU>  <AQU>  <TAU>: <GEM>  <ARI>  <PIS>: <ARI>  <AQU>
+        :    04     18     44:    48     43     51:    26     18     10:    23     37
+        ..............................................................................
+        : <SUN>  <MOO>  <MER>: <VEN>  <MAR>  <JUP>: <SAT>  <URA>  <NEP>: <PLU> <NNODE>
+```
+
+### Block 39: LIST of Arabian parts, SEC to natal, first table (Example 8)
+- pdf_page 292, printed XIX-59. Facsimile.
+- Keys (p. XIX-58): "*1240"; "(shift lighted) [SEC] (shift normal) [DATE] [8] [.] [7] [.] [1] [8] [6] [1] [ENTER]"; "(shift normal) [TABLE] (shift lighted) [LIST] [<SUN>] [PART] [NATAL] [<SUN>] [PART] [NATAL] (shift normal) [HSE] [1] [ENTER]".
+- Gloss: "Progressed Sun-part-Natal Sun equals 26°38' Leo, Progressed Sun-part-Natal Moon equals 27°06' Aries".
+
+```
+C1 SEC DRDT 08.08.1860      5.51.35
+
+C1 SEC TROP P.LONG PLAC 10B <SUN>
+PART NATAL <SUN> PART NATAL H01
+
+```
+```
+        : <SUN>  <MOO>  <MER>: <VEN>  <MAR>  <JUP>: <SAT>  <URA>  <NEP>: <PLU> <NNODE>
+        ..............................................................................
+        :    26     27     01:    00     01     20:    09     23     10:    21     13
+<SUN>   : <LEO>  <ARI>  <VIR>: <LEO>  <AQU>  <LEO>: <VIR>  <GEM>  <ARI>: <TAU>  <AQU>
+        :    38     06     56:    06     56     11:    21     05     49:    14     44
+        ..............................................................................
+        :    15     15     20:    18     20     08:    27     11     29:    09     02
+<MOO>   : <SAG>  <LEO>  <SAG>: <SCO>  <TAU>  <SAG>: <SAG>  <LIB>  <CAN>: <VIR>  <GEM>
+        :    10     38     28:    38     28     43:    53     37     21:    46     15
+        ..............................................................................
+        :    23     23     28:    26     28     16:    05     19     07:    17     10
+<MER>   : <LEO>  <ARI>  <LEO>: <CAN>  <CAP>  <LEO>: <VIR>  <GEM>  <ARI>: <TAU>  <AQU>
+        :    05     33     23:    33     23     38:    48     32     16:    41     11
+        ..............................................................................
+        :    24     24     29:    27     29     17:    06     20     08:    18     11
+<VEN>   : <VIR>  <TAU>  <VIR>: <LEO>  <AQU>  <VIR>: <LIB>  <CAN>  <TAU>: <GEM>  <PIS>
+        :    12     40     31:    40     30     45:    55     39     23:    49     18
+        ..............................................................................
+        :    22     22     27:    25     27     15:    05     18     06:    17     09
+<MAR>   : <PIS>  <SCO>  <PIS>: <AQU>  <LEO>  <PIS>: <ARI>  <CAP>  <SCO>: <SAG>  <VIR>
+        :    27     54     45:    54     44     59:    10     54     38:    03     32
+        ..............................................................................
+        :    03     04     09:    07     09     27:    16     00     18:    28     20
+<JUP>   : <VIR>  <TAU>  <VIR>: <LEO>  <AQU>  <LEO>: <VIR>  <CAN>  <ARI>: <TAU>  <AQU>
+        :    50     17     08:    17     07     22:    33     17     01:    26     55
+        ..............................................................................
+        :    14     15     20:    18     20     08:    27     11     28:    09     01
+<SAT>   : <LEO>  <ARI>  <LEO>: <CAN>  <CAP>  <LEO>: <LEO>  <GEM>  <PIS>: <TAU>  <AQU>
+        :    45     13     03:    13     03     18:    28     12     56:    21     50
+        ..............................................................................
+        :    01     01     06:    04     06     24:    13     27     15:    25     18
+<URA>   : <SCO>  <CAN>  <SCO>: <LIB>  <ARI>  <LIB>: <SCO>  <LEO>  <GEM>: <CAN>  <ARI>
+        :    07     34     25:    34     24     39:    50     34     18:    43     12
+        ..............................................................................
+        :    13     13     18:    16     18     06:    26     09     27:    08     00
+<NEP>   : <CAP>  <VIR>  <CAP>: <SAG>  <GEM>  <CAP>: <CAP>  <SCO>  <LEO>: <LIB>  <CAN>
+        :    26     53     44:    53     43     58:    09     53     37:    02     31
+        ..............................................................................
+        :    02     03     08:    06     08     26:    15     29     17:    27     20
+<PLU>   : <SAG>  <LEO>  <SAG>: <SCO>  <TAU>  <SCO>: <SAG>  <VIR>  <CAN>: <LEO>  <TAU>
+        :    59     27     18:    27     17     32:    42     26     11:    36     05
+        ..............................................................................
+        :    10     10     15:    13     15     04:    23     06     24:    05     27
+<NNODE> : <PIS>  <SCO>  <PIS>: <AQU>  <LEO>  <PIS>: <PIS>  <CAP>  <LIB>: <SAG>  <LEO>
+        :    31     59     50:    59     49     04:    15     59     43:    08     37
+        ..............................................................................
+        : <SUN>  <MOO>  <MER>: <VEN>  <MAR>  <JUP>: <SAT>  <URA>  <NEP>: <PLU> <NNODE>
+```
+
+### Block 40: LIST of Arabian parts, natal to SEC (Example 8a)
+- pdf_page 293, printed XIX-60. Facsimile (small).
+- Keys: "(shift lighted) [*] (shift normal) [3] [0] [0] [2] [ENTER]" (p. XIX-59); "(shift normal) [TABLE] (shift lighted) [LIST] [NATAL] [<SUN>] [PART] [SEC] [<SUN>] [ENTER]".
+- Gloss (p. XIX-61): "Natal Sun-Part-Progressed Sun equals 28°33' Leo, Natal Sun-Part-Progressed Moon equals 10°01' Taurus".
+
+```
+C1 SEC DRDT 08.08.1860      5.51.35
+
+C1 NATAL TROP P.LONG PLAC 10B
+<SUN> PART SEC <SUN> PART NATAL H01
+
+```
+```
+        : <SUN>  <MOO>  <MER>: <VEN>  <MAR>  <JUP>: <SAT>  <URA>  <NEP>: <PLU> <NNODE>
+        ..............................................................................
+        :    28     10     02:    00     02     21:    10     24     11:    22     14
+<SUN>   : <LEO>  <TAU>  <VIR>: <LEO>  <AQU>  <LEO>: <VIR>  <GEM>  <ARI>: <TAU>  <AQU>
+        :    33     01     06:    59     45     22:    26     05     46:    12     40
+        ..............................................................................
+        :    28     09     01:    00     02     20:    09     23     11:    21     14
+<MOO>   : <SAG>  <VIR>  <CAP>: <SAG>  <GEM>  <SAG>: <CAP>  <LIB>  <LEO>: <VIR>  <GEM>
+        :    05     34     38:    31     17     54:    59     37     18:    44     12
+        ..............................................................................
+        :    23     04     26:    25     27     16:    05     18     06:    16     09
+<MER>   : <LEO>  <TAU>  <LEO>: <CAN>  <CAP>  <LEO>: <VIR>  <GEM>  <ARI>: <TAU>  <AQU>
+        :    15     43     48:    41     26     03:    08     46     27:    54     22
+        ..............................................................................
+        :    25     06     28:    27     29     17:    06     20     08:    18     11
+<VEN>   : <VIR>  <GEM>  <VIR>: <LEO>  <AQU>  <VIR>: <LIB>  <CAN>  <TAU>: <GEM>  <PIS>
+        :    05     33     38:    31     17     54:    58     37     18:    44     12
+        ..............................................................................
+        :    23     04     26:    25     27     16:    05     18     06:    16     09
+<MAR>   : <PIS>  <SAG>  <PIS>: <AQU>  <LEO>  <PIS>: <ARI>  <CAP>  <SCO>: <SAG>  <VIR>
+        :    15     44     48:    41     27     04:    08     47     28:    54     22
+        ..............................................................................
+        :    05     16     08:    07     09     27:    16     00     18:    28     21
+<JUP>   : <VIR>  <TAU>  <VIR>: <LEO>  <AQU>  <LEO>: <VIR>  <CAN>  <ARI>: <TAU>  <AQU>
+        :    08     29     33:    26     12     49:    53     32     13:    39     07
+        ..............................................................................
+        :    15     27     19:    18     20     08:    27     11     29:    09     01
+<SAT>   : <LEO>  <ARI>  <LEO>: <CAN>  <CAP>  <LEO>: <LEO>  <GEM>  <PIS>: <TAU>  <AQU>
+        :    50     18     23:    16     02     39:    43     22     03:    29     57
+        ..............................................................................
+        :    02     13     05:    04     06     24:    13     27     15:    25     18
+<URA>   : <SCO>  <CAN>  <SCO>: <LIB>  <ARI>  <LIB>: <SCO>  <LEO>  <GEM>: <CAN>  <ARI>
+        :    06     34     39:    32     18     55:    59     38     19:    45     13
+        ..............................................................................
+        :    14     25     17:    16     18     07:    26     09     27:    08     00
+<NEP>   : <CAP>  <VIR>  <CAP>: <SAG>  <GEM>  <CAP>: <CAP>  <SCO>  <LEO>: <LIB>  <CAN>
+        :    22     50     55:    48     34     10:    15     53     35:    01     29
+        ..............................................................................
+        :    03     15     07:    06     08     26:    15     29     17:    27     20
+<PLU>   : <SAG>  <LEO>  <SAG>: <SCO>  <TAU>  <SCO>: <SAG>  <VIR>  <CAN>: <LEO>  <TAU>
+        :    57     25     30:    23     08     45:    50     28     09:    36     04
+        ..............................................................................
+        :    11     22     15:    13     15     04:    23     06     24:    05     27
+<NNODE> : <PIS>  <SCO>  <PIS>: <AQU>  <LEO>  <PIS>: <PIS>  <CAP>  <LIB>: <SAG>  <LEO>
+        :    28     56     01:    53     39     16:    21     59     40:    06     34
+        ..............................................................................
+        : <SUN>  <MOO>  <MER>: <VEN>  <MAR>  <JUP>: <SAT>  <URA>  <NEP>: <PLU> <NNODE>
+```
+
+### Blocks 41-45: LIST of charts (business-opening example)
+- pdf_pages 296-298, printed XIX-63 to XIX-65. Facsimile.
+- Keys (p. XIX-62): "(shift normal) [DATE] [3] [.] [2] [1] [.] [1] [9] [7] [9] [ENTER]"; "[TIME] [1] [6] [.] [0] [0] [ENTER]"; latitude 42N15, longitude 71W07 "in the standard manner"; "(shift lighted) [INTVL] (shift normal) [1] [ENTER]"; "*3300"; "*1200"; "(shift lighted) [LIST] [CHART] [ENTER]".
+- Input: "I have a client who wants to start a business ... 11:00 AM opening ... (location: Hyde Park, MA)".
+- Note: in every listed chart, the second header line keeps `DATE  3.21.1979 GMT` (the start date) while the `DRDT` line advances.
+
+Block 41 (p. 296, XIX-63):
+```
+C1 NATAL DRDT 03.21.1979      16.00
+
+C1 NATAL TROP P.LONG PLAC
+DATE  3.21.1979 GMT          16
+LAT      42°15'N  LONG     71°07'W
+00<ARI>26 22
+.------------21<ARI>41--------16<PIS>22--------19<AQU>43-----------.
+:                 :<MAR>17<PIS>12  :<VEN>21<AQU>07  :                 :
+:                 :<SNODE?>17<PIS>24                :                 :
+:                 :<SUN>00<ARI>26  :                :                 :
+:                 :<MER>05<ARI>46R :                :                 :
+:                 :<POF>11<ARI>55  :                :                 :
+02<GEM>56---------+----------------+----------------+--------28<CAP>33
+09<CAN>26---------:                                 :---------09<CAP>26
+:                 :                                 :<MOO>02<CAP>55   :
+:                 :                                 :<NEP>20<SAG>30R† :
+28<CAN>33---------+----------------+----------------+--------02<SAG>56
+:<JUP>29<CAN>02R+ :<SAT>09<VIR>00R :<NNODE>17<VIR>24:<URA>20<SCO>43R  :
+:                 :                :<PLU>18<LIB>19R :                 :
+'------------19<LEO>43--------16<VIR>22--------21<LIB>41-----------'
+```
+Text: "We see that the fifth and eleventh houses are intercepted."
+
+Block 42 (p. 296):
+```
+C1 NATAL DRDT 03.22.1979      16.00
+
+C1 NATAL TROP P.LONG PLAC
+DATE  3.21.1979 GMT          16
+LAT      42°15'N  LONG     71°07'W
+01<ARI>25 56
+.------------22<ARI>53--------17<PIS>26--------20<AQU>37-----------.
+:<POF>25<ARI>48   :<MAR>17<PIS>59  :<VEN>22<AQU>19  :                 :
+:                 :<SUN>01<ARI>25  :<SNODE?>17<PIS>24                 :
+:                 :<MER>04<ARI>58R :                :                 :
+04<GEM>01---------+----------------+----------------+--------29<CAP>22
+:                 :                                 :<MOO>16<CAP>57   :
+10<CAN>17---------:                                 :---------10<CAP>17
+:<JUP>29<CAN>01R+ :                                 :<NEP>20<SAG>30R† :
+29<CAN>22---------+----------------+----------------+--------04<SAG>01
+:                 :<SAT>08<VIR>56R :<PLU>18<LIB>18R :<URA>20<SCO>42R  :
+:                 :<NNODE>17<VIR>24:                :                 :
+'------------20<LEO>37--------17<VIR>26--------22<LIB>53-----------'
+```
+Text: "The interception remains."
+
+Block 43 (p. 297, XIX-64), introduced as: "The first chart to appear without a fifth-eleventh interception is for March 28; but now we have a fourth-tenth interception":
+```
+C1 NATAL DRDT 03.28.1979      16.00
+
+C1 NATAL TROP P.LONG PLAC
+DATE  3.21.1979 GMT          16
+LAT      42°15'N  LONG     71°07'W
+07<ARI>22 42
+.------------29<ARI>59--------23<PIS>51--------26<AQU>05-----------.
+:                 :<MER>29<PIS>49R :<VEN>29<AQU>27  :                 :
+:                 :<SUN>07<ARI>22  :<SNODE?>17<PIS>26R                :
+:                 :<MOO>14<ARI>43  :<MAR>22<PIS>41  :                 :
+10<GEM>20---------+----------------+----------------+--------04<AQU>19
+15<CAN>15---------:                                 :---------15<CAP>15
+:<POF>22<CAN>35   :                                 :<NEP>20<SAG>30R† :
+:<JUP>29<CAN>01D+ :                                 :                 :
+04<LEO>19---------+----------------+----------------+--------10<SAG>20
+:                 :<SAT>08<VIR>31R :<PLU>18<LIB>08R :<URA>20<SCO>33R  :
+:                 :<NNODE>17<VIR>26R                :                 :
+'------------26<LEO>05--------23<VIR>51--------29<LIB>59-----------'
+```
+
+Block 44 (p. 297), introduced as: "This interception remains in effect for 11 AM at the location in question until April 3, when finally we get":
+```
+C1 NATAL DRDT 04.03.1979      16.00
+
+C1 NATAL TROP P.LONG PLAC
+DATE  3.21.1979 GMT          16
+LAT      42°15'N  LONG     71°07'W
+13<ARI>18 14
+.------------06<TAU>55--------00<ARI>18--------01<PIS>37-----------.
+:                 :<SUN>13<ARI>18  :<VEN>06<PIS>37  :                 :
+:                 :                :<SNODE?>17<PIS>10R                :
+:                 :                :<MER>26<PIS>19R+:                 :
+:                 :                :<MAR>27<PIS>22  :                 :
+16<GEM>23---------+----------------+----------------+--------09<AQU>15
+:<MOO>04<CAN>56   :                                 :                 :
+20<CAN>06---------:                                 :---------20<CAP>06
+:<JUP>29<CAN>08   :                                 :<NEP>20<SAG>28R† :
+09<LEO>15---------+----------------+----------------+--------16<SAG>23
+:                 :<SAT>08<VIR>09R :<POF>11<LIB>43  :<URA>20<SCO>23R  :
+:                 :<NNODE>17<VIR>10R<PLU>17<LIB>58R :                 :
+'------------01<VIR>37--------00<LIB>18--------06<SCO>55-----------'
+```
+
+Block 45 (p. 298, XIX-65), introduced as: "On April 16, we start having a sixth-twelfth interception":
+```
+C1 NATAL DRDT 04.16.1979      16.00
+
+C1 NATAL TROP P.LONG PLAC
+DATE  3.21.1979 GMT          16
+LAT      42°15'N  LONG     71°07'W
+26<ARI>03 59
+.------------21<TAU>16--------14<ARI>13--------13<PIS>45-----------.
+:                 :<SUN>26<ARI>03  :<SNODE?>16<PIS>47R                :
+:                 :                :<POF>20<PIS>20  :                 :
+:                 :                :<VEN>22<PIS>11  :                 :
+:                 :                :<MER>29<PIS>22D+:                 :
+:                 :                :<MAR>07<ARI>28  :                 :
+28<GEM>40---------+----------------+----------------+--------19<AQU>57
+:<JUP>29<CAN>44   :                                 :                 :
+00<LEO>18---------:                                 :---------00<AQU>18
+19<LEO>57---------+----------------+----------------+--------28<SAG>40
+:<SAT>07<VIR>31R  :<NNODE>16<VIR>47R<PLU>17<LIB>36R :<NEP>20<SAG>20R  :
+:                 :                :<URA>19<SCO>56R :<MOO>16<SAG>06   :
+'------------13<VIR>45--------14<LIB>13--------21<SCO>16-----------'
+```
+Text: "The business should open between April 3 and April 15. Pick the best of the charts without interceptions."
+
+### Blocks 46-50: typeset renderings of printed lines (not facsimiles)
+These are lines the manual says will be printed. They are set in the manual's typewriter font inside the prose, not reproduced from tape.
+
+Block 46 (p. 271, XIX-38). Keys: "(shift normal) [PRINT] [DATE] [8] [.] [7] [.] [1] [8] [6] [0] [ENTER]" (p. XIX-37), "(shift normal) [TIME] [5] [.] [5] [1] [.] [3] [0] [ENTER]", "(shift normal) [ZOD] [1] [.] [3] [X] (shift lighted) [<SUN>] [ENTER]", then [ENTER] repeatedly:
+```
+1 3 X <SUN> = 14 <TAU> 38 16
+1 3 X <MOO> = 16 <TAU> 01 11
+1 3 X <MER> = 00 <GEM> 32 58
+1 4 X <SUN> = 29 <VIR> 31 02
+1 4 x <MOO> = 01 <GEM> 21 44
+```
+(The last line has a lower-case `x` as typeset.)
+
+Block 47 (p. 272, XIX-39). Keys: "(shift normal) [90D] [RECL]", then "(shift lighted) [PRIM] [<SUN>] [ASP] [NATAL] [<SUN>] [ENTER]", then [ENTER]:
+```
+90D = 360°00'
+<SUN> ASP NATAL <SUN>  = 28°12'09"
+<SUN> ASP NATAL <MOO>  = 74°39'
+```
+
+Block 48 (p. 273, XIX-40). Keys: "[PRINT] [AYAN] [RECL]", then "[AYAN] [2] [1] [.] [5] [0] [ENTER]":
+```
+AYAN RECL = 23°20'56"
+AYAN = 21°50'
+```
+
+Block 49 (p. 275, XIX-42). Typeset illustration of the LIST header, with arrows labelled DATE and GMT:
+```
+C1   NATAL   DR DT   02.01.1979      12.00
+```
+
+Block 50 (p. 277, XIX-44). Prose only: "13 <PIS> 31 will be printed as the Moon's position at 13.00 GMT on March 26, 1979."
+
+## 3. Format grammar (as stated or shown in chapter XIX)
+
+### 3.1 Header line 1 (`C1 NATAL TROP P.LONG PLAC [10B]`)
+- p. XIX-26 defines the tokens directly: "C1 NATAL tells you that the table is of data from "Chart One, Natal." TROP means that this chart is in a Tropical zodiac. P LONG means that the coordinate in use is Planetary Longitude (zodiacal degrees). PLAC means that the cusps of C1 Natal are calculated according to Placidus." (The typeset text writes "P LONG" without the dot.)
+- p. XIX-07 callouts give the token roles in order: CHART NUMBER, CHART TYPE, ZODIAC TYPE, COORDINATE, HOUSE SYSTEM.
+- p. XIX-14: the CHART function "first prints a header indicating Chart Number, Chart Type, Zodiac Type, Coordinate, date, time, latitude and longitude for the chart in use".
+- p. XIX-23 ("A full listing of printer notation as used in the CHART function"), typeset:
+  - Chart One ... C1; Chart Two ... C2
+  - Natal ... NATAL; Primary Directions ... PRIM; Secondary Progressions ... SEC; Tertiary Progressions ... TERT; Solar Return ... `<SUN>`RTN; Lunar Return ... `<MOO>`RTN; Solar Arc ... `<SUN>`ARC
+  - Tropical Zodiac ... TROP; Sidereal Zodiac ... SIDL; Heliocentric Zodiac ... HELIO
+  - Planetary Longitude ... P.LONG; Planetary Latitude ... P.LAT; Right Ascension ... RA; Declination ... DECL
+  - Placidus ... PLAC; Dalton ... DALTON; Koch ... KOCH; Porphyry ... PORP; Regiomontanus ... REGIO; Meridian ... MER; Campanus ... CAMP
+  - Stationary Retrograde ... †; Stationary Direct ... +
+  - The dot in "P.LONG" and "P.LAT" is clearly present at 400 dpi.
+- Primary directions add a token: `C1 PRIM TROP DIR P.LONG PLAC 10B` (block 24, p. XIX-39). The chapter does not explain `DIR`.
+- **Trailing token** `10B` (or `108`, see section 5): it appears on every TABLE/LIST table header (blocks 3-7, 15-16, 19, 21-23, 24, 28-29, 31-40) and never on CHART headers (blocks 1, 8-14, 41-45). **The chapter never explains it.** The keyboard has a key labelled `[10B]` (pp. XIX-39, XIX-45, XIX-52), used in arithmetic such as "[4] [10B] [÷] [60] [ENTER]" -> "0.0666666" and "[4] [5] [10B] [÷] [6] [0] [ENTER]" -> "0.75 ... 45 minutes = 0.75 decimal hours", and "[PRINT] [10B] [1] [+] [1] [ENTER]". Its meaning is not defined in this chapter.
+- Table headers whose first operand is not the selected planet append the operand to line 1: `C1 SEC TROP P.LONG PLAC 10B <SUN>` (blocks 4, 39).
+- Line 2 of a TABLE header echoes the operation: ` <SUN> SCAN <MOO>`, `<SUN> SCAN C1 <SUN>`, ` <SUN> SCAN C1 SEC <SUN>`, `<SUN> ASP <MOO>`, `<MOO> A-ORB <SUN>`, `<SUN> MID PT <MOO>`, `<SUN> PART <MOO> PART H01`, `PART NATAL <SUN> PART NATAL H01`, or a single body/cusp for position tables (`<SUN>`, `H01`).
+
+### 3.2 CHART header lines 2-4
+- `DATE   8.7.1860 GMT     5.51.35`: the date as entered (month.day.year, e.g. "8.7.1860" = Alan Leo; p. XIX-43 glosses `02.02.1979` as "February 2, 1979" and p. XIX-49 glosses `08.01.1895` as "August 1, 1895"), then `GMT` and the time as H.MM.SS. A time entered as 16 prints as `16` (blocks 41-45).
+- `LAT   51°29'30"N  LONG    0°00'30"W`: degrees°minutes'seconds" + N/S and E/W. When the seconds are zero they are omitted (`42°15'N`, `71°07'W`, blocks 41-45).
+- Line 4: the Sun's position: `14<LEO>52 45` = degrees, sign glyph, minutes, space, seconds. p. XIX-15 callout: "Sun's position to seconds of arc".
+- Derived charts add `DRDT 09.11.1860       5?48?42'` (block 9). p. XIX-17: "DR DT means "derived date", i.e., the "as if" birthday for which the chart is actually cast. Refer to p. XII-06. The next number is the GMT for which the derived chart is cast." p. XIX-17 also says: "only two terms have changed from the header of the natal chart ... the date and the 'Chart Type' ... All other data was "carried over" from the natal chart."
+- LIST runs print a separate pre-header `C<n> <TYPE> DRDT MM.DD.YYYY      HH.MM` before each item. In blocks 33-34 an extra token `ST` follows the date (unexplained in the chapter), and the time can print as `20°45'`.
+
+### 3.3 Numeric layout
+- Planet positions in TABLE: `<BODY> = DD<SIGN>MM`, with a two-digit degree (leading zero) and two-digit minutes. Only the Sun carries seconds (`14<LEO>52 45`). The station/motion suffix follows directly (`R`, `R+`, `R†`, `D+`, `D†`). Blocks 7, 15, 28-29.
+- Cusp tables: `H01  = 27<LEO>36` (block 16). The label is `H` + 2 digits.
+- Charts: same `DD<SIGN>MM[suffix]` tokens, preceded by the body glyph.
+- Rounding: the chapter makes **no** statement about rounding or truncation. The value `30` appears as a degree (e.g. `30<CAP>00`, `30<CAN>00`) in blocks 2 and 16.
+- Station notation (p. XIX-15): "the "†" (dagger) that follows the ninth-house retrograde Pluto. This 'dagger' indicates 'Stationary retrograde'. "R†", then, means the same as "RSR" on p. IV-04." and "the "+" (plus) that follows the retrograde Venus in the eleventh house. This 'plus' indicates 'Stationary direct'."R +", then, means the same as "RSD" on p. IV-04." The summary box on p. XIX-16 says: "† - the dagger - means stationary retrograde / + - the plus - means stationary direct / R† - means "retrograding from station-point" / R+ - means "retrograding toward station-point" / D† - means "direct, approaching SR-point" / D+ - means "direct, just leaving SD-point"".
+
+### 3.4 Box chart layout
+- p. XIX-08: "A simple way to read the houses on this square chart is to remember that the succedent houses appear on the four corners". The diagram shows top row 11 10 9 8; left column 12, 1; right column 7, 6; bottom row 2 3 4 5. p. XIX-15 repeats: "Succedent houses appear on the four corners."
+- The cusp of house 10 is printed on the top border at the centre and the cusp of house 1 on the left border (p. XIX-07 callouts; p. XIX-15 "Midheaven", "Ascendant", "Second house cusp"). The other cusps sit on the borders at the box junctions; reading direction per p. XIX-15: "His second house cusp is 17 <VIR> 07, his third house cusp is 12 <LIB> 46, etc., in a counterclockwise direction around the chart."
+- p. XIX-14: "Planets are sorted only according to house position; their actual position within the house (i.e., distance from the cusps) is not spatially indicated. Printing simply starts at the top of the space provided for each house and works down."
+- The chart contents (p. XIX-06, XIX-14) are "cusps, planets, <NNODE>, <SNODE> and <PFORT>".
+- There is no H01..H12 labelling in chart printouts. H-labels occur only in TABLE/LIST output (block 16, block 27) and as the PART reference `H01`.
+
+### 3.5 SCAN / A ORB aspect matrix
+- p. XIX-27: "On the third line of the header, there are four terms: ORB 10 °00' 10.01 11.11". "The first two terms identify the orb in use. It is the "cold-start" orb setting of 10 degrees." "The second two terms identify the aspects DR-70 will search for in the SCAN". "10.01 says "start the SCAN with conjunctions" (aspect #01). 11.11 says "end the SCAN with sesquiquadrates" (aspect #11)." "10.01 - 11.11 includes in its range the whole of DR-70's standard aspect list. (It is possible, however, to select out only certain aspects in a SCAN, e.g. major aspects only, conjunctions only, etc. See Appendix I, p.09 for details on "Selective Aspect Search." The aspects searched are the ones included between the 10.?? setting and the 11.?? setting.)"
+- Default orb: the 10° "cold-start" value (p. XIX-27). The examples reset it to 1° (p. XIX-10, "set the ORB key to 1°"), 2° (p. XIX-49, "[ORB] [2] [ENTER]") and 30' (p. XIX-52, "[ORB] [.] [3] [0] [ENTER]"). The ORB line prints these as `10°00'`, `1°00'`, `2°00'` and `0°30'`. There are no per-aspect orbs in this chapter.
+- Cells (p. XIX-27): "The first aspect found is: 0 degrees of orb / <TRI> type of aspect / 28 minutes of orb". "It is read as "Sun - trine - Moon, with an orb of 0°28'."" The table is read row by row (p. XIX-27/28). The rows are the first operand and the columns the second (p. XIX-28; p. XIX-32 note: "The printer sets first operand terms at the left, and second operand terms across the top of the table; this is exactly the reverse of the auto-enter flow diagrams in section IX.").
+- Column header: `:<SUN> <MOO> <MER>:<VEN> <MAR> <JUP>:<SAT> <URA> <NEP>:<PLU> <NNODE>`, repeated as a footer.
+- A ORB (p. XIX-31): "When used with the printer, the A ORB function never uses the degree-minute format. It prints only the aspects within the orb in use."
+
+### 3.6 ASP matrix
+- p. XIX-30: "The ASP function prints out all aspects in degrees and minutes." "If an angle is less than 100°, the top number in a box reads as degrees, and the lower number reads as minutes." "But if the angle is 100° or more, then it is printed in three parts, as for the Sun - Moon angle above. The "1" at the top means 100°; the "19" in the middle means 19°; the 32 at the bottom means 32'."
+
+### 3.7 Midpoints and parts
+- p. XIX-33: "The midpoints are printer [sic] in the zodiac format. The Sun-Moon midpoint, for example, is at 15°07' Gemini." The cells are degrees / sign / minutes.
+- p. XIX-36: "This table should be read from left to right, e.g., the top line reads: Sun - part - Moon, etc.."
+
+## 4. Notes on comparison with Carlson's header "C1 NATAL TROP P LONG KOCH 200"
+
+1. **Trailing number.** Chapter XIX does not explain any trailing number. On the printouts, the token after the house system appears only on TABLE/LIST headers (never on CHART-function chart headers). It reads `10B` (the last character could also be read `8`, the printer's B and 8 being similar). No `100` and no `200` occur anywhere in the chapter. A keyboard key `[10B]` exists (pp. XIX-39, 45, 52), but its meaning is not defined in this chapter.
+2. **Punctuation.** The printer notation table (p. XIX-23) and the facsimiles print `P.LONG` with a dot. The dot is faint or invisible on a few copies (blocks 5, 14, 19, 29), which matches the typeset prose on p. XIX-26 ("P LONG", no dot). The key cap is "P LON" (p. XIX-21) and the prose uses "P LON" (pp. XIX-24, 32, 35).
+3. **House systems.** These abbreviations appear in the notation table (p. XIX-23): PLAC, DALTON, KOCH, PORP, REGIO, MER, CAMP. Only `PLAC` appears in actual printouts. The house dial position is called "PLACID" (p. XIX-25) and "PLACIDUS" (pp. XIX-46, 49). `KOCH` is therefore attested only in the typeset notation table, not on any printout.
+4. **Labels H01-H12.** These occur in the cusp TABLE (p. XIX-25), formatted `H01  = 27<LEO>36`. Chart-function output never labels houses.
+5. **Header field order.** It matches Carlson's order: chart number, chart type, zodiac, coordinate, house system, then an optional trailing token.
+
+## 5. UNCERTAIN
+
+1. Trailing header token, printed as `10B` throughout (pp. 242, 243, 244, 245, 246, 257, 258, 262, 265, 266, 268, 272, 281, 283, 284, 286, 287, 289, 290, 292, 293). Alternatives: `108`; `100` is less likely. At 400 dpi the last glyph has a flat left side like `B`, but the printer's `8` is similar. The key cap `[10B]` (pp. 272, 278, 285) is clearly typeset `10B`.
+2. p. 244 (block 5) header: the dot in `P?LONG` is not visible. Alternatives: `P.LONG` / `P LONG`.
+3. p. 253 (block 14) header: `P LONG` with the dot not visible. Alternative: `P.LONG`.
+4. p. 262 (block 19) header: `P LONG`, dot not discernible. Alternative: `P.LONG`.
+5. p. 281 (block 29) header: `P LONG`, dot faint. Alternative: `P.LONG`.
+6. p. 293 (block 40) header: the dot after P looks comma-like (`P,LONG`). Alternative: `P.LONG`.
+7. p. 249 (block 9) DRDT time `5?48?42'`: the separators are unclear (`.`/`:`/`'`) and a trailing apostrophe-like mark follows. Alternatives: `5.48.42`, `5°48'42"`.
+8. p. 249 (block 9) Mars `<MAR>22<CAP>58D+`: the `58` is heavily over-inked or retouched (alternative `56`). The suffix on the scan looks like `r'`; `D+` is taken from the manual's text on p. XIX-17.
+9. p. 249 (block 9) `<NNODE>01<AQU>03`: the sign glyph is unclear (alternatives `<SAG>`, `<PIS>`) and `01` is heavily inked.
+10. p. 249 (block 9) `26<AQU>24`: `26` is heavily inked/retouched (alternative `28`).
+11. p. 249 (block 9) Uranus suffix: read `D†` per the text on p. XIX-17; on the scan it is a small `D` plus a dagger-like mark.
+12. p. 250 (block 10) `18<VIR?>40 44`: the sign glyph is an over-inked blob. Alternative: another sign.
+13. p. 246 (block 7) `<URA> = 15<SCO>56D?`: the suffix is a small `D`- or `o`-like character with a raised mark. Alternatives `D+`, `D†`, `D'`.
+14. p. 253 (block 13) `<MER>10<LEO>27`: alternative `18`.
+15. p. 253 (block 13) `DRDT 08.10 1895`: no dot visible between `10` and `1895`. Alternative: `08.10.1895`.
+16. p. 253 (block 14) `DRDT 08.07 1895`: same issue. Alternative: `08.07.1895`.
+17. p. 242 (block 3) and p. 244 (block 5): `<SQQ>` versus `<Q>` cells (SUN-NEP, MOO-SAT on p. 242; SUN-NEP, MAR-MAR, NEP-NNODE on p. 244) were judged by the presence of a bottom stem at 400 dpi. Confidence is high on p. 242 and medium on p. 244.
+18. p. 283 (block 31) MOO-JUP, MOO-PLU, MAR-MOO, URA-NEP, NEP-NNODE: `<SQQ?>`, alternative `<Q>`.
+19. p. 284 (block 32) MOO-MER, VEN-PLU, URA-NEP, NEP-NNODE: `<SQQ?>`, alternative `<Q>`.
+20. p. 283/284: in the remaining `<Q>` cells (MER-PLU, JUP-PLU, SAT-MER, NEP-SAT, PLU-NEP) the glyph is the round Q. Alternative `<SQQ>` (low risk).
+21. p. 262 (block 19) JUP-URA `57 06` and NEP-NNODE `57 06`: the minutes could be `86`. Note that a value of 86 minutes would be impossible, but the reading is left as seen.
+22. p. 262 (block 19) JUP-PLU `88 57`: alternative `08 57` (with or without the hundreds `1`).
+23. p. 262 (block 19) NEP-PLU `40 25`: alternative `48 25`.
+24. p. 262 (block 19): the placement of the hundreds `1` in each cell is medium-confidence (it could be confused with a `:` separator).
+25. p. 265 (block 21) MAR-NNODE `26 <CAP?> 04`: the sign glyph is malformed. Alternatives `<CAP>`/`<SAG>`.
+26. p. 265 (block 21) NEP-NNODE `00 PIS 31`: alternative `08`.
+27. p. 265 (block 21) PLU-NNODE `20 PIS 44`: alternative `28`.
+28. p. 266 (block 22), whole table very faint. Cells marked `?` in the grid:
+    - SUN-MAR deg (02/32)
+    - SUN-SAT min (0?, e.g. 06/09)
+    - SUN-URA deg/min (13/17, 01/31)
+    - SUN-NNODE min (20/28)
+    - MOO-PLU deg/min (07/37, 33/77)
+    - MOO-NNODE min (48/43)
+    - MER-JUP min (04/94)
+    - MER-SAT min (39/79)
+    - MER-URA deg/min (07/37, 31/71)
+    - MER-PLU min (36/56)
+    - VEN-MER deg (08/09)
+    - VEN-MAR min (18/13)
+    - VEN-SAT min (01/11)
+    - VEN-URA deg (03/33)
+    - VEN-PLU min (5?)
+    - MAR-NNODE deg (19/18)
+    - JUP-NEP deg (25/28)
+    - JUP-PLU min (50/58)
+    - JUP-NNODE deg/min (28/29, 05/06)
+    - SAT-MAR deg (19/10)
+    - URA-MAR min (03/02)
+    - PLU-PLU deg (26/25)
+29. p. 266 (block 22), all other cells: low-to-medium confidence because of faint printing; 3/8, 0/8 and 5/6 confusions are possible anywhere.
+30. p. 287 (blocks 35-36): every hundreds-digit `1` placement is low-confidence, and 0/8 confusions are possible (e.g. block 35 NEP-URA `6 03`, PLU-URA `1 08`; block 36 SAT-VEN `02 54`).
+31. p. 287 block 35 SUN-JUP `0 31`: alternative `8 31`.
+32. p. 293 (block 40):
+    - SUN-MOO `10`: alternative `18`. The typeset gloss on p. XIX-61 says 10°01' Taurus.
+    - SUN-MER min `06`: alternative `05`.
+    - MOO-JUP deg `20`: overstruck, alternative `29`.
+    - NEP-NNODE min `29`: alternative `20`.
+33. p. 292 (block 39) MOO-NEP `29 CAN 21` and SAT-NEP `28 PIS 56`: medium confidence (`28`/`29`).
+34. Glyph `<SNODE?>` in blocks 41-45 (pp. 296-298). It is a blurred heart/W-shaped glyph next to `17<PIS>2x`. Alternatives: `<URA>`, `<NEP>`. It is read as the node only because every other body in those charts is accounted for and SNODE would otherwise be missing.
+35. Glyph `<SNODE>` (blocks 2, 9, 11, 12, 13, 14): the label is inferred, not stated by the manual. The glyph is the inverted form of the ☊ glyph.
+36. Block 41 `<JUP>29<CAN>02R+` and block 42 `<JUP>29<CAN>01R+`: the raised mark after `R` is small. Alternatives `R†` or a speck. Block 43 `<JUP>29<CAN>01D+`: the suffix looks like `D` + raised mark. Alternative `D†`.
+37. Block 41/42 `<NEP>20<SAG>30R†`: the suffix looks like `Rd`/`R†`. Alternative `R+`.
+38. Block 44 `<MER>26<PIS>19R+` and block 45 `<MER>29<PIS>22D+`: the raised mark is unclear (`+`/`†`).
+39. Spacing: the exact number of spaces between header fields (e.g. `DATE   8.7.1860 GMT     5.51.35`, `ORB      10°00'     10.01     11.11`, DRDT lines) is estimated, ±1 space.
+40. Degree character: rendered `°`. On the tape it is a small raised dot-matrix glyph, which looks like `"` in the low-resolution images.
+
+### Marks not part of the printed text (possible annotations, retouching or scan artefacts)
+- p. 249: heavy over-inking or retouching on `26` (6th-house cusp), on Mars `22<CAP>58` and its suffix, and on `01` of the NNODE in the secondary chart. It may be a previous owner's pen retouching; not certain.
+- p. 252: a small caret-like mark above the `<LEO>` glyph of `05<LEO>19`; a speck or pen mark.
+- p. 268: a small arrow-like pen mark below the MER row near the VEN column.
+- p. 290: small comma/dot marks just left of several digits in the MER column of block 38; probably specks.
+- p. 285: the page number "XIX- 52" has a retouched-looking "2".
+- p. 257: a vertical paste-up line through the `=` column (production artefact).
+- p. 244: a stray dot in the MER row near the VEN column boundary (speck).
+- No clear handwritten words or numerals by a previous owner were found in this chapter.
