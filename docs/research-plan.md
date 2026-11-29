@@ -8,6 +8,8 @@ estado: provisorio
 
 # Plano de pesquisa
 
+> A ordem de trabalho vigente está no [roadmap](roadmap.md), que prevalece sobre este documento quanto a prioridade.
+
 A pergunta central é: **o que o DR-70 calcula, e como?** Tudo o mais serve a ela.
 
 ## 1. Frentes

@@ -159,3 +159,11 @@ Leitura inicial em 2026-11-20.
 
 - Tim Smith, *Digicomp's DR-70: The First Astrological Desktop Computer*, n.º 1, inverno de 1978, pp. 57–58 impressas, folhas 68–69 do PDF. A nota editorial atribui a Smith o desenvolvimento do DR-70. [Fac-símile da coletânea do editor](https://assets.libsyn.com/show/59251/Matrix_Magazine_1-4.pdf#page=68).
 - O artigo descreve CPU de 8 bits, 28K bytes de ROM por máscara, 1K bytes de RAM, firmware escrito majoritariamente em assembly, dois comandos de exemplo, um manual e uma impressora companheira. O modelo da CPU, o conteúdo da ROM, o manual e uma saída instrumental identificada seguem por localizar. [Leitura, contraprovas e custódia do PDF](tim-smith-matrix-1978.md).
+
+## F19. Manual do DR-70 (Digicomp Research Corporation, 1978)
+
+- [PDF hospedado em dvq.com](https://www.dvq.com/docs/manuals/dr70.pdf): 363 páginas, 58.421.248 bytes, SHA-256 `ee03b5e0803e120d9e6c7fcc387180524ec684207a0259210ccf7b16b4ff3a90`, baixado em 29/11/2026. Digitalização em imagem, **sem camada de texto**; os metadados do PDF indicam criação em julho de 2012. Quem digitalizou e de qual exemplar do manual não está declarado no arquivo.
+- **Inspecionado visualmente:** a folha 3 do PDF traz o título *A DR-70 Primer: Natal Chart, Secondary Progressions, Transits* e a nota "© Digicomp Research Corporation, 1978". A folha 9 (p. 5 impressa) usa Jimmy Carter como exemplo de ajuste de hora para GMT. A folha 258 (p. "XIX- 25") reproduz uma saída da impressora com cabeçalho `C1 NATAL TROP P.LONG PLAC 100` e campos `H01`–`H12`.
+- **Grau:** referência do fabricante, conforme o [roadmap](roadmap.md). Não é observação instrumental de exemplar identificado e não preenche `observations.json`. O exemplar escaneado tem anotações manuscritas de um dono anterior, que não são texto do manual.
+- **Direitos:** obra de 1978 com aviso de copyright; o PDF **não entra no Git**. O repositório guarda hash, localizador de página e transcrição analítica.
+- **Efeito sobre fontes anteriores:** é o manual que **F18** menciona e que o README dava por recuperar. [Índice de páginas](manual-1978-indice.md).
