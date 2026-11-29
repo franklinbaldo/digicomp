@@ -2,7 +2,7 @@
 type: Documento
 title: Digicomp — arqueologia digital do DR-70
 description: Apresentação, objetivos e estado da pesquisa sobre o computador astrológico Digicomp DR-70.
-timestamp: 2026-11-20T00:00:00-04:00
+timestamp: 2026-11-29T18:20:00-04:00
 estado: provisorio
 ---
 
@@ -29,7 +29,7 @@ A reprodução visual do aparelho é secundária. O projeto **não** é uma calc
 | Software, efemérides, sistemas de casas | A edição de 1978 descreve firmware principalmente em assembly e anuncia seis sistemas de casas. Código e algoritmos ainda por recuperar. [Fonte de 1978](docs/tim-smith-matrix-1978.md). |
 | ROM/código original recuperado | **0 artefatos autenticados**; arquitetura de firmware desconhecida. |
 | Observações instrumentais reproduzíveis | **0 casos golden**; [`observations.json`](data/fidelity/observations.json) contém `observations: []`. |
-| Manuais | Smith descreve um manual com mapas de exemplo e apêndices de teclas. O Calcuseum fotografa um impresso de instruções com o L606. O conteúdo do manual segue por recuperar. |
+| Manuais | [Manual do fabricante de 1978 recuperado](docs/dr70-manual-1978.md), com exemplos de visor, teclado e impressão. Os testes são documentais, sem sessão instrumental autenticada. |
 | Ligação com Joan Quigley | Testemunhos atribuídos a Nicky/Nicki Michaels: **ela** operava DR-70 e fornecia mapas a Quigley (1988/2004); sem impressões autenticadas ou posse por Quigley demonstrada. |
 
 ## Como examinar uma evidência

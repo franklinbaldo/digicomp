@@ -2,7 +2,7 @@
 type: Documento
 title: DR-70 — exemplares públicos, operadores e sinais da interface
 description: Inventário conservador de registros de aparelhos, fotografias e uso contemporâneo, sem atribuição de ROM ou deduplicação não comprovada.
-timestamp: 2026-11-20T00:00:00-04:00
+timestamp: 2026-11-29T18:20:00-04:00
 estado: provisorio
 ---
 
@@ -36,6 +36,8 @@ No [Calcuseum](https://www.calcuseum.com/scrapbook/BONUS/10925/1.htm) há cinco 
 - [Plaqueta](https://www.calcuseum.com/scrapbook/BITMAP/BONUS/10925/_SMD47726.JPG): identificação do modelo/série. Não permite inferir CPU ou tipo de memória.
 
 ### Saída publicada em 1985: pista, não corpus pronto
+
+**Controle novo de formato:** a seção XIX do [manual do fabricante de 1978](dr70-manual-1978.md#impressora-e-carlson-30) contém mapa em caixas, tabela de casas H01–H12 e grade SCAN/ORB visualmente compatíveis com Carlson. Isso não demonstra que os painéis de Carlson sejam folhas diretamente impressas ou que não tenham sido compostos editorialmente.
 
 O artigo de Carlson contém na página **419, fig. 1**, um *natal chart* gerado por computador, com cabeçalhos como `C1 NATAL TROP P LONG KOCH 200` e campos de casas `H01`–`H12`. Na página **420** o autor diz que os mapas do experimento foram construídos usando o DR-70; na página **422** identifica nominalmente Michael Caveney e Chris Nelson como operadores.
 
