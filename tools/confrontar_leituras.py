@@ -3,7 +3,7 @@
 Uso: python3 -I tools/confrontar_leituras.py LEITURA_1.json LEITURA_2.json SAIDA.json
 
 Cada leitura é uma lista de impressões {folha, ordem, linhas_cabecalho, itens}.
-A saída traz, por impressão, cada campo com o estado "coincide" ou "diverge".
+A saída traz, por folha, cada campo com o estado "coincide" ou "diverge".
 Nada é corrigido nem calculado: divergência se resolve olhando a imagem.
 """
 import json
@@ -16,7 +16,14 @@ def normalizar(texto):
 
 
 def indexar(leitura):
-    return {(p["folha"], p["ordem"]): p for p in leitura}
+    """Agrupa por folha: leitores diferentes dividem a mesma página em
+    impressões de modos diferentes, então a unidade do confronto é a folha."""
+    por_folha = {}
+    for p in sorted(leitura, key=lambda p: (p["folha"], p["ordem"])):
+        alvo = por_folha.setdefault(p["folha"], {"linhas_cabecalho": [], "itens": []})
+        alvo["linhas_cabecalho"] += p.get("linhas_cabecalho", [])
+        alvo["itens"] += p.get("itens", [])
+    return por_folha
 
 
 def confrontar_listas(a, b):
@@ -54,7 +61,7 @@ def main(caminho_1, caminho_2, caminho_saida):
         for campo in cab + itens:
             total += 1
             iguais += campo["estado"] == "coincide"
-        saida.append({"folha": chave[0], "ordem": chave[1],
+        saida.append({"folha": chave,
                       "so_em": None if p1 and p2 else ("leitura_1" if p1 else "leitura_2"),
                       "linhas_cabecalho": cab, "itens": itens})
     json.dump(saida, open(caminho_saida, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
