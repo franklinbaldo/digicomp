@@ -80,6 +80,6 @@ O pedido é pequeno e específico: fotos legíveis da placa, uma impressão com 
 | Marco | Estado em 29/11/2026 |
 | --- | --- |
 | M0 | Concluído: [F19](sources.md) e [índice de páginas](manual-1978-indice.md) |
-| M1 | Próximo |
+| M1 | Primeira leitura feita: [especificação operacional](especificacao/README.md). Não concluído: restam itens inferidos e as [pendências](especificacao/pendencias.md) para a segunda leitura |
 | M2–M5 | Não iniciados |
 | M6 | Aguarda decisão do mantenedor |

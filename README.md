@@ -43,6 +43,7 @@ A figura 1 de Carlson (1985) **não está autenticada como impressão literal do
 - [Catálogo de fontes](docs/sources.md): o que cada fonte afirma, separando fato confirmado de hipótese.
 - [Linha do tempo de Nicky/Nicki Michaels e Joan Quigley](docs/cadeia-dr70-quigley.md): operadora do DR-70, destinatária de cálculos e graus de evidência.
 - [Roadmap](docs/roadmap.md): caminho crítico em marcos, com produto e critério de parada; define a prioridade.
+- [Especificação operacional](docs/especificacao/README.md): teclas, entradas, funções e impressora segundo o manual de 1978, com folha em cada item.
 - [Plano de pesquisa](docs/research-plan.md): frentes de investigação, critérios de conclusão e limites.
 - [História comercial Matrix/Astrion](docs/matrix-dr70-astrion-trail.md): evidências documentais e hipóteses separadas de emulação.
 - [Arquitetura](docs/architecture.md): possibilidades de implementação, todas provisórias.
