@@ -80,6 +80,6 @@ O pedido é pequeno e específico: fotos legíveis da placa, uma impressão com 
 | Marco | Estado em 29/11/2026 |
 | --- | --- |
 | M0 | Concluído: [F19](sources.md) e [índice de páginas](manual-1978-indice.md) |
-| M1 | Primeira e segunda leitura feitas: [especificação operacional](especificacao/README.md) e [resultado da segunda leitura](especificacao/segunda-leitura.md). Dos 83 itens, sete com dois vereditos: 46 resolvidos, 15 inconsistências do manual confirmadas, 25 não respondidos pelo manual, 4 ainda incertos. Não concluído: a especificação ainda depende de 4 itens inferidos (C02, C04, C10, N01), e as [pendências](especificacao/pendencias.md) têm 20 entradas abertas |
+| M1 | Primeira e segunda leitura feitas: [especificação operacional](especificacao/README.md) e [resultado da segunda leitura](especificacao/segunda-leitura.md). Dos 83 itens, sete com dois vereditos: 46 resolvidos, 15 inconsistências do manual confirmadas, 25 não respondidos pelo manual, 4 ainda incertos. Não concluído: a especificação ainda depende de 4 itens inferidos (C02, C04, C10, N01), e as [pendências](especificacao/pendencias.md) têm 19 entradas abertas |
 | M2–M5 | Não iniciados |
 | M6 | Aguarda decisão do mantenedor |
