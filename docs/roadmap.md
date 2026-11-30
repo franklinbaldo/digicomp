@@ -84,6 +84,6 @@ O pedido é pequeno e específico: fotos legíveis da placa, uma impressão com 
 | M1 | Concluído pelo critério revisto em 30/11/2026: [especificação operacional](especificacao/README.md) com grau em cada item, [segunda leitura](especificacao/segunda-leitura.md) das 83 pendências (46 resolvidas, 15 inconsistências do manual, 25 sem resposta no manual, 4 ainda incertas) e quatro [hipóteses de trabalho](especificacao/hipoteses-de-trabalho.md) rotuladas |
 | M2 | Primeira versão concluída: [corpus de referência](corpus-de-referencia.md) com 424 posições de fac-símiles de impressora, 421 lidas de forma idêntica por dois leitores independentes, partição fixada antes das leituras. Segunda versão pendente: matrizes de aspectos e saídas de busca de trânsitos |
 | M3 | Concluído: [pré-registro](m3-pre-registro.md) commitado antes dos cálculos e [resultados](m3-resultados.md). Longitude aparente, nodo verdadeiro, Placidus por semiarcos; holdout passa em 21 de 21 posições. Escala de tempo indecidida pela regra; regra de arredondamento dos planetas inferida |
-| M4 | Próximo |
+| M4 | Teste de Carlson feito: [pré-registro](m4-pre-registro.md) e [resultados](m4-resultados.md). Veredito **compatível**; "específico" não avaliável por falta de controle com fac-símile. Reconstrução exploratória coincide com o modelo do M3. O renderizador da impressora fica para o M5 |
 | M5 | Não iniciado |
 | M6 | Aguarda decisão do mantenedor |
