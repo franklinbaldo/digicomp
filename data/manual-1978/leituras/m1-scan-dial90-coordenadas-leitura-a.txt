@@ -1,0 +1,90 @@
+# DR-70 manual notes: pdf pages 126-133 (X SCAN, XI 90-dial) and 190-197 (XV Coordinates)
+
+Sharper 250 dpi renders were used for pp.127, 128, 131 (display values). No handwritten marks were seen on any assigned page.
+
+## 1. PAGES
+| pdf | printed | content |
+|---|---|---|
+| 126 | X-01 | SCAN: what it does, comparison with A ORB, "End" |
+| 127 | X-02 | SCAN reminder, formula, Sun-Moon planet-scan example (typeset boxes) |
+| 128 | X-03 | Planet-scan-house (not recommended w/o printer); SCAN/A ORB to midpoints, example |
+| 129 | none | blank |
+| 130 | XI-01 | 90-DIAL: purpose, "n" dial = n degrees, mod |
+| 131 | XI-02 | 90-dial example (Alan Leo), mod-ed positions list and circle |
+| 132 | XI-03 | 90-dial: functions, orb not mod-ed, return to 360, summary |
+| 133 | none | blank |
+| 190 | XV-01 | Coordinates: keys discussed, LONG, LAT, NW/SE |
+| 191 | XV-02 | NW/SE cold-start; P LON, P LAT, RA, DECL definitions |
+| 192 | XV-03 | Declination, equatorial diagram, CRD X intro |
+| 193 | XV-04 | CRD X given/calculate table; date; number format |
+| 194 | XV-05 | CRD X number-format examples 1 and 2 |
+| 195 | XV-06 | CRD X summary, related info, CHS for south |
+| 196 | XV-07 | Terrestrial light, parallels by DECL/P LAT |
+| 197 | XV-08 | Contra-parallels |
+
+## 2. KEYS AND CONTROLS
+(Key caps as printed in boxes; pdf page given.)
+- SCAN (p126): "The SCAN function searches the entire chart pattern for major and minor aspects within a specified orb." Searches "in the same order as is listed for the A ORB function on page 07 of section VIII" (page number as printed: "on page   07"). "It displays them in the +/- / aspect / orb format only. The degree/minute format is never used; aspects other than those listed as major and minor are ignored." Used "exclusively as an automated feature" (p126). Keyboard diagram shows SCAN key (p126).
+- A ORB: "stops once it has considered the aspects of the particular planet or cusp used as first operand; the second operand is cycled once through the appropriate (planet or house) Line; the first operand is not cycled" (p126).
+- ENTER: in SCAN, pressing ENTER advances to the next aspect (p127). In planet-line cycling, ENTER cycles the line (p128).
+- Planet keys shown by glyph: Sun <SUN> ⊙, Moon <MOO> D (p127, 128). "PLANET OR HOUSE#" generic key (p127, 128).
+- MDPT key: midpoint operator in "PLANET OR HOUSE# / MDPT / PLANET OR HOUSE# / ENTER" (p128). Result shown "(3   15.07 appears as the midpoint)".
+- ZOD key: prefixed "(ZOD)" in the general midpoint sequence (p128); in the example keys ZOD, SCAN, SUN, ENTER (p128). ZOD also activates zodiac number format (p193, p194).
+- Blinking light: "The Sun light is blinking" while a Sun aspect displayed (p128). "The appropriate lights above the number register are illumined to indicate the planets whose aspect is displayed." (p127)
+- 90D key: sets the 90-dial. "The name 90-dial may be misleading to beginners. The dial may actually be set to function at any interval from 0 to 360 [degrees]." (p130). Pressed as [shift?][90D] [9] [0] [ENTER] (p131) and [..][90D][3][6][0][ENTER] (p132).
+- The small first key box before 90D (p131, p132) and before DECL/P LAT/ZOD sequences prints as a small circle "o" (p131, 132) and dot-in-box (p127); the keyboard diagrams mark a small cell in lower-left with a symbol. Interpretation as shift key not stated on these pages. See UNCERTAIN.
+- LONG, LAT (p190): terrestrial longitude/latitude keys.
+- NW, SE (p190): "These keys are "coordinate modifiers". When applied to latitude, planetary latitude or declination, NW reads as "north" and SE reads as "south". The same keys, when applied in a longitude (terrestrial only) sequence, read "west" and "east", respectively. They are not required when planetary longitude or right ascension is in use."
+- P LON, P LAT (p191): planetary longitude / latitude (ecliptic system). RA, DECL (p191): right ascension / declination (equatorial system).
+- CRD X (p192): "The CRD X key is used for coordinate exchange. Given a pair of planetary coordinates, CRD X will calculate a third. (Exception: Declination and P LAT cannot be used as the "given" pair.)"
+- ZOD and 60B: number-format keys (p193). "The display lights will indicate which number format is in use. If ZOD, a zodiacal sign will be illumined for the number in use; if 60B, the 60B light will be illumined; if neither of these two systems are indicated, decimal is in use." (p194)
+- CHS (change-sign): p195, p197.
+- ASP, A ORB, SCAN: operators after a PLANET(DECL/P LAT) in parallel formulas (p196).
+- S light: "A minus sign (-) is used to indicate south declination. The S light will not be lighted." (p195)
+- Terrestrial light: "is not associated with terrestrial longitude and latitude. It is used to indicate whether the coordinate in use is from the ecliptic or the equatorial system of planetary coordinates. See section IV, page 05. (Exception: CRD X; see "Related Information" page XIV-06.)" (p196). Note: the printed reference is XIV-06; the related info on CRD X is on XV-06 (p195). Not corrected.
+
+## 3. INPUT CONVENTIONS
+- Terrestrial longitude: "degrees/minutes/seconds (0-180) east or west of the Greenwich Meridian." Example: "0°0'30" west of Greenwich", entry procedure "on page VII-07" (p190).
+- Terrestrial latitude: "degrees/minutes/seconds (0-90) north or south of the equator." Example "51°29'30" north" (p190).
+- Defaults: "DR-70 cold-starts to NW. Unless otherwise directed by the user, DR-70 will use "north" for LAT, P LAT, and DECL; it will use "west" for LONG." Key positions "illustrated on page VII-07" (p191).
+- Planetary longitude: "signs/degrees/minutes/seconds along the ecliptic", 0° Aries start; Tropical: vernal equinox; Sidereal: fixed star (see section I) (p191).
+- Planetary latitude: "(0-90) north or south of the ecliptic" (p191). Right ascension: "(0-360) eastwards along the celestial equator. It may also be measured as hours of time. Measurement begins at 0° Aries." (p191). Declination: "(0-90) north or south of the celestial equator" (p192).
+- Number formats: "Planetary longitude is expressed in the zodiacal number format; planetary latitude, right ascension and declination are expressed in 60-base." (p193). "Each coordinate key should be prefixed or followed by the key that activates the number format required by the coordinate in use." (p193). Exception: "When in 90-dial, planetary longitude is handled in 60-base." (p194)
+- South latitude/declination: CHS key must be used (p195): P LON ZOD A CRD X P LAT 60B B CHS CRD X RA (60B) C ENTER. In contra-parallels: "PLANET (DECL) (CHS) ASP PLANET (CHS) ENTER" - "Use CHS only if planet is south." (p197). A minus sign marks south declination (p195).
+- Dial entry: digits then ENTER, e.g. 9 0 ENTER; 3 6 0 ENTER (p131, 132).
+
+## 4. BEHAVIOUR RULES
+- SCAN searches entire chart pattern; flows through the appropriate Triangle, Square or Rectangle as required by the operands (p126). Ends with "End" displayed: "When the function has searched out all the aspects within the orb (for instance, one degree), "End" will appear on the display." (p126; also p127 "End is displayed when the operation is completed").
+- Orb: "Within a specified orb, DR-70 emphasizes major aspects over minor ones. To search for minor aspects, set orb to one or two degrees." (p127). "Since DR-70 cold-starts to an orb of 10°, no orb setting was required." (p127). SCAN formula: "1) Set ORB 2) PLANET OR HOUSE# SCAN PLANET OR HOUSE# ENTER" (p127).
+- Planet scan house / house scan planet: "not recommended unless you are working with a printer. See section XIX. If working without a printer, use A ORB: see page IX-10." (p128).
+- Midpoint aspects: SCAN or A ORB may be used with midpoint; "If DR-70 displays a slightly different answer for the second time through the Line, go by the first answer. To take aspects for another midpoint, calculate that midpoint in the first half of the general sequence" (p128).
+- 90-dial cold-start is 360 ("cold-start 90-dial of 360°", p131). Rule: ""n" dial = n°; the rest of the chart is "mod"-ed with respect to "n"." (p130). "All normal DR-70 functions can be used in this mod-ed framework. All the numbers of the natal and derived charts will be modified with respect to the dial setting in effect." (p132). "A ORB and SCAN may be used, but the orb is not mod-ed. The user-defined orb setting remains constant." (p132). Return: set dial back to 360 (p132).
+- CRD X: needs date and number format (p192, 193). "The angle of the ecliptic to the equator is slowly but constantly changing... You must tell DR-70 the date for which you want it to calculate coordinates. The appropriate adjustment will be made internally." (p193). "Unless otherwise instructed by the user, DR-70 will operate with the date last used (for any chart on the machine)." (p195). Both right-hand coordinates may be calculated "but only one at a time. The CRD X operation must be repeated to obtain the remaining right-hand coordinate." (p192).
+- Table (p193) Given -> CRD X calculates: A. P LON and P LAT -> RA or DECL; B. P LON and DECL -> RA or P LAT; C. P LON and RA -> P LAT or DECL; D. RA and P LAT -> P LON or DECL; E. RA and DECL -> P LON or P LAT. "Do not use declination and planetary latitude as the "given" pair. DR-70 will not accept them as a pair for the coordinate exchange operation."
+- "DR-70 remains in the last-specified number format until a new format is specified." The 60B for RA can be implied in Example 1 but not in Example 2; if omitted "DR-70 will attempt to calculate right ascension in the zodiac number format. The answer, if any, will be useless." (p194)
+- "If you get different answers for planetary longitude, for "D" and "E" given coordinate-pairs, there is nothing wrong with your machine. Different formulas are used. "E" is more accurate." (p195)
+- Parallels: same declination = "parallel"; both north or both south forms parallel; one north one south = "contra-parallel"; some also use planetary latitude (p196). Contraparallels "cannot be Auto-Entered. Each must be individually calculated" (p197).
+
+## 5. WORKED EXAMPLES
+All display boxes are typeset boxed text (not facsimile photographs) unless noted.
+1. p127 Planet Scan Planet (example natal chart of section VI; 10 deg orb default). Keys: [shift-ish key icon, unread] [SUN] [SCAN] [MOO] [ENTER]. Displays: "-   120   0.28" (Sun-Moon); ENTER -> "0   5.28" (Sun-Mercury); ENTER -> "-   30   3.28" (Sun-Venus). Continues through the triangle on p. VI-06; ends with "End".
+2. p128 Midpoint: [SUN] [MDPT] [MOO] [ENTER] -> "(3   15.07 appears as the midpoint)". Then [ZOD] [SCAN] [SUN] [ENTER] -> "-60   0.14" (Sun light blinking; sextile Sun); ENTER -> "-60   0.13" (also sextile Moon; orb = 10 degrees); ENTER -> "-60   5.04" (sextile to Mercury). Typeset.
+3. p131 90-dial: [SUN?] [90D] [9] [0] [ENTER] sets 90 (first key printed as small "o"). Before: [SUN][ENTER] -> "5.14.52.45". After: [SUN][ENTER] -> "44.52.45"; annotation "14°53'04" Leo has been mod-ed to 44.53.04."
+4. p131 mod-ed list (typeset): MOO 15.20; MER 50.11; VEN 18.21; MAR 20.10; JUP 38.26; SAT 57.36; URA 71.20; NEP 89.04; PLU 39.29 (glyph); NNODE 31.58. Circle drawing labels 0° (left), 45° (right), 67.5° (top), 22.5° (bottom).
+5. p132: Sun-Midpoint-Moon "was Gemini 15°07' ...will be 30.07."; Sun-Aspect-Moon "was 119°32' ...will be 29.32." Return: [..][90D][3][6][0][ENTER].
+6. p194 CRD X Example 1 (A given longitude, B given latitude, C requested RA): [P LON][ZOD][A][CRD X][P LAT][60B][B][CRD X][RA]([60B])[C][ENTER], "(Shift as required.)" Example 2: [P LAT][60B][B][CRD X][P LON][ZOD][A][CRD X][RA][60B][C][ENTER]. No result values.
+7. p196-197 parallels: [SUN][DECL][SCAN][MOO][ENTER]; "Read conjunctions only." [SUN][P LAT][SCAN][MOO][ENTER].
+
+## 6. OPEN QUESTIONS
+- Entry procedure for long/lat on page VII-07 and A ORB order on page VIII-07 not in my pages. Planet Triangle IX-05, VI-06, IX-04, IX-10, XIV-06, section IV p.05, section XIX not in my pages.
+- Number of orb setting key not shown here. Meaning of the shift-state icon preceding keys.
+- How SCAN output differs for midpoint: 3 15.07 sign numbering (3 = Gemini by manual p132 "Gemini 15°07'").
+- p195 says "the 60B light will be illuminated"; how decimal, ZOD cleared not stated.
+
+## 7. UNCERTAIN (count 6)
+1. p131: display "5.14.52.45" and "44.52.45" vs annotation "14°53'04" ... 44.53.04": the seconds differ (52.45 vs 53.04) as printed; recorded as is.
+2. p132: "Gemini 15°07' ... will be 30.07": printed as read; not checked or corrected.
+3. p131/132: first key box before 90D reads as small "o" (could be Sun glyph or shift key); p127 shows dot-in-box icon.
+4. p131: Pluto glyph for 39.29 and Uranus glyph for 71.20 identified by shape only (glyph partly stylized).
+5. p127: "page   07" gap, page number partially blank ("on page   07"); section VIII stated.
+6. p196: printed reference "XIV-06" read as printed (CRD X related info appears on XV-06 p195).

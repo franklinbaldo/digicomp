@@ -1,0 +1,247 @@
+# DR-70 manual notes, PDF pages 60-75 (sections III, IV, V)
+
+All pages are typeset text with line drawings (keyboard table, display diagram, shift/key-position diagrams). No handwritten marks seen on pages 60-75.
+
+## 1. PAGES
+| pdf | printed | content |
+|---|---|---|
+| 60 | III-01 | Keyboard table (5 rows), intro, definitions of RESET, LIST/TABLE, CHART/PRINT, SHIFT, A/ORB, B/AYAN, C/90D, D/DYF |
+| 61 | III-02 | P LON/RECLL, P LAT/MEM, RA/NW, DECL/SE, NATAL/HOUSE, TROP/DATE, SIDL/TIME, HELIO/LAT, INTVL/LONG, PRIM/10, Sun/1, Venus/4, Saturn/7 |
+| 62 | III-03 | CRD X/CHS, SEC/11, Moon/2, Mars/5, Uranus/8, Pluto/0, TERT/12, Mercury/3, Jupiter/6, Neptune/9, N node/., SOLAR RTN/JL DT, PART/divide |
+| 63 | III-04 | MDPT/X, A ORB/-, ASP/+, LUNAR RTN/ST, */ZOD, C-D/60B, SCAN/10B, SOLAR ARC/DR DT, C/CE, C1, C2, ENTER |
+| 64 | IV-01 | Display diagram (lights A-N), number display, decimal format |
+| 65 | IV-02 | digit keys vs 10/11/12; 60-base, zodiac, month/day/year formats |
+| 66 | IV-03 | aspect-orb format; "A Word on" accept-mark; overwriting/carry-over; Signs |
+| 67 | IV-04 | Planets, Error, O'flow, NSEW, R/SR/SD |
+| 68 | IV-05 | DIR/CONV, TERR, 60B, chart types, zodiac types, C1/C2 |
+| 69 | IV-06 | A B C D lights |
+| 70 | V-01 | Self-help intro; ERROR? shift-key; shift diagrams |
+| 71 | V-02 | shift notation; Still waiting (ENTER); derived date |
+| 72 | V-03 | Clear-entry, Clear |
+| 73 | V-04 | Clear cont.; Forgot? RECLL; date/time/lat/long |
+| 74 | V-05 | ORB/AYAN/90D/DYF/INTVL recall; MEM |
+| 75 | V-06 | JL DT, ST; RESET |
+
+## 2. KEYS AND CONTROLS
+
+### 2a. Key table as drawn (p60, drawing of keyboard). Format: UPPER legend (top line) / LOWER legend (bottom line), as printed on cap. The manual says (p60): "The one DR-70 will respond to is determined by the position of the Shift Key (lower left)" and "Upper-case terms are then operational" when shift is locked down (p60, p70). So top line = lower-case/unshifted (shift unlit); bottom line = upper-case/shifted (shift lit). See the check against p70-71 below. NOTE on direction: p71 says "Keys with only a single term". p73: "The clear key is the upper-case term of the C / CE key" and the cap prints C over CE, and p72 shows CE pressed with shift unlit "o" and C pressed with shift lit. So the BOTTOM line of a cap (CE) is the unshifted term and the TOP line (C) the shifted term. The p60 text lists keys "upper and lower case" as top/bottom, e.g. "RESET", "LIST ... TABLE". Per p63 order "C: Clear key", "CE: Clear-entry"; the p72 diagrams: CE with shift "o" (unlit), C with shift lit. Therefore: TOP legend = shifted (upper-case); BOTTOM legend = unshifted (lower-case). Cross-check: p74 "RECLL" keys etc. p72 example "C2 DECL NATAL" : DECL is the TOP of nothing; DECL is the top of DECL/SE, and the example "forgot to shift after making longitude entry" implies the planet keys, which print glyph over digit, need shifted for glyph. Digits (bottom) used unshifted for entries (p65 note "use only digit keys 0-9"). p73 key sequences "DATE RECLL" use bottom legends? DATE is the bottom of TROP/DATE, RECLL bottom of P LON/RECLL. Consistent: bottom = unshifted. (TOP = shifted, BOTTOM = unshifted; see UNCERTAIN U1 for the one point the manual does not state in a single sentence.)
+
+Rows as laid out on p60 (5 rows; row 0 has no keys in the first three columns). Columns 1-8 left to right; col 8 is the right-most.
+
+Row 0 (top, begins at column 4):
+- col4 NATAL / HOUSE
+- col5 PRIM / 10
+- col6 SEC / 11
+- col7 TERT / 12
+- col8 <SUN> RTN / JL DT  (sun glyph in a circle)
+- col9 <MOO> RTN / ST  (moon glyph)
+- col10 <SUN> ARC / DR DT
+
+Row 1:
+- RESET (single legend, spans rows' height as printed once)
+- A / ORB
+- P LON / RECLL
+- TROP / DATE
+- <SUN> / 1
+- <MOO> / 2
+- <MER> / 3
+- PART / divide-sign (printed as a dotted division glyph)
+- * / ZOD
+- C / CE
+
+Row 2:
+- LIST / TABLE
+- B / AYAN
+- P LAT / MEM
+- SIDL / TIME
+- <VEN> / 4
+- <MAR> / 5
+- <JUP> / 6
+- MDPT / X
+- C-D / 60B
+- C1 (single legend, drawn as one cell spanning rows 2-3 next to C2; see UNCERTAIN U2)
+
+Row 3:
+- CHART / PRINT
+- C / 90D
+- RA / NW
+- HELIO / LAT
+- <SAT> / 7
+- <URA> / 8
+- <NEP> / 9
+- A ORB / - (minus)
+- SCAN / 10B
+- C2 (single legend)
+
+Row 4:
+- SHIFT (single legend)
+- D / DYF
+- DECL / SE
+- INTVL / LONG
+- CRD X / CHS
+- <PLU> / 0 (zero printed slashed, "0" with stroke)
+- <NNODE> / . (decimal point)
+- ASP / +
+- ENTER (single legend, spans the last two columns)
+
+Total key positions in the drawing: row0 7, row1 10, row2 10 (incl. C1), row3 10 (incl. C2), row4 9 (ENTER spanning two columns). Manual calls 4 rows in the later key-position diagrams (V pages) with an extra raised top row; consistent with row 0 being raised/partial.
+
+Column layout caution: the drawing's grid has 10 cells per full row (RESET, A, P LON, TROP, <SUN>, <MOO>, <MER>, PART, *, C). Row 4 has SHIFT, D, DECL, INTVL, CRD X, <PLU>, <NNODE>, ASP, ENTER(x2).
+
+### 2b. Definitions (each quoted from the page given)
+
+p60:
+- RESET: "Reset key: returns machine to cold-start values." Single term; usable in either shift position (p71).
+- LIST (top)/TABLE (bottom): "List function: prints out changes in planet or house cusp positions for user-specified time increments. See section XIX." / "Table function: prints data in tabular form. (XIX)"
+- CHART/PRINT: "Chart function: prints out all basic data automatically. (XIX)" / "Print function: prints out user-calculated data. (XIX)"
+- SHIFT: "Shift/lock key: lights and locks in place when pressed down. Upper-case terms are then operational. See section V."
+- A/ORB: "A: user-definable key; see" / "Orb: user-definable orb setting for aspects, directions, etc."
+- B/AYAN: "B: user-definable key; see" / "Ayanamsha: user-definable ayanamsha for use in sidereal calculations. Cold-starts at 23°20'56"." (printed "23^o20'56''"; p60)
+- C/90D: "C: user-definable key; see" / "90-dial function: "mods" any zodiac or planetary coordinate system. See section XI."
+- D/DYF: "D: user-definable key; see" / "Degree/year factor: user-definable "measure of time" for directions, progressions, etc."
+  (the "see" after A:, B:, C:, D: is followed by nothing on the page: the reference is blank, p60.)
+
+p61:
+- P LON/RECLL: "Planetary longitude key: sets planetary coordinate to zodiacal longitude." / "Recall key: recalls user-defined information. See section V."
+- P LAT/MEM: "Planetary latitude key: sets planetary coordinate to planetary latitude." / "Memory function: stores user-defined information for later use in calculations."
+- RA/NW: "Right ascension key: sets planetary coordinates to right ascension." / "North/West key: appended to LAT, P LAT or DECL indicates north; appended to LONG indicates west."
+- DECL/SE: "Declination key: sets planetary coordinate to declination." / "South/East key: appended to LAT, P LAT or DECL indicates south; appended to LONG indicates east."
+- NATAL/HOUSE: "Natal key: sets chart type to natal." / "House key: necessary prefix for house cusp calculations."
+- TROP/DATE: "Tropical key: sets zodiac type to Tropical." / "Date key: used to enter and recall user-selected dates."
+- SIDL/TIME: "Sidereal key: sets zodiac type to Sidereal." / "Time key: used to enter and recall user-selected times."
+- HELIO/LAT: "Heliocentric key: sets zodiac type to Heliocentric." / "Latitude key: used to enter and recall terrestrial latitude."
+- INTVL/LONG: "Interval key: user-definable time increment key. (See XIX)" / "Longitude key: used to enter and recall terrestrial longitude."
+- PRIM/10: "Primary directions key: sets chart type to primary directions." / "10: not a digit key. Prefixed by ZOD: means Capricorn. Prefixed by HOUSE: means tenth house cusp (M.C.)"
+- <SUN>/1: "Sun key" / "1: used as house cusp or as arithmetical integer."
+- <VEN>/4: "Venus key" / "4: used as house cusp or as arithmetical integer."
+- <SAT>/7: "Saturn key" / "7: used as house cusp or as arithmetical integer."
+
+p62:
+- CRD X/CHS: "Coordinate exchange key: given either planetary longitude or right ascension and one other coordinate, calculates either of the other two coordinates." / "Change-sign key: (1) Changes sign of a number entered, i.e., +3 to -3 (2) Used for south and east in arithmetic involving latitude, longitude, declination."
+- SEC/11: "Secondary progressions key: sets chart type to secondary progression." / "11: not a digit key. Prefixed by ZOD: means Aquarius. Prefixed by HOUSE: means eleventh house cusp."
+- <MOO>/2: "Moon key" / "2: used as house cusp or arithmetical integer."
+- <MAR>/5: "Mars key" / "5: used as house cusp or arithmetical integer."
+- <URA>/8: "Uranus key" / "8: used as house cusp or arithmetical integer."
+- <PLU>/0: "Pluto key" / "Zero: used as a digit in entries, calculations, etc."
+- TERT/12: "Tertiary progressions key: sets chart type to tertiary progressions." / "12: not a digit key. Prefixed by ZOD: means Pisces. Prefixed by HOUSE: means twelfth house cusp."
+- <MER>/3: "Mercury key" / "3: used as a house cusp or arithmetical integer."
+- <JUP>/6: "Jupiter key" / "6: used as a house cusp or arithmetical integer."
+- <NEP>/9: "Neptune key" / "9: used as a house cusp or arithmetical integer."
+- <NNODE>/.: "North lunar node key" / "Decimal point: sparates [sic] decimal fractions from integers; also used to separate "place values" for entered data."
+- <SUN> RTN/JL DT: "Solar return key: sets chart type to solar return." / "Julian Date: used to enter or display Julian Dates."
+- PART/divide: "Arabian parts key: computes Arabian parts." / "Division key: divides in decimal, 60-base and zodiacal number formats."
+
+p63:
+- MDPT/X: "Midpoint key: calculates midpoints." / "Multiplication key: multiplies in decimal, 60-base and zodiacal number formats."
+- A ORB/-: "Aspect-orb key: searches for major and minor aspects of a single planet or cusp within user-specified orb." / "Minus key: subtracts in decimal, 60-base and zodiacal number formats."
+- ASP/+: "Aspect key: used to find the angle between two positions." / "Plus key: adds in decimal, 60-base and zodiacal number formats."
+- <MOO> RTN/ST: "Lunar return key: sets chart type to lunar return." / "Sidereal time key: used to enter or display sidereal time."
+- */ZOD: "Asterisk key: user-definable function key. See section XIII and appendix." / "Zodiacal number format key: sets calculations to zodiacal number format (signs, degrees, minutes, seconds)."
+- C-D/60B: "Converse-direct key: used only with primary directions. See section XIII." / "60-base key: sets calculations to 60-base number format (degrees/min/sec; hours/min/sec)"
+- SCAN/10B: "Scan function: performs high-speed search of entire chart pattern for major and minor aspects within user-specified orb. See section X." / "Decimal number format key: sets calculations to decimal number format."
+- <SUN> ARC/DR DT: "Solar arc key: sets chart type to solar arc." / "Derived-date key: displays actual date for which a derived chart is constructed. See section XII."
+- C/CE: "Clear key: blanks display; resumes background information (chart number, type, etc.) of last answer displayed. See section V." / "Clear-entry key: clears number-display register only; background information most recently specified remains in effect."
+- C1: "Chart one key: see section I, p. 06." C2: "Chart two key: see section I, p. 06."
+- ENTER: "Enter key: doubles as calculate/request key; must be pressed to complete any operation. Exception: recall. See section V."
+
+Note on page 63 the definitions are given top-then-bottom per cap in the same order as the table, with the first of each pair being the TOP legend.
+
+### 2c. Display lights and indicators (p64 diagram, p64-69 text). Diagram labelled A-N (p64, drawing of the display)
+Lettered callouts on diagram: A number display; B signs row; C planets row; D ERROR; E O'FLOW; F N S E W; G R SR SD; H DIR CONV; I TERR; J 60B; K chart-type group; L zodiac-type group; M C1 C2; N A B C D.
+
+- A. Number display (p64): "DR-70's number-display register serves the same purpose as its counterpart on any standard pocket calculator. Each digit of user-specified input is registered and illumined on the display in response to keys pressed." "Eight digits is the maximum for any number displayed." Display shows "three number formats" (ref section XVI) and "five different display formats" (p64).
+- B. Signs (p66): "When using the zodiac number format, the symbol of the zodiacal sign in which the answer falls is illumined in red above the number-display." Drawn row of 12 sign glyphs in order Aries to Pisces (p64): <ARI> <TAU> <GEM> <CAN> <LEO> <VIR> <LIB> <SCO> <SAG> <CAP> <AQU> <PIS>.
+- C. Planets (p67): "The planet(s) in use are illuminated." Drawn row (p64): <SUN> <MOO> <MER> <VEN> <MAR> <JUP> <SAT> <URA> <NEP> <PLU> then a gap then <NNODE>.
+- D. ERROR (p67): "If this light is illuminated, you have made an error. Use the CE key to clear the display and then try again. If the error light still appears, refer more carefully to the manual to see if you are making a procedural error. See section V. If you can find no procedural error and the light still appears, press the RESET key and start over."
+- E. O'FLOW (label printed "O' FLOW") (p67): "Somewhere along the line, your calculation went beyond DR-70's capacity to compute with accuracy. If any answer is displayed, it is approximate at best."
+- F. NSEW (p67): "Illuminated to indicate that coordinates in use are north, south, east or west." "N - coordinate, if latitude or planetary latitude, is north of equator; if declination, is north of ecliptic. S - same as above, only south. E - position is east of Greenwich Meridian (longitude) W - position is west of Greenwich Meridian (longitude)" (the manual's "north of ecliptic" for declination is quoted as printed.)
+- G. R SR SD (p67): "R means planet is retrograde. SR means planet is stationary, will go retrograde. SD means planet is stationary, will go direct. R/SR means planet is retrograde, just separating from stationary point. R/SD means planet is still retrograde, but very near to stationary point; it will go direct. If no light, planet is direct."
+- H. DIR / CONV (p68): "Indicates whether a primary direction is DIRect or CONVerse."
+- I. TERR (p68): "Terrestrial light: illumined when the coordinate in use is right ascension or declination." "If terrestrial light is on, and 1. No NSEW light appears, coordinate is right ascension. 2. N or S appears, coordinate is declination. If terrestrial light is off, and 1. No NSEW light appears, coordinate is planetary longitude. 2. N or S appears, coordinate is either latitude or planetary latitude."
+- J. 60B (p68): "Indicates that 60-base number format is in use for calculations."
+- K. Chart types (p68): "The term illumined indicates the chart type in use": NATAL "= Natal; also used for horary and transits"; PRIM "= Primary directions"; SEC "= Secondary progressions"; TERT "= Tertiary progressions"; SOLAR "= Solar return"; LUNAR "= Lunar return"; SOL ARC "= Solar arc".
+- L. Zodiac types (p68): TROP "= Tropical (classical geocentric)"; SIDL "= Sidereal"; HELIO "= Heliocentric".
+- M. C1/C2 (p68): "Chart number. The term illumined indicates which chart number is in use: C1 = Chart One C2 = Chart Two".
+- N. A B C D (p69): "These lights are illumined in conjunction with user-defined functions on the * key. For example, when using asteroids: A = Ceres B = Pallas C = Juno D = Vesta".
+- Accept-mark (p66, a corner-bracket glyph, printed like an upper-left corner symbol, not in the lettered diagram): "appears when a date-entry, time-entry, latitude-entry or longitude-entry is complete. Until [it] appears, DR-70 has not accepted the input. Usually [it] will appear immediately after the ENTER key is pressed. If it doesn't, repeat the entry." The glyph is rendered in the text as a small bracket mark; I could not tell what physical indicator it is (see U3).
+- Shift key light (p70-71): "When locked in place, the shift key lights up." "The shift key will remain lighted until you press it again. Then the light will go out, and the key will return to its normal position." Notation: a small circle in a box = "shift in normal, unlighted position"; a starburst-dot in a box = "shift pressed down, lighted" (p71).
+- Display-lights drawing layout (p64): bottom row 1: NATAL, PRIM, SEC, TERT, SOLAR, LUNAR, DIR; bottom row 2: TROP, SIDL, HELIO, SOL ARC, 60B, TERR, CONV. Each has a bullet dot before the name. ERROR and O'FLOW have bullets. R, SR, SD and N, S, E, W are stacked vertically at right. A B C D stacked at left; C1, C2 beside them.
+
+### 2d. Other control notes
+- Keys with only a single legend: "C1, C2, ENTER, RESET" "can be used when the shift key is in either position" (p71).
+- 10, 11, 12 keys: "In this display format (decimal), use only digit keys 0 - 9. Do not use keys 10 11 or 12." "10 means 10th house cusp or Capricorn. 11 means 11th house cusp or Aquarius. 12 means 12th house cusp or Pisces." (p65).
+- RECLL list (p73): "Each of the following keys will display its current value when followed by RECLL": (1) DATE TIME LONG LAT; (2) ORB AYAN 90D DYF INTVL; (3) MEM; (4) JL DT ST. A second line on p73 lists "1. DATE TIME LAT LONG".
+- ORB/AYAN/90D/DYF/INTVL (p74): "ORB determines the orb allowed to aspects." "AYAN is a user-definable ayanamsha used in sidereal calculations." "90D sets the "mod" dial for cosmobiological functions; it is also used on DR-70 for calculating primary directions." "DYF determines the degree/year factor used in calculating directions and progressions." "INTVL determines the increment of time employed in time-studies of aspect-formation. (Used with printer only)"
+- MEM (p74): "The MEMory key will temporarily store user-specified information. The number stored may later be included in calculations. Details of its use are outlined in section XVI." "To display its current value, press MEM RECLL".
+- JL DT / ST (p75): "JL DT means "Julian Date." Julian Date indicates the number of days (fractions included) that a date is plus-or-minus from January 0, 1900." "JL DT RECLL displays the Julian Date for which a chart is constructed." "ST means "sidereal time."" "ST RECLL displays the sidereal time for which the chart is constructed." "*Note: Do not redefine these keys without first referring to section XII, pages 06-07."
+- DR DT ENTER (p71): "ENTER also doubles as a request key for the "derived date" of a chart. To display the date for which a chart is actually calculated, press DR DT ENTER (Do not use the RECLL key with DR DT)".
+
+## 3. INPUT CONVENTIONS
+- Decimal point separates place values in display and input: "The decimal point is used to separate "place-values" in all display formats. It is also used for entering all input (to be demonstrated in section VII)." (p65). Entry procedures deferred to section VII (not covered by these pages).
+- Date display format m.d.year: "12.30.1977 = December 30, 1977 ... (For B.C. dates, a minus sign is used.)" (p65)
+- Entry correction example: intended "9.15.1949", entered "9.15.1948" (p74 text shows "9.15.1949" and "9.15. 1948"; typeset line break).
+- Latitude/longitude direction: N/W key "appended to LAT, P LAT or DECL indicates north; appended to LONG indicates west"; S/E "appended ... indicates south; appended to LONG indicates east." (p61). CHS: "Used for south and east in arithmetic involving latitude, longitude, declination." (p62)
+- Sign/house via 10, 11, 12: "Prefixed by ZOD: means Capricorn / Aquarius / Pisces. Prefixed by HOUSE: means tenth / eleventh / twelfth house cusp." (p61-62)
+- HOUSE is "necessary prefix for house cusp calculations" (p61).
+- Display formats (p64-66): decimal "1234.5678" (integer/fraction), "The decimal point may appear anywhere in the series. The number to its left is always an integer. The number to the right of it is a decimal fraction. If no decimal point appears, the number is an integer." 60-base d.m.s "12.34.56 = 12°34'56"" and h.m.s "12.34.56 = Twelve hours, thirty-four minutes, fifty-six seconds" (p65). Zodiac sign/deg/min/sec "5. 14. 53. 04" (p65). Aspect-orb "- 120 0.31" (p66). Typeset boxes: spacing in zodiac line printed "5. 14. 53. 04" on p65 and "5.14.53.04" on p67 (see U4).
+
+## 4. BEHAVIOUR RULES
+- R1 (p60,p75) RESET "returns machine to cold-start values"; "All user-defined information is erased." Used if user lost or DR-70 "crashes" ("Computer does not respond at all to any keys"); "(If lights are on, press RESET as soon as possible to prevent possible damage to display panel.)" (p75)
+- R2 (p60) AYAN cold-starts at 23°20'56". No other cold-start values on these pages.
+- R3 (p64) Maximum eight digits for any displayed number.
+- R4 (p64) Three number formats; five display formats ("All together, five different display formats are employed.") Formats listed pp64-66: decimal, 60-base (d.m.s / h.m.s), zodiac, month/day/year, aspect-orb (that is more than five headings; manual's own count of five stands, see Q3).
+- R5 (p65) Zodiac format: "Seconds are displayed for the Sun's position only. Exception: chart comparison, when operations involving Suns of two charts are performed. (If seconds are .00, they will not be displayed even for the Sun.)"
+- R6 (p66) Aspect-orb display: "Both the kind of aspect found and its orb (plus-or-minus from exact) are displayed." Orb shown as degrees/minutes ("deg./min. of orb"); sign shown as "±".
+- R7 (p66) Accept-mark rule (see 2c).
+- R8 (p66) Carry-over: "The latest item registered on the display remains active until overwritten. It may be either a user-defined input term (date, time, etc.,) or the answer to the last calculation performed. If followed by any function key (ASP, MDPT, +, -, etc.), it will be used as the first term in the new operation. This feature allows for chain-mathematics on DR-70." "Pressing any planet or digit key automatically overwrites the last item registered. Most of the standard formulas given in the body of the manual do the overwriting automatically. The few exceptions will be explained as they arise." "To blank the number-display register at any time, use the C or CE keys."
+- R9 (p67) When Sun in zodiac format: Sun glyph lit plus sign glyph; for ASP both planets lit.
+- R10 (p67) Error light: see 2c D. O'FLOW: answer approximate.
+- R11 (p70) ERROR? first check: shift key position. "Failure to shift as required is a common pitfall for newcomers to DR-70." Lower-case keyboard operational when shift not pressed; upper-case when shift locked and lit.
+- R12 (p71) ENTER must be pressed to complete an operation (exception: Recall). "The keys leading up to the ENTER key tell DR-70 what you want it to do. The ENTER key says, "Do it now." Until you press ENTER DR-70 busies itself with other matters (see section XVII, on Idle function)." "All changes, corrections, etc. in an operation must be made prior to pressing ENTER. Once ENTER is pressed, the operation is executed.*" Footnote: "*If in TERT, <MOO> RTN, or <SUN> RTN, see Note 2, page XII-04."
+- R13 (p72) CE: "The clear-entry key blanks the number-display register only. The background information most recently specified remains in use."
+- R14 (p72-73) C: "1: Blanks number-display 2: Restores background of last calculated answer." "*A Recall (see below) is not considered a calculation." After C in the example, chart returns to "Chart One, Natal" with coordinate "once again set to planetary longitude".
+- R15 (p73-74) Date/time/lat/long "must be provided by the user. They constitute the "when" and "where" background information for which the horoscope will be cast." Recall displays current value. Overwrite directly to correct: "Any of these keys can be redefined directly without use of the CE key to blank the display. Simply overwrite the current value. Exception: To correct an error in input not yet entered, 1. Blank the display with CE 2. Redefine the key. (Enter a new value.)"
+- R16 (p74) Same redefine/correct rules apply to ORB, AYAN, 90D, DYF, INTVL and MEM.
+- R17 (p75) Julian Date reference: days "plus-or-minus from January 0, 1900".
+- R18 (p70) "The machine won't burn up or explode if you make a mistake."
+- No timing figures ("seconds") or accuracy percentages given on these pages other than R3, R5, R10.
+
+## 5. WORKED EXAMPLES
+All are typeset text or line-drawn display boxes, none facsimiles of machine output.
+
+E1 (p67, drawing of display): requesting Alan Leo's natal Sun position. Lights: <SUN> planet light, <LEO> sign light. Number display: `5.14.53.04`. Key sequence not given on this page. (Same value as the zodiac-format box on p65: `5. 14. 53. 04`.)
+
+E2 (p67, drawing): aspect between natal Sun and Moon "(using ASP function)". Lights: <SUN> and <MOO> both lit. Display: `119.32`. Key sequence not given.
+
+E3 (p66, drawing): aspect-orb format for a trine: display `- 120 0.31` labelled "± aspect deg./min. of orb". Typeset illustrative drawing. Reading: "-" then "120" then "0.31".
+
+E4 (p72, typeset key boxes, no shift states drawn): last operation was `[C1] [P LON] [NATAL] [<SUN>] [ENTER]`: "planetary longitude of the Sun in Chart One, Natal". User wants declination of the Sun in Chart Two, Natal: enter date, time, latitude, longitude "(procedure given in section VII)", then intends `[<SUN>] [ENTER]`; implied background `( [C2] [DECL] [NATAL] ) [<SUN>] [ENTER]`. User forgot to shift after longitude entry and pressed `[1]` (that is the digit 1, unshifted cap of <SUN>/1). Press `[CE]`: "only the number 1 on the display register will be cleared away. You are still in Chart Two, Natal; your coordinate is still declination." (Per the manual, [1] is the unshifted key and [<SUN>] the shifted, but E4 says "forgot to shift", i.e. the Sun needs shift. This agrees with TOP = shifted.)
+
+E5 (p73): same example, user changes mind after `( [C2] [DECL] [NATAL] )`, presses `[C]`: blanks display; restores Chart One, Natal, planetary longitude.
+
+E6 (p73-74): `[DATE] [RECLL]` displays the date entered. Date mistaken as 9.15.1948 instead of 9.15.1949; fix by overwriting with the section VII date-entry formula (not on these pages).
+
+E7 (p74): `[ORB] [RECLL]` "displays the current range allowed for aspects." `[MEM] [RECLL]` displays memory value.
+
+E8 (p71): `[DR DT] [ENTER]` displays derived date.
+
+E9 (p75): `[JL DT] [RECLL]` Julian Date of chart; `[ST] [RECLL]` sidereal time of chart.
+
+E10 (p65, drawings): display strings `1234.5678`, `12.34.56` (=12°34'56" and =12h34m56s), `5. 14. 53. 04`, `12.30.1977`.
+
+## 6. OPEN QUESTIONS / CROSS-REFERENCES
+- Q1 Section VII: date/time/lat/long entry formulas (p65, p72, p74).
+- Q2 Section I p.06: C1/C2 (p63). Section XIII: * user-definable function and C-D (p63); section "appendix" for * (p63). Section XII: derived date, redefining JL DT/ST pages 06-07 and Note 2 page XII-04 (p71, p75). Section XI: 90D (p60). Section XIX: LIST/TABLE/CHART/PRINT/INTVL (p60, p61). Section XVI: number formats (p64) and MEM (p74). Section XVII: Idle function (p71). Sections VIII, IX: aspect-orb; X: SCAN (p66, p63).
+- Q3 "five different display formats" (p64) vs the six format headings that follow (decimal, 60-base [two variants], zodiac, month/day/year, aspect-orb).
+- Q4 The "see" after the A/B/C/D user-definable key definitions (p60) has no target on the page.
+- Q5 What physical light the accept-mark glyph is (p66), and whether it is in the display diagram (it is not labelled in the p64 diagram).
+- Q6 How the display shows the zodiac sign with seconds etc beyond examples; ERROR triggers are not enumerated beyond "procedural error" (p67, p70). p70 mentions ERROR light drawn with a starburst glyph before "ERROR" (p70 text) which is a rendering of the light.
+- Q7 R/SR and R/SD combined lights: how both lights shown (p67 diagram lists R, SR, SD separately).
+
+## 7. UNCERTAIN (count: 6)
+- U1 (p60, p72-73): which legend line of a two-line cap is shifted. The manual never states "top line = shifted" in one sentence; I inferred TOP = shifted from p73 ("The clear key is the upper-case term of the C / CE key", C printed above CE) and the p72 diagrams (CE with unlit shift, C with lit). The same inference is supported by E4 (planet glyph needs shift; digit is the unshifted cap). Alternatives: none seen contradicting.
+- U2 (p60): C1 and C2 caps drawn as cells that appear to be tall (row 2 and row 3 respectively) next to ENTER, and ENTER spans two columns; exact cell boundaries from the drawing are as stated but C1/C2 could be one-row-high cells aligned to rows 2 and 3 (what I recorded).
+- U3 (p66): accept-mark glyph looks like an upper-left corner bracket; its nature (lamp, segment) not identified.
+- U4 (p65 vs p67): zodiac example shown as `5. 14. 53. 04` (p65, spaces after points) and `5.14.53.04` (p67); spacing probably typographic; value the same.
+- U5 (p60, p62): PART key lower legend drawn as a division symbol (a dash with dots above and below; at 250 dpi looks like a dash with a dot above and a dot below) and read as the division sign; text confirms "Division key". The Pluto cap shows a glyph plus slashed 0; the Uranus glyph drawn like "H" with a small circle (printed Uranus symbol). Read by text labels.
+- U6 (p66): in the aspect-orb example the glyph before 120 is "-" (minus) and labelled "±"; the second field "0.31" read as 0.31 (could also be 0.3l, but labelled deg./min.).

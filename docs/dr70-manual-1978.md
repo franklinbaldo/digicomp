@@ -27,20 +27,22 @@ estado: provisorio
 - **PRINT:** [XIX-37 / pág. 270](https://www.dvq.com/docs/manuals/dr70.pdf#page=270), impressão das operações à medida que são executadas; uma segunda pressão em PRINT encerra o modo.
 - **LIST:** [XIX-41–43 / págs. 274–276](https://www.dvq.com/docs/manuals/dr70.pdf#page=274), série de 1–100 itens; INTVL, unidade hora/dia e contagem configuráveis. Também combina com CHART ou TABLE.
 
-Na [figura 1 de Carlson](https://muller.lbl.gov/papers/Astrology-Carlson.pdf#page=1), o contorno em caixas, cabeçalho, linhas H01–H12 e grade SCAN/ORB são visualmente compatíveis. O teste automatizado cruza **as doze etiquetas ordenadas** com a transcrição Carlson já versionada; o restante é controle documental e confronto visual, não reconhecimento automático do impresso. **H1:** recortes de saídas do DR-70; **H2:** composição/reformatação editorial a partir de valores do aparelho ou de outra fonte. Semelhantes convenções gráficas não distinguem essas hipóteses. Prova discriminante: folha ou fac-símile não editado com exemplar, operação e sequência do papel documentados. Não interpretar o sufixo numérico no cabeçalho como versão sem fonte.
+Na [figura 1 de Carlson](https://muller.lbl.gov/papers/Astrology-Carlson.pdf#page=1), o contorno em caixas, cabeçalho, linhas H01–H12 e grade SCAN/ORB são visualmente compatíveis. O teste automatizado cruza **as doze etiquetas ordenadas** com a transcrição Carlson já versionada; o restante é controle documental e confronto visual, não reconhecimento automático do impresso. **H1:** recortes de saídas do DR-70; **H2:** composição/reformatação editorial a partir de valores do aparelho ou de outra fonte. Semelhantes convenções gráficas não distinguem essas hipóteses. Prova discriminante: folha ou fac-símile não editado com exemplar, operação e sequência do papel documentados. A [segunda leitura](manual-1978-token-de-formato.md) resolve `10B` no manual; sua associação ao formato ativo é inferência. Isso não resolve o sufixo da figura de Carlson nem fornece evidência de versão.
 
 ## Executar e interpretar
 
+Esta comparação exploratória é local e optativa, sem novo verificador obrigatório. Não substitui a [especificação operacional](especificacao/README.md), a dupla transcrição do M2 nem o processo do [roadmap](roadmap.md).
+
 ```bash
 python3 -B scripts/check_dr70_manual.py
-python3 -B -m unittest discover -s tests -p 'test_dr70_manual.py' -v
+python3 -B -m unittest discover -s experiments/dr70-manual-1978 -p 'test_dr70_manual.py' -v
 # Opcional: verificar uma cópia local do original, sem incluir o PDF no Git.
 python3 -B scripts/check_dr70_manual.py --pdf /caminho/dr70.pdf
 # Comparador moderno, execução local; GCC/G++ se a plataforma não tiver wheel.
 CC=gcc CXX=g++ uv run --no-project --with pyswisseph==2.10.3.2 \
   python -B scripts/check_dr70_manual.py --modern
 CC=gcc CXX=g++ uv run --no-project --with pyswisseph==2.10.3.2 \
-  python -B -m unittest discover -s tests -p test_dr70_manual.py -v
+  python -B -m unittest discover -s experiments/dr70-manual-1978 -p test_dr70_manual.py -v
 ```
 
 [Dados estruturados](../data/documentary-observations/dr70-manual-1978.json). O comando básico valida a classificação, família, páginas, precisão, IDs de casas e separação do corpus instrumental. A opção moderna usa Swiss Ephemeris 2.10.03 com Moshier para planetas e Placidus para casas, interpreta o GMT digitado como UT e separa **moderno menos manual** da resolução de exibição. Meia unidade de exibição (30″ ou 0,5″) é um diagnóstico de concordância sob arredondamento ao mais próximo, **não** um limite de erro da máquina nem uma regra histórica demonstrada. A suíte testa a integridade do diagnóstico, não exige que o aparelho “bata” com a efeméride. Os exemplos não constituem amostra cega; não calibrar e depois chamar de holdout. `data/fidelity/observations.json` continua separado.
@@ -55,9 +57,9 @@ CC=gcc CXX=g++ uv run --no-project --with pyswisseph==2.10.3.2 \
 
 Oito dos doze campos ficam até meia unidade do visor. A Lua de Leo é a exceção entre os campos de 1′; o Sol de Carter e as duas linhas de LIST ultrapassam meia unidade entre os campos de 1″. São discrepâncias para investigar, não um diagnóstico de erro de firmware ou uma identificação do algoritmo.
 
-## Próximos experimentos, na ordem
+## Experimentos candidatos, subordinados ao roadmap
 
-1. **Teclado e estados.** Extrair a sequência mínima (DATE/TIME/LAT/LONG, Shift, ENTER/RECLL) do exercício Carter e os estados do visor; criar testes com hora GMT e hemisférios. Isolar o que está mostrado do que ainda é inferência sobre persistência, erros e cancelamento.
+1. **Teclado e estados.** Cruzar a sequência do exercício Carter e os estados do visor com a especificação M1. No M2, consolidar entradas, teclas e saídas em duas leituras; separar o que a imagem demonstra de inferências sobre persistência, erros e cancelamento.
 2. **Serialização.** Implementar um renderizador de CHART, TABLE e SCAN usando trechos transcritos com dupla leitura; comparar posição de colunas, glyphs, sinais de movimento e largura sem usar Carlson como gabarito de valores. Depois estender a PRINT e LIST; testar contagem, transição de dia, intervalos fracionários e parada.
 3. **Progressões.** Usar as duas datas de Alan Leo e a data derivada para distinguir SEC automático de aproximação de grau por ano e arco solar. Exigir previsões separadas para ST, Ascendente e posições de Sol e Lua; manter o segundo caso como verificação de interpolação, não como família independente.
 4. **Arredondamento e variações.** Expandir por uma variável de cada vez (casas, hemisfério, segundos, mudança de data e limites). O seletor da [pág. 13](https://www.dvq.com/docs/manuals/dr70.pdf#page=13) documenta sete posições, inclusive DALTON; a [lista editorial contemporânea](tim-smith-matrix-1978.md) traz seis. Não inferir troca de hardware da omissão. Escolher outra família independente para validar qualquer hipótese calibrada.

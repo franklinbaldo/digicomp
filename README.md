@@ -2,7 +2,7 @@
 type: Documento
 title: Digicomp — arqueologia digital do DR-70
 description: Apresentação, objetivos e estado da pesquisa sobre o computador astrológico Digicomp DR-70.
-timestamp: 2026-11-29T18:20:00-04:00
+timestamp: 2026-11-20T00:00:00-04:00
 estado: provisorio
 ---
 
@@ -29,7 +29,7 @@ A reprodução visual do aparelho é secundária. O projeto **não** é uma calc
 | Software, efemérides, sistemas de casas | A edição de 1978 descreve firmware principalmente em assembly e anuncia seis sistemas de casas. Código e algoritmos ainda por recuperar. [Fonte de 1978](docs/tim-smith-matrix-1978.md). |
 | ROM/código original recuperado | **0 artefatos autenticados**; arquitetura de firmware desconhecida. |
 | Observações instrumentais reproduzíveis | **0 casos golden**; [`observations.json`](data/fidelity/observations.json) contém `observations: []`. |
-| Manuais | [Manual do fabricante de 1978 recuperado](docs/dr70-manual-1978.md), com exemplos de visor, teclado e impressão. Os testes são documentais, sem sessão instrumental autenticada. |
+| Manuais | **Manual de 1978 localizado** (363 páginas, [F19](docs/sources.md)), com teclas, exemplos e reproduções de saída da impressora. [Índice de páginas](docs/manual-1978-indice.md), [comparação exploratória](docs/dr70-manual-1978.md) e [roadmap](docs/roadmap.md). |
 | Ligação com Joan Quigley | Testemunhos atribuídos a Nicky/Nicki Michaels: **ela** operava DR-70 e fornecia mapas a Quigley (1988/2004); sem impressões autenticadas ou posse por Quigley demonstrada. |
 
 ## Como examinar uma evidência
@@ -42,6 +42,8 @@ A figura 1 de Carlson (1985) **não está autenticada como impressão literal do
 
 - [Catálogo de fontes](docs/sources.md): o que cada fonte afirma, separando fato confirmado de hipótese.
 - [Linha do tempo de Nicky/Nicki Michaels e Joan Quigley](docs/cadeia-dr70-quigley.md): operadora do DR-70, destinatária de cálculos e graus de evidência.
+- [Roadmap](docs/roadmap.md): caminho crítico em marcos, com produto e critério de parada; define a prioridade.
+- [Especificação operacional](docs/especificacao/README.md): teclas, entradas, funções e impressora segundo o manual de 1978, com folha em cada item.
 - [Plano de pesquisa](docs/research-plan.md): frentes de investigação, critérios de conclusão e limites.
 - [História comercial Matrix/Astrion](docs/matrix-dr70-astrion-trail.md): evidências documentais e hipóteses separadas de emulação.
 - [Arquitetura](docs/architecture.md): possibilidades de implementação, todas provisórias.

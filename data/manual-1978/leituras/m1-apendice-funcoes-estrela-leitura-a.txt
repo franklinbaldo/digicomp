@@ -1,0 +1,145 @@
+# Notes: Appendix I, Star * Functions (User-Definable Options), pdf pp. 338-358
+
+All pages are typeset text plus drawings of keys/keyboard plus facsimiles of printer output. No handwritten marks seen on any of these pages (none recorded). Page-number cross refs such as "p. 05" refer to printed AI- pages.
+
+## 1. PAGES
+| pdf | printed | content |
+|---|---|---|
+| 338 | AI-01 | Intro to star functions; [*] with shift lighted, then 0 1 = series 01 (A-B-C-D keys); 0 9 ENTER selects asteroids; display "0109" |
+| 339 | AI-02 | A-B-C-D usable in any standard operation; Alan Leo natal data; A ENTER -> 3 10.03 etc. (Ceres, Pallas, Juno, Vesta) |
+| 340 | AI-03 | General form for defining *: series (XX) and tissue (YY) |
+| 341 | AI-04 | MASTER TABLE of star series (01,10,11,12,30,33,34,35,46,47) |
+| 342 | AI-05 | Series 01 detail; asteroid TABLE printout; general formula |
+| 343 | AI-06 | Comments; example aspects among asteroids; step 1-5 |
+| 344 | AI-07 | printed A SCAN <SUN> table; warning; step 6-7 |
+| 345 | AI-08 | printed A SCAN B table; recalling star series with RECL |
+| 346 | AI-09 | Series 10/11; TABLE OF ELEVEN ASPECTS; cold-starts; major-aspect example begins |
+| 347 | AI-10 | Steps 2-5 of major aspect example |
+| 348 | AI-11 | printed major-aspect SCAN table (orb 7); step six |
+| 349 | AI-12 | limit to major aspects; minor aspects example steps 1-5 |
+| 350 | AI-13 | printed minor-aspect table; step six; limit-to-minor box |
+| 351 | AI-14 | limit to a single aspect; recall of *10/*11; note on primary directions |
+| 352 | AI-15 | Printer-associated series 12, 30, 33, 34, 35; start of series 34 example |
+| 353 | AI-16 | series 34 example, printed ninth harmonics |
+| 354 | AI-17 | Series 35 and example LIST |
+| 355 | AI-18 | Series 46/47 Equal House; example 1 Porphyry cusps table |
+| 356 | AI-19 | CHART printout; example 2 starts |
+| 357 | AI-20 | Example 2 table; example 3 steps 1-6 |
+| 358 | AI-21 | Example 3 printout; SUMMARY OF EQUAL HOUSE SYSTEM |
+
+## 2. KEYS AND CONTROLS
+- [*] star key (p338,340): "Star functions are one of the most versatile features of DR-70. They tell the computer to perform a variety of operations which are not specifically shown on the keyboard." Pressed with shift "in the lighted position" (p338). "The first step in accessing or defining a * -function is to light the shift and press the * key." (p340)
+- Shift: "(shift lighted)" for [*]; "(shift normal)" for the following digits/ENTER (p338,340). Digits: "use white keys 0-9; do not use grey keys 10-11-12" (p340).
+- [ENTER]: terminates a * definition; display shows "⌐ 0109" ("r"-like bracket glyph then the entry, p338). "will appear on the display when this entry is completed" (p338, p347 "⌐ 1001", "⌐ 7" for ORB). "Wait for ⌐" (p349).
+- [RECL]: with shift lighted [*] (shift normal) XX [RECL] "The tissue-variable to which each series is set can be recalled at any time" (p345). Example: *, 1 0, RECL -> "10.01" "will be displayed as the current value of *-series #10" (p345).
+- [A] [B] [C] [D] keys (p338): "Series #01 defines the A-B-C-D keys." Used with shift lighted (p339 "(shift lighted) A ENTER"). A-B lights are illuminated on display (p339,343: "B is also illuminated"; "The A and (Mercury glyph) lights are illuminated").
+- [TABLE] (shift normal), [SCAN], [CHART], [HSE], [LIST], [PRINT], [ZOD], [X], [MEM], [ORB], [INTVL] (referenced; full definitions in other sections, not here).
+- HOUSE DIAL: positions "PORPH" (p355 "Rotate house dial to PORPH", p352... p355 "PORPHyry setting on the house dial").
+- Auto-entry: repeated ENTER steps through results (p339, p353).
+
+## 3. INPUT CONVENTIONS
+- Star entry form (p340): "(shift lighted) [*] (shift normal) [X][X] [Y][Y] [ENTER]" with XX = "Series", YY = "Tissue". "Each is indicated by a two-digit number code (XX= series; YY = tissue)." "The first two digits pressed after * indicate the "series" to be activated." "The last two digits pressed after * indicate the "tissue", i.e., a variable within the series already selected."
+- Decimal point may be omitted: "(Note that the decimal point may be omitted in * entries.)" (p347). Displayed/recalled with point "10.01" (p345,347); printed as "* = 3401" (p353).
+- Example of omission accepted: "01.09 (or 1.09)" (p343).
+- Series 12 entered as "12.10" for length ten (p354 step four: "( * -12 = 12.10)").
+- Alan Leo natal data: date 8.7.1860, time 5.51.35, latitude 51.29.30N, longitude 0.0.30W (p339 "date: 8.7.1860, time: 5.51.35, latitude: 51.29.30N, longitude: 0.0.30W"). Printed chart header shows "DATE 8.7.1860 GMT 5.51.35 / LAT 51°29'30"N LONG 0°00'30"W" (p356, facsimile).
+- Starting time for LIST example: "12 GMT on 3.1.1979" (p354).
+- ORB key: [ORB] [7] [ENTER] (7 degrees, p347); [ORB][1][.][3][0][ENTER] "1 1/2 degrees" (p349); printed as 1°30'. "Set ORB key to two degrees" (p343).
+- Memory: [MEM][2][.][2][0][.][3][0][ZOD][ENTER] for 20 Taurus 30 (p357; glyph shown as Taurus sign, text "20 <TAU> 30").
+- HSE: [HSE][1][ENTER] (p355,357).
+- PRINT 1.9 ZOD X ... = [PRINT][1][.][9][ZOD][X] (shift lighted)[SUN][ENTER] (p353).
+
+## 4. BEHAVIOUR RULES
+(Master table p341; each row: series | function | tissue values | printed page ref)
+- 01 | "Defines A-B-C-D keys. Function variable according to tissue in use." | "01-08: Not yet programmed. 09: Asteroids A = Ceres; B = Pallas C = Juno; D = Vesta" | 05. Cold-start: not stated on p341 or p342 (UNCERTAIN/open).
+- 10 | "Selective Aspect Search: First aspect for SCAN/A ORB." | 01 conjunction ("cold start for series #10"), 02 opposition, 03 square, 04 trine, 05 sextile, 06 quintile, 07 septile, 08 quincunx, 09 semisextile, 10 semisquare, 11 sesquiquadrate ("cold-start for series #11") | 09. Cold start 10.01 (p341,346).
+- 11 | "Selective Aspect Search: Last aspect for SCAN/A ORB." | same list | 09. Cold start 11.11 (p346: "*-11 cold starts at 11.11").
+- 12 (P) | "Defines length of LIST. Not to be confused with #33, which identifies INTVL applied in LIST." | "00-99: number pressed = length of LIST (00=100, cold-start; 01 = 1; 02 = 2, etc.)" | 15. p352: "Cold-start value 12.00 sets list length at 100."
+- 30 (P) | "Tells printer which of two operands to increment when LISTing two-chart operations." | "00 or 01: increment first operand only (cold-start); 02: increment second operand only; 03: increment both operands." | 15. p352: "When set to either 30.00 (cold-start) or 30.01, this function cycles the first operand only"; example of 30.02 "on p.XIX-59".
+- 33 (P) | "Identifies INTVL as decimal days or decimal hours." | "00: decimal days; 01: decimal hours" | 15. Cold-start NOT stated in table (p341) or p352 text. Examples: XIX p.42 (33.00), p.44 (33.01).
+- 34 (P) | "Tells printer whether or not to print number of zodiacal signs in cases where the number is not between 1-12 (used in harmonics)." | "00: No (cold-start); 01: Yes" | 15.
+- 35 (P) | "Tells printer whether to begin a LIST with date/time entered or to go immediately to first increment." | "00: Start with date/time entered (cold-start); 01: go to first increment" | 17.
+- 46 | "Indicates origin of first-house cusp when Equal House system is in use." | "00: same as Placidus cusp for date/time/location in use (cold-start). 01: first-house cusp= number in MEM" | 18.
+- 47 | "Sets PORPH on house dial to either Porphyry or Equal House system." | "00: Porphyry (cold-start); 01: Equal House" | 18.
+- Note p341: "(P) indicates series is used only with printer functions." Series marked (P): 12, 30, 33, 34, 35.
+- Only series 01 is related to A-B-C-D; "Other series interact with a variety of other keyboard functions." (p340). Series numbers in use: 01,10,11,12,30,33,34,35,46,47 (gaps are not explained).
+- Series 35 reverts to 35.00 if: "a) Redefined by user (* (shift) 3 5 . 0 0) b) Reset is pressed c) Machine is shut off." (p354). (Stated for series 35 only.)
+- Series 46 "is used only when series 47 is set to 47.01." (p355). 47.00 cold-start Porphyry; 47.01 Equal House (p355). 46.00: first house of Equal House = Placidean first-house cusp; 46.01: "(user-defined) number in MEMory" (p355). Summary p358: "Houses will now be 30° each with the 1st cusp being equal to the Placidean ascendant." and "MEM (desired value for ascendant) ENTER".
+- Selective aspect search: "The aspects included between the *-series #10 setting and the *-series #11 setting will be included in the SCAN and A ORB aspect searches." "The search begins with conjunctions and ends with sesquiquadrates." (p346). Limit to one aspect: set both to same code (p351). Return to full list: 10.01 and 11.11 (p351). Major aspects: 10.01 to 11.05 (p349); minor aspects 10.06 to 11.11 (p349-350).
+- "Note: Selective aspect search, using *-10 and *-11, does not apply to primary direction aspects calculated using methods 2A or 2B (p. XIII-08)." (p351)
+- Printer: "If working with printer, always use A-B-C-D as first operand. Never press, for example, TABLE <planet> SCAN A." (p344, boxed IMPORTANT; the example text "TABLE    SCAN A" has a blank gap, glyph omitted). "Use asteroids (A-B-C-D) as first operand in binary operations (see section IX, pp. 02,03) whenever possible." (p343)
+- Without printer: include A-B-C-D in general formulas in sections VII-XVI; with printer, in section XIX formulas (p343). Chart number/type may be "implied" (section XVII pp. 02,03) (p343).
+- Timing: SCAN without printer "In about 15-20 seconds" first result appears (p343, p344).
+- Harmonics display: when 34.01 set, the printed line carries number of signs; when 34.00, printed e.g. "1 9 X <SUN> = 13<LEO>54 49" (p353).
+- Asteroids "can be included in any standard DR-70 operation when * -series #01 = 0109" (p342).
+- Recall: "To recall the tissue-variable to which a *-series is set, press: (shift lighted) [*] (shift normal) series # [RECL]" (p345).
+
+## Aspect table (p346; 11 aspects). Symbol read from image; degrees as printed
+| aspect | symbol (as drawn) | degrees | code |
+|---|---|---|---|
+| Conjunction | conjunction glyph (small circle with line) | 0 | 01 |
+| Opposition | opposition glyph | 180 | 02 |
+| Square | open square | 90 | 03 |
+| Trine | triangle | 120 | 04 |
+| Sextile | asterisk-like six-point star | 60 | 05 |
+| Quintile | Q | 72 | 06 |
+| Septile | $-like glyph (S with bar) | 51°26' | 07 |
+| Quincunx | inverted-V/pi-like glyph (bar over inverted V) | 150 | 08 |
+| Semisextile | V with a bar below (underlined V) | 30 | 09 |
+| Semisquare | angle glyph (acute angle) | 45 | 10 |
+| Sesquiquadrate | Q-like with bar (square-over-Q) | 135 | 11 |
+Degrees as printed "51°26'" for septile (p346) not decimal; no more digits are given.
+
+## 5. WORKED EXAMPLES
+All printouts are facsimiles of machine (printer) output; displays are drawings of the display; key diagrams are typeset.
+E1 (p338): [*] shift lighted; then shift normal [0][1]; then [0][9][ENTER]. Display drawing: "⌐ 0109".
+E2 (p339): data Alan Leo (above); shift lighted [A][ENTER] -> display "3  10.03" (Ceres, "10°03' of Gemini"); [ENTER] -> "1  25.56" (B lit; Pallas 25°56' Aries); [ENTER] -> "10 03.18" (Juno); [ENTER] -> "4  07.26" (Vesta). Text names the signs; the display shows sign number only.
+E3 (p342): shift normal [TABLE], shift lighted [A][ENTER] prints (facsimile):
+ header "C1 NATAL TROP P.LONG PLAC 10B", then "A"; lines: "A = 10<GEM>03", "B = 25<ARI>56<R-like retro mark>"?? read as "25 <ARI> 56" followed by a small mark, "C = 03<SAG?>18 R-like mark", "D = 07 <LIB?> 26". Sign glyphs on this small print are unclear: A=10 GEM 03 (consistent with p339), B=25 ARI 56 (consistent with p339), C=03 [glyph] 18 plus trailing small mark, D=07 [glyph] 26. See UNCERTAIN.
+E4 (p343): Step two: shift lighted [*], shift normal [0][1][RECL] -> "01.09". Step four (no printer): shift lighted [A][SCAN][<SUN>][ENTER]; after 15-20 s display "-72  1.52"; A and Mercury lights lit, "quintile between Ceres and Mercury". Step five (printer): shift normal [TABLE], shift lighted [A][SCAN][<SUN>][ENTER].
+E5 (p344 facsimile): header "C1 NATAL TROP P.LONG PLAC 10B" / "A SCAN <SUN>" / "ORB 2°00' 10.01 11.11". Column headers: <SUN> <MOO> <MER> | <VEN> <MAR> <JUP> | <SAT> <URA> <NEP> | <PLU> (node column truncated at the right of my crop; full width on page). Rows A,B,C,D each three lines (top, aspect glyph, bottom number). Cells as read (column planet; top / glyph / bottom):
+ A: <MER> 1 / quintile / 52; <JUP> 1 / sextile / 37; <URA> 1 / conjunction / 17; <NEP> 1 / quintile / 01; <PLU> 0 / semisextile / 34.
+ B: <SAT> 1 / trine / 40; <URA> 0 / semisquare / 24.
+ C: <MER> 1 / quintile / 53.
+ D: <JUP> 0 / semisextile / 59; <SAT> 1 / septile / 16.
+ (Top number = degrees, bottom = minutes is my reading consistent with "-72 1.52" on p343; manual does not state it here.) Column attribution from x-position; see UNCERTAIN.
+ Warning box (p344): "IMPORTANT: If working with printer, always use A-B-C-D as first operand. Never press, for example, TABLE <blank> SCAN A."
+E6 (p344,345): Step 6 no printer: shift lighted [A][SCAN][B][ENTER] -> display "45  0.53", A and B lights lit, "semi-square between Ceres and Pallas". Step 7 printer: shift normal [TABLE], shift lighted [A][SCAN][B][ENTER]. Facsimile (p345): "A SCAN B", "ORB 2°00' 10.01 11.11", column heads "A B C D"; row A: 0 / semisquare / 53 in column B; row B: 0 / quintile / 29 in column C. Row C empty.
+E7 (p345): shift lighted [*], shift normal [1][0][RECL] -> "10.01".
+E8 major aspects (p346-348): [*] 1 0 RECL -> "10.01" should show; if not [*] [1][0][0][1][ENTER] -> "⌐ 1001". [*] [1][1][0][5][ENTER]. Shift normal [ORB][7][ENTER] -> "⌐ 7". Printer: shift normal [TABLE], shift lighted [<SUN>][SCAN][<MOO>][ENTER]. Facsimile p348 header "C1 NATAL TROP P.LONG PLAC 10B / <SUN> SCAN <MOO> / ORB 7°00' 10.01 11.05"; caption "Alan Leo, Natal Major aspects (Orb = 7°)". Table too small to transcribe with confidence (see UNCERTAIN); legible cells: <SUN> row: 0/trine/28 and 5/conjunction?/18 ... not transcribed. Without printer: shift lighted [<SUN>][SCAN][<MOO>][ENTER] -> first aspect "120  0.28" "a trine between the Sun and Moon" (p348).
+E9 minor aspects (p349-350): [*] [1][0][0][6][ENTER]; [*] [1][1][1][1][ENTER]; [ORB][1][.][3][0][ENTER]; printer [TABLE] [<SUN>][SCAN][<MOO>][ENTER]. Facsimile p350 header "ORB 1°30' 10.06 11.11". Without printer first aspect "135  0.49". Legible cells: <SUN> row 0/quintile/49 (<NEP>?); <MOO> row 1/quintile/22; <MER> row 0/quincunx/01; <JUP>? row 1/quincunx/28 ; 0/quintile/16 (some). See UNCERTAIN.
+E10 (p351): septiles only: [*] [1][0][0][7][ENTER] and [*] [1][1][0][7][ENTER]. Recall: [*] [1][0][RECL] / [*] [1][1][RECL].
+E11 series 34 (p352-353): step 2b [*] [3][4][0][1][ENTER] -> printed "* = 3401". Step three: shift normal [PRINT][1][.][9][ZOD][X], shift lighted [<SUN>][ENTER] prints (34.00 case) header "C1 NATAL TROP P.LONG PLAC ZOD" and "1 9 * <SUN> = 13<LEO>54 49"; ENTER -> "1 9 X <MOO> = 18 <CAN?> 03 53" (sign glyph looks like Leo-with-tail; text on p353 prints "18 <LEO> 03 53" -- see UNCERTAIN); then "1 9 X <MER> = 01 <LIB> 38 52"; then "1 9 X <VEN> = 15 <SAG> 06 07 etc." With 34.01: "1 9 * <SUN> = 13<LEO>/41/54 49" with annotation "number of signs"; "1 9 X <MOO> = 18 <LEO> 03 53" (not printed number: between 1-12); then "1 9 X <MER> = 01 <LIB>/43/38 52". Note: "This time the number of signs is between 1-12, and is not printed."
+E12 series 35 (p354): data: 12 GMT 3.1.1979; INTVL=1; [*]33.00; [*]12.10; [*] [3][5][.][0][1][ENTER]; shift lighted [LIST][<SUN>][ENTER]. Printed: "C1 NATAL DRDT 03.02.1979 12.00 / <SUN> = 11<AQU>18 35" and "C1 NATAL DRDT 03.03.1979 12.00 / <SUN> = 12<AQU>18 47" etc.
+E13 Porphyry (p355-356): data Leo; house dial to PORPH; shift normal [TABLE][HSE][1][ENTER] prints header "C1 NATAL TROP P.LONG PORP 10B / H01" then:
+ H01 = 27<LEO>36; H02 = 23<VIR>50; H03 = 20<LIB>05; H04 = 16<SCO>20; H05 = 20<SAG>05; H06 = 23<CAP>50 (sign glyph read, see UNCERTAIN); H07 = 27<AQU>36; H08 = 23<PIS>50; H09 = 20<ARI>05; H10 = 16<TAU>20; H11 = 20<GEM>05; H12 = 23<CAN>50. (glyph readings by shape: see UNCERTAIN.)
+ Or shift lighted [CHART][ENTER] prints (p356) a chart; header "DATE 8.7.1860 GMT 5.51.35 / LAT 51°29'30"N LONG 0°00'30"W" text too small for cell-level transcription. Without printer: [HSE][1][ENTER] ... [ENTER]. Remark: "You are working with * 47.00, the cold-start setting for series #47." (p356)
+E14 Equal House, Placidus asc (p356-357): [*] [4][7][0][1][ENTER]; [TABLE][HSE][1][ENTER] prints header "C1 NATAL TROP P.LONG PORP 10B": H01 = 27<LEO>36, H02 = 27<VIR>36, H03 = 27<LIB>36, H04 = 27<SCO>36, H05 = 27<SAG>36, H06 = 27<CAP>36, H07 = 27<AQU>36, H08 = 27<PIS>36, H09 = 27<ARI>36, H10 = 27<TAU>36, H11 = 27<GEM>36, H12 = 27<CAN>36 (glyph readings by shape, one-per-sign order; see UNCERTAIN).
+E15 Equal House, user cusp (p357-358): [*] [4][6][0][1][ENTER]; shift normal [MEM][2][.][2][0][.][3][0][ZOD][ENTER]; [TABLE][HSE][1][ENTER] prints header "C1 NATAL TROP P.LONG PORP ZOD": H01 = 20 <TAU> 30 ... H12 = 20 <ARI> 30 in sign order TAU,GEM,CAN,LEO,VIR,LIB,SCO,SAG,CAP,AQU,PIS,ARI (read from p358 facsimile; degrees "20", minutes "30" for all).
+ Text on p357 says "using 20 <TAU> 30 as his first house cusp".
+ Summary box (p358): "1) Turn house knob to Porphyry 2) Set tissue 47 to 01 [*] 4 7 0 1 ENTER ... 3) Enter value in memory MEM (desired value for ascendant) ENTER 4) Set tissue 46 to 01 [*] 4 6 0 1 ENTER".
+
+## 6. OPEN QUESTIONS
+- Cold-start of series 01 (not stated); of series 33 (table lists no "(cold-start)"; p352 says 33.00 "identifies ... decimal days" without cold-start remark).
+- Behaviour of A-B-C-D when series 01 is not 01.09 (not described).
+- What happens on invalid tissue values, series numbers not in table, or values in tissue ranges with 10>11 (not stated).
+- Whether *-10 > *-11 means search wraps/empty: not stated.
+- Cross-references: section XIX pp. 41-65 (LIST), p. 42, 44, XIX-59, section IX pp 02-03, sections VII-XVI, XVII pp 02-03, VI-01,02,03 (entering data), XIII-08 (primary directions 2A/2B).
+- "Series #12 ... 00=100" given; maximum 99 only from "00-99".
+- p340 says "second column ... what each series does; third column ... tissue; fourth column ... pages" (table columns: Series #, Function, Tissue, Page).
+
+## 7. UNCERTAIN (count 14)
+1. p342 asteroid printout: sign glyphs for C (03 ?? 18) and D (07 ?? 26); consistent with p339 numbers (Juno 10 03.18 i.e. sign no. 10, Vesta 4 07.26) but glyph shapes not resolved. Also small mark after "56" on B line and after "18" on C line (retrograde-style mark?) not resolved.
+2. p344 E5 table: planet column attribution inferred by x position; node column not examined. Top number meaning inferred.
+3. p345 E6 table columns for row A/B (header "A B C D" over cells).
+4. p348 major-aspects table: not transcribed; resolution insufficient. Only "120 0.28" first display is reliable.
+5. p350 minor-aspects table: partial; column attribution unsure.
+6. p353 "1 9 X <MOO> = 18 [glyph] 03 53": glyph shape looks Leo-like; consistent with p353 second print.
+7. p353 "<MER> = 01 [libra] 38 52" libra assumed from glyph; "<VEN> = 15 [sagittarius] 06 07".
+8. p354 "12 AQU 18 47" and "11 AQU 18 35": sign glyph read as Aquarius-like by shape.
+9. p355 sign glyphs in Porphyry list (all 12): read by shape; H06 glyph in particular.
+10. p356 CHART facsimile: unreadable at cell level.
+11. p357-358 sign glyph assignment per cusp: assumed order from shapes.
+12. p346 symbol glyphs for quintile/septile/sesquiquadrate approximated: Q-like, $-like, Q-with-bar.
+13. p344 warning "TABLE   SCAN A": a planet glyph appears missing/blank.
+14. p343 "-72 1.52": minus sign and spacing read as shown; display drawing.

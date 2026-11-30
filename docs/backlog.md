@@ -8,6 +8,8 @@ estado: provisorio
 
 # Backlog e distribuição inicial
 
+> A ordem de trabalho vigente está no [roadmap](roadmap.md), que prevalece sobre este documento quanto a prioridade.
+
 Distribuição inicial, ajustável nas primeiras rodadas. A coordenação é do Elefante.
 
 | Agente | Papel | Frentes (issues) |

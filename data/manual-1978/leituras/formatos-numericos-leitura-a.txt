@@ -1,0 +1,94 @@
+# DR-70 manual: number formats and the last printer-header token
+
+Page refs are "PDF n (printed X)". Quotes are from the page images. Glyphs that do not transcribe are described.
+
+## Q1. Number formats, key caps, behaviour
+
+Three number formats. Keycap legends (PDF 63, III-04, key list): the keys are dual-function, shifted legend second.
+- `ZOD` key (shares keycap with the asterisk key): "Zodiacal number format key: sets calculations to zodiacal number format (signs, degrees, minutes, seconds)."
+- `C-D / 60B` keycap: "60-base key: sets calculations to 60-base number format (degrees/min/sec; hours/min/sec)". The shifted legend is 60B; C-D is the other function.
+- `SCAN / 10B` keycap: "Decimal number format key: sets calculations to decimal number format."
+- PDF 62 (III-03) also notes digit keys 10, 11, 12 are not digits: "Prefixed by ZOD: means Pisces" etc.
+- PDF 65 (IV-02): "Note: In this display format (decimal), use only digit keys 0 - 9."
+
+Display chapter:
+- PDF 64 (IV-01): "As discussed in section XVI, DR-70 uses three number formats. The number format is in turn determined and/or modified internally by the function in use. All together, five different display formats are employed." Formats: decimal/10-base (1234.5678), 60-base (d.m.s or h.m.s, e.g. 12.34.56), zodiac (5.14.53.04 sign/deg/min/sec, "seconds for Sun only"), month/day/year (12.30.1977), aspect-orb (PDF 66, IV-03).
+- PDF 66 (IV-03) B. Signs: "When using the zodiac number format, the symbol of the zodiacal sign in which the answer falls is illuminated in red above the number-display."
+- PDF 68 (IV-05) J.: "60B: Indicates that 60-base number format is in use for calculations." There is NO display light for 10B; the zodiac format shows through the sign light.
+
+Chapter XVI:
+- PDF 198 (XVI-01): "DR-70 solves user-defined mathematical problems. It adds, subtracts, multiplies and divides in three number formats. The computer responds to the digit keys ... in terms of the number format in use."
+- PDF 199 (XVI-02): "From 'cold-start' DR-70 responds to digit keys used in mathematical operations in terms of the 10-Base number format." "To access the 10-Base number format without cold-starting the computer, simply press: [10 B]  DR-70 will respond to digit keys in the 10-Base number format until another number-format key is pressed."
+- PDF 200 (XVI-03): "The 60-Base number format is used to measure time (hours, minutes, seconds), to divide circles and spheres (degrees, minutes, seconds), etc." "To put DR-70 into the 60-Base format, press: [60 B]  The 60 B light will appear on the display." "In the 60-Base number format, digits to the left of the first decimal point are read as either hours or degrees. Digits to the right of the first decimal point are read as minutes." PDF 201 (XVI-04): "In 60-Base, digits to the right of the second decimal point are read as seconds."
+- PDF 203 (XVI-06): "The ZODiac number format expresses divisions of the ecliptic in terms of zodiacal signs, degrees, minutes and seconds... To put DR-70 into the ZODiac number format, press: [ZOD]". PDF 204 (XVI-07): e.g. "1 + 1" displays "1 00.00" with Aries light; "4 13.00 ... 13 deg Cancer".
+- PDF 209 (XVI-12) "2. Which Number Format?": "There is no problem when DR-70 is using the 60-Base number format: the 60B light is illumined on the display. But what if 10-Base or Zodiac is in use? There is a simple test: a) Blank the number register by pressing the CE key. b) Press any digit key (0-9): if the zodiacal sign corresponding to the digit you pressed appears on the display, DR-70 is in Zodiac; if no sign appears, DR-70 is in 10-Base." Also: "The same rule applies for number formats used in binary operations as applies for chart number and type in chart comparison operations. At the conclusion of a binary arithmetical operation, DR-70 resumes the number format used as first operand in the calculation." And 3. "Implied" number format: "If DR-70 is already in the number format required by the term in use, the number format key can be implied." PDF 198-211 also cover mixing (XVI-11, 210 XVI-13: "Associating Number Format Keys with Operands") and MEM re-format (211, XVI-14).
+- PDF 195 (XV-05 area): "DR-70 remains in the last-specified number format until a new number format is specified." (box, XV-05 = PDF 194; text read at montage resolution).
+- Why this matters: the manual itself says there is no format display for 10B/ZOD other than the test above. The machine has an internal "current number format" state.
+
+## Q2. Does any page connect the format to the printed header token?
+
+NO explicit statement found.
+- PDF 256 (XIX-23): "A full listing of printer notation as used in the CHART function is here provided:" Chart One C1, Chart Two C2, Natal NATAL, Primary Directions PRIM, Secondary SEC, Tertiary TERT, Solar Return RTN, Lunar Return RTN, Solar Arc ARC, Tropical Zodiac TROP, Sidereal SIDL, Heliocentric HELIO, Planetary Longitude P.LONG, Planetary Latitude P.LAT, Right Ascension RA, Declination DECL, house systems PLAC DALTON KOCH PORP REGIO MER CAMP, Stationary Retrograde, Stationary Direct. No entry for 10B, 60B or ZOD.
+- PDF 336 (XX-37) "Summary of Printer Notation in TRANSIT SEARCH": 15 items (LIST always appears; INTVL and *-12 settings; *-27; *-25/*-01; *-10/*-11; first/second operand placement; dates; retrograde minus signs). No mention of a number-format token.
+- PDF 307 (XX-08), Step six text: "DR-70 will print a header. The first line tells you a 'list' is being generated. The second and third lines indicate the operation and its background information (TROPical zodiac, planetary LONGitude as coordinate, PLACIDUS houses)." It lists three items and does not mention the last token. "A full explanation of TRANSIT SEARCH headers will be given in Part VI of this section." Part VI (PDF 332-336) does not give one (see above).
+- Appendix I (PDF 338-358): AI-04 table (PDF 341), AI-15 to AI-21 (PDF 352-358): no explanation of the token. AI-18 (PDF 355) discusses the PORPHyry/Equal House dial only.
+- Index (PDF 360-363, pages 01-04): "Number formats, XVI-01ff.; 60 base XVI-03; ZODiac XVI-06; and chain math XVI-11; and operands XVI-13; changing XVI-14". No header/printer entry.
+
+## Q3. Header first lines transcribed (token ends of first header line)
+
+First header line of each reproduced LIST/TABLE printout, character for character as read:
+Note: line "LIST" precedes; the header line quoted is the next one.
+
+| PDF (printed) | header line |
+|---|---|
+| 298 (XIX-65) | `C1 NATAL DROT 04.16.1979   16.00` (date line) then `C1 NATAL TROP P.LONG PLAC` (CHART header, no token at all; low-res) |
+| 307 (XX-08) | `C2 NATAL TROP P.LONG PLAC 10B` |
+| 310 (XX-11) | `C2 NATAL TROP P.LONG PLAC 10B` |
+| 311 (XX-12) | `C2 NATAL TROP P.LONG PLAC 10B` |
+| 312 (XX-13) | `C2 NATAL TROP P.LONG PLAC 10B` |
+| 313 (XX-14) | `C2 NATAL TROP P.LONG PLAC 10B` |
+| 314 (XX-15) | `C2 NATAL TROP P.LONG PLAC 10B` |
+| 318 (XX-19) | `C2 NATAL TROP P.LONG PLAC 10B` |
+| 319 (XX-20) | `C2 NATAL TROP P.LONG PLAC 10B` |
+| 321 (XX-22) | `C1 NATAL TROP P.LONG PLAC 10B` |
+| 324 (XX-25) | `C1 NATAL TROP P.LONG PLAC 10B` |
+| 327 (XX-28) | `C2 NATAL TROP P.LONG PLAC 10B` |
+| 329 (XX-30) | `C1 SEC TROP P.LONG PLAC 10B ☉` |
+| 330 (XX-31) | `C1 SEC TROP P.LONG PLAC 10B ☉` |
+| 332 (XX-33) | `C2 NATAL TROP P.LONG PLAC 10B` |
+| 333 (XX-34) | `C2 NATAL TROP P.LONG PLAC 10B` |
+| 335 (XX-36) | `C1 NATAL TROP P.LONG PLAC 10B` (two printouts) |
+| 342 (AI-05) | `C1 NATAL TROP P.LONG PLAC 10B` |
+| 344 (AI-07) | `C1 NATAL TROP P.LONG PLAC 10B` |
+| 345 (AI-08) | `C1 NATAL TROP P.LONG PLAC 10B` |
+| 348 (AI-11), 350 (AI-13) | `C1 NATAL TROP P.LONG PLAC 10B` |
+| **353 (AI-16)** | `C1 NATAL TROP P.LONG PLAC ZOD` |
+| 355 (AI-18) | `C1 NATAL TROP P.LONG PORP 10B` |
+| 356 (AI-19) | CHART printout, header `C1 NATAL TROP P.LONG PORP` (no token; not cropped, read from montage) |
+| 357 (AI-20) | `C1 NATAL TROP P.LONG PORP 10B` |
+| **358 (AI-21)** | `C1 NATAL TROP P.LONG PORP ZOD` |
+
+Pages 76-225: no printer printouts. Chapters VI-XVI show display boxes and hand-drawn charts only (checked at montage resolution; XIX printer chapter is outside this range).
+
+KEY RESULT: YES. Two printouts end in a token other than 10B: "ZOD", on PDF 353 (AI-16) and PDF 358 (AI-21). No "60B" printout exists. Two CHART-function headers (XIX-65, AI-19) have no token at all.
+
+What produced ZOD, from the surrounding text:
+- AI-16 (PDF 353), series 34 example (ninth harmonics): "Step three: Press: [PRINT] [1] [.] [9] [ZOD] [X] (shift lighted) [☉] [ENTER]  DR-70 will print: C1 NATAL TROP P.LONG PLAC ZOD / 1 9 * ☉ = 13♌54 49". So ZOD was the last number-format key pressed before the print. The text does not say this causes the token.
+- AI-21 (PDF 358), Equal House example 3 (AI-20, PDF 357): "Step 5: Store 1st house cusp in memory. (shift normal) [MEM] [2] [.] [2] [0] [.] [3] [0] [ZOD] [ENTER]  Step 6: ... [TABLE] [HSE] [1] [ENTER]", printing `C1 NATAL TROP P.LONG PORP ZOD`. The same page set's example 1 (AI-18, PDF 355, no number-format key pressed) prints `... PORP 10B`.
+
+## Q4. Body format in ZOD printouts vs 10B printouts
+
+- AI-21 (ZOD header) house list: `H01 = 20♉30 ... H12 = 20♈30` style, sign glyph, degrees, minutes. AI-18 and AI-20 (10B header) house lists: `H01 = 27♌36`, `H02 = 23♍50` ... The same format, so the body does not differ between a ZOD and a 10B header for house cusps.
+- AI-16 (ZOD header) harmonic body: `1 9 * ☉ = 13♌54 49`: harmonic id, planet glyph, sign glyph + degrees + minutes + seconds-style digits. With series 34 set to 34.01, signs-count is printed: `13♌/41/54 49`, and later `1 9 X ☽ = 18♌03 53`. Body of the 10B-header printouts (aspect tables, e.g. XX-11) has no number values formatted in zodiac.
+- No printout in the manual is described as made after pressing 60B, so nothing can be said about a 60B body.
+
+## Verdict
+Hypothesis SUPPORTED by observation, not stated by the manual: the last token varies, "10B" in most headers, "ZOD" in two where ZOD was the most recently pressed format key. "60B" is unobserved (untested). The manual never documents the token, so the 60B spelling is an inference only.
+
+## UNCERTAIN (6)
+1. Headers of XX-14, XX-15, XX-19, XX-20, XX-22, XX-25, XX-28, XX-30, XX-31, XX-33, XX-34, XX-36 were read at montage or 250 dpi crops where "10B" could be "108"/"1OB" (the printer's zero is slashed; the manual's glyph resembles "108"). Alternative reading: "108" is the same token.
+2. PDF 298 (XIX-65) and PDF 356 (AI-19) CHART headers read at low resolution as having no token; alternative: a faint token cropped out.
+3. AI-16 (PDF 353) cause: ZOD pressed right before the print is the only visible correlate. Alternative: token reflects some state set by ZOD earlier, or the key pressed in PRINT sequence.
+4. Printouts in PDF 76-225: scanned at montage resolution, absence of printouts is confident but not every page was zoomed.
+5. PDF 60-61 (III-01/02) were not re-read in the final pass; key labels for 10B/60B/ZOD come from PDF 62-63.
+6. Pages 226-299 (chapters XVII-XIX, the printer chapter proper) were not in scope and not re-read; a LIST/TABLE header with a different token may exist there (the manual's printer chapter was only partly checked via PDF 256).

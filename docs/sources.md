@@ -2,7 +2,7 @@
 type: Documento
 title: Catálogo de fontes
 description: Fontes históricas e técnicas sobre o Digicomp DR-70, com o que cada uma afirma e o grau de confiança.
-timestamp: 2026-11-29T18:20:00-04:00
+timestamp: 2026-11-20T00:00:00-04:00
 estado: vigente
 ---
 
@@ -158,10 +158,13 @@ Leitura inicial em 2026-11-20.
 ## F18. Tim Smith descreve o DR-70 na Matrix Magazine (1978)
 
 - Tim Smith, *Digicomp's DR-70: The First Astrological Desktop Computer*, n.º 1, inverno de 1978, pp. 57–58 impressas, folhas 68–69 do PDF. A nota editorial atribui a Smith o desenvolvimento do DR-70. [Fac-símile da coletânea do editor](https://assets.libsyn.com/show/59251/Matrix_Magazine_1-4.pdf#page=68).
-- O artigo descreve CPU de 8 bits, 28K bytes de ROM por máscara, 1K bytes de RAM, firmware escrito majoritariamente em assembly, dois comandos de exemplo, um manual e uma impressora companheira. O modelo da CPU, o conteúdo da ROM, o manual e uma saída instrumental identificada seguem por localizar. [Leitura, contraprovas e custódia do PDF](tim-smith-matrix-1978.md).
+- O artigo descreve CPU de 8 bits, 28K bytes de ROM por máscara, 1K bytes de RAM, firmware escrito majoritariamente em assembly, dois comandos de exemplo, um manual e uma impressora companheira. O manual foi localizado (F19); o modelo da CPU, o conteúdo da ROM e uma saída instrumental identificada seguem por localizar. [Leitura, contraprovas e custódia do PDF](tim-smith-matrix-1978.md).
 
-## F19. Digicomp Research Corporation, manual DR-70 (1978)
+## F19. Manual do DR-70 (Digicomp Research Corporation, 1978)
 
-- [Fac-símile do fabricante](https://www.dvq.com/docs/manuals/dr70.pdf), 363 páginas, SHA-256 `ee03b5e0803e120d9e6c7fcc387180524ec684207a0259210ccf7b16b4ff3a90`; inclui carta de 21/11/1978 e a seção XIX da impressora.
-- Grau: fonte primária documental para entradas, comandos e valores reportados; não é captura de sessão instrumental identificável. Manual e carta são uma só família documental.
-- [Dossiê e testes reproduzíveis](dr70-manual-1978.md): Carter, Alan Leo, LIST e cotejo de formato com Carlson. Sem ROM, sem inferência de CPU e sem promoção ao corpus instrumental.
+- [PDF hospedado em dvq.com](https://www.dvq.com/docs/manuals/dr70.pdf): 363 páginas, 58.421.248 bytes, SHA-256 `ee03b5e0803e120d9e6c7fcc387180524ec684207a0259210ccf7b16b4ff3a90`, baixado em 29/11/2026. Digitalização em imagem, **sem camada de texto**; os metadados do PDF indicam criação em julho de 2012. Quem digitalizou e de qual exemplar do manual não está declarado no arquivo.
+- **Inspecionado visualmente:** a folha 3 do PDF traz o título *A DR-70 Primer: Natal Chart, Secondary Progressions, Transits* e a nota "© Digicomp Research Corporation, 1978". A folha 9 (p. 5 impressa) usa Jimmy Carter como exemplo de ajuste de hora para GMT. A folha 258 (p. "XIX- 25") reproduz uma saída da impressora com cabeçalho `C1 NATAL TROP P.LONG PLAC 10B` e campos `H01`–`H12`. A [segunda leitura](manual-1978-token-de-formato.md) distingue o `B` do `8` no cabeçalho do manual; a folha 199 (p. XVI-02) apresenta uma tecla `10 B` que seleciona o formato numérico de base 10, padrão ao ligar. Que o token do cabeçalho seja esse formato é **inferência**, o capítulo da impressora não o define.
+- **Grau:** referência do fabricante, conforme o [roadmap](roadmap.md). Não é observação instrumental de exemplar identificado e não preenche `observations.json`. O exemplar escaneado tem anotações manuscritas de um dono anterior, que não são texto do manual.
+- **Direitos:** obra de 1978 com aviso de copyright; o PDF **não entra no Git**. O repositório guarda hash, localizador de página e transcrição analítica.
+- **Efeito sobre fontes anteriores:** é o manual que **F18** menciona e que o README dava por recuperar. [Índice de páginas](manual-1978-indice.md).
+- [Dossiê e comparação exploratória](dr70-manual-1978.md): Carter, Leo, LIST, formato de impressora e cotejo com Carlson. O manual e a carta de 21/11/1978 pertencem à mesma família documental.
