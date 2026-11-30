@@ -1,0 +1,133 @@
+# DR-70 manual notes, PDF pages 39-59 (foreword, TOC, section I, section II)
+
+Rendering: pages read at normal size; critical numeric passages re-rendered at 250 dpi (p39, p51 bottom, p53 aspect table, p56 display, p57, p58). No handwritten marks seen on these pages (only scanner specks, punch-hole shadows).
+
+## 1. PAGES
+| pdf | printed | content |
+|---|---|---|
+| 39 | (none visible; foreword p.1) | Foreword letter: accuracy and date-range claims, start of section guide |
+| 40 | blank | blank (punch holes only) |
+| 41 | "ii." | Foreword cont.: guide to sections IV-XVIII |
+| 42 | blank | blank |
+| 43 | "iii." | Sections XIX, XX; keyboard-graphic convention; RESET remark; signed Om P. Gupta, President |
+| 44 | blank | blank |
+| 45 | (none) | TABLE OF CONTENTS part 1 (Foreword to VI) |
+| 46 | (none) | TOC part 2 (VII to XIII) |
+| 47 | "v.5" as read (probably "v." plus speck) | TOC part 3 (XIV to Index) |
+| 48 | I-01 | Intro: 7 chart types, 3 zodiacs, 7 house systems, 4 charts, analysis techniques, other functions |
+| 49 | I-02 | A. Chart Types: natal, derived, primary, secondary, tertiary |
+| 50 | I-03 | Solar return, lunar return, solar arc; B. Zodiacs; tropical |
+| 51 | I-04 | Tropical diagram; sidereal; ayanamsha cold-start |
+| 52 | I-05 | Heliocentric; C. Houses (Placidus/Dalton, latitude limits, Meridian) |
+| 53 | I-06 | D. Chart Number (C1, C2); E.1 Aspects and orbs table |
+| 54 | I-07 | Midpoints, Arabian parts, cosmobiological, harmonics, comparison, parallels, math ops, coordinate exchange |
+| 55 | blank | blank |
+| 56 | II-01 | Section II: power, key, fan, cold-start box, shift lock, [SUN]+ENTER sample display |
+| 57 | II-02 | Cold-start Sun/Moon/planet values, cold-start background table |
+| 58 | II-03 | Six more user-definable keys and cold-start values |
+| 59 | blank | blank |
+
+## 2. KEYS AND CONTROLS
+(Keyboard graphic is a grid drawing used throughout; arrows point to the key under discussion. All of these are drawings, p43.)
+- ENTER (p43, 56, 57): drawn as boxed "ENTER". After cold start, pressing it "will display the next planet" (p57): "each time you press ENTER, DR-70 will display the next planet (<MER> - <NNODE>)" (symbol glyph read as Mercury .. node; see UNCERTAIN). First ENTER after Sun display gives Moon (p57).
+- RESET (p43, 56): "Simply press the RESET key and DR-70 is again under your control." "Cold-start values ... are also the values to which DR-70 returns when the RESET key is pressed." (p56). "The machine won't burn up or explode if you make a mistake or if an improper sequence is used." (p43)
+- SHIFT (p56): "The shift key is in the lower left-hand corner of the keyboard. Press it down: it will light and lock in place." Shift is a locking key with a light.
+- Sun key (cap drawn as circled dot, <SUN>), shifted (p56): sequence "(shift lighted) [<SUN>] [ENTER]".
+- C1 key (p53): "Requests for its data are prefixed by the C1 (Chart One) key."
+- C2 key (p53): "To get or use information pertaining to Chart Two, begin by pressing the C2 key."
+- NATAL key (p49): chart type natal. SEC key (p49), TERT key (p49), <SUN> RTN key (p50), <MOO> RTN key (p50; moon glyph drawn as ")"), <SUN> ARC key (p50). TROP key (p50), SIDL key (p51), HELIO key (p52). Arrow positions in grid drawings only; no further function text beyond chart/zodiac selection. Shift state of these keys not stated on these pages.
+- ASP function (p53): "displays the simple angle between two points in degrees and minutes."
+- ORB (p53, 58): "A user-definable orb setting determines the orb (arc plus-or-minus from exact) these aspects will be allowed." Cold-start 10 deg (60-Base).
+- A ORB and SCAN (p53, 54): "take specific aspects into account" / "display both the kind of aspect and its orb plus-or-minus from exact." (p54, printed "A ORB" with space; exact cap text uncertain)
+- 90-dial key (p54): "Cosmobiological functions are executed by means of DR-70's 90-dial key."
+- CRD X (p54): "Given either planetary longitude or right ascension and one other coordinate, DR-70 will calculate the other two."
+- User-definable keys with cold-start values (p58): AYANamsha 23 deg 20' 56" (60-Base); ORB 10 deg (60-Base); MEMory 1.0 (any); INTVL 1.0 (10-Base); DYF "1 degree/year" (60-Base); 90D 360 deg (60-Base). "The number formats in which these keys operate appear in parentheses in the right column." Preceding text: "There are six more user-definable keys with cold-start values" (p58). Capitalisation shows abbreviations: AYAN, ORB, MEM, INTVL, DYF, 90D.
+- Display lights (p56-57): six lights on sample display: <SUN>, Capricorn glyph (<CAP>), C1, NATAL, TROP (five seen drawn, see UNCERTAIN). "The appropriate display lights are illuminated to indicate which Chart Number and Type is in use... the C2 and SEC lights appear red on the display." (p53). "Error" light: "'Error' is always lighted for the intermediate cusps" (p52).
+- Fan: hums when key turned clockwise (p56). Power key inserted in slot at rear of right side panel (p56).
+Count: about 26 keys/controls/indicators recorded.
+
+## 3. INPUT CONVENTIONS
+- Cold-start latitude/longitude (p57): "Latitude 0.00 N*  Longitude 0.00 W*". "*If latitude is not specified as either north or south, DR-70 will assume that north latitude is meant. If longitude is not specified as east or west, DR-70 will assume that the longitude is west. See section XV, pages 01-02 when it is necessary to enter a southern latitude or an eastern longitude." (p57)
+- Date cold start "December 31, 1899"; time "0:00 GMT" (p57). Entry order and separators not given on these pages (TOC lists Date, Time, 24-Hour Clock Adjustment, GMT Adjustment, Plus-or-Minus Twelve in VII, p46).
+- Display format for positions: "sign/deg/min/sec", e.g. "10.09.38.36" (p57). Moon shown as "9 25.18" (sign, degrees.minutes) (p57).
+- Number formats (p58): 60-Base, 10-Base, "any"; discussed in XVI.
+- Zodiacal number format: "(signs/degrees/minutes/seconds)" besides decimal and 60-base (p54).
+
+## 4. BEHAVIOUR RULES
+Foreword accuracy and ranges (p39, verbatim):
+- "From 1800-2000, our Sun positions are accurate within two seconds of arc; our Moon positions are accurate within forty seconds of arc; positions for the other planets are accurate within one minute of arc."
+- "Going back to 300 A.D., our Sun and Moon are both accurate within one minute of arc. And back to 100 B.C., our Sun is accurate within two minutes of arc."
+- "All these accuracies as quoted above have been carefully examined against tapes provided by the U.S. Naval Observatory in Washington, D.C."
+- "Our positions for planets other than the Sun and Moon have not been examined against Naval Observatory tapes for dates outside the 1800-2000 range. With the exception of Pluto, however, accuracy may reasonably be expected to be within a degree. The orbit of Pluto remains insufficiently defined by an easily tractable mathematical form. Our positions may be less accurate here than for the other planets; at present, we can't be sure."
+- "Asteroid positions have also been examined against tapes provided by the Naval Observatory. Corrections have been applied to ensure accuracy within thirty minutes of arc from 1928-1998. Due to the complex orbits of these bodies, our accuracy is less for earlier dates."
+- "Three years of intensive research and development" (p39).
+- Claims accuracy "more accurate than most published ephemerides" (p39).
+Chart structure (p48): "seven kinds of charts (called 'Chart Types')": 1) Natal (also used for horary and transits) 2) Primary directions 3) Secondary progressions 4) Tertiary progressions 5) Solar return 6) Lunar return 7) Solar arc. "in three zodiac types": 1) Tropical (classical geocentric) 2) Sidereal 3) Heliocentric. "with houses in terms of seven systems": 1) Placidus 2) Dalton 3) Koch 4) Porphyry 5) Regiomontanus 6) Meridian 7) Campanus. "allows you to simultaneously operate on four charts (two natal, two derived) through a chart classification according to 'Number' and 'Type'." Analysis (p48): 1) Aspects and orbs 2) Midpoints 3) Arabian parts 4) Cosmobiological functions 5) Harmonics 6) Chart comparison 7) Parallels. Other: 1) Mathematical operations 2) Coordinate exchange.
+Chart types (p49-50):
+- Natal: horoscope for time and place of birth, may be horary; "All the derived charts refer to and are developed from the natal chart."
+- Secondary: "Each day after birth is related to a corresponding year of life. The positions of the planets ten days after the birthday, for example, define the secondary chart for the tenth year." (p49)
+- Tertiary: "Once each month the transiting Sun and Moon form the same angle that was between them at birth... Each recurrence of the natal Sun-Moon angle is corresponded to a year of life. Note that the angle must be the same with respect to whether the Moon is approaching or separating from the Sun. For 'n' years, take the 'nth' time that the transiting Sun and Moon form the same angle as is between them in the natal chart." Non-birthday dates: reference to the recurrence affecting that date (p49).
+- Primary directions: "complex and will be discussed in section XIII" (p49).
+- Solar return: calculated each year for the moment transiting Sun returns to natal position; cast for location of native (p50).
+- Lunar return: monthly; "During the first year of life, for example, approximately thirteen of these charts can be drawn." (p50)
+- Solar arc (p50): "(1) The Sun's position for Secondary progression (2) The Natal Sun (3) Subtract the two (4) Add this difference to all the natal planets."
+Zodiacs (p50-52):
+- "Positions can be calculated in planetary latitude, right ascension and declination as well -- see Section XV." Ecliptic angle quoted "23 deg 26'" (p50).
+- Tropical: twelve equal (30 deg) signs; "0 deg Aries ... position occupied by the Sun at the familiar vernal equinox."
+- Sidereal (p51): "The Sidereal year is just over twenty minutes longer than the Tropical year... 0 deg Aries of the Tropical system lags behind 0 deg Aries in the Sidereal system by approximately 50.26 seconds per calendar year." "Each year, 0 deg Tropical Aries appears to move backward approximately 50.26 seconds in the Sidereal zodiac." "DR-70 has a user-definable Ayanamsha. It cold-starts to Stahl's Ayanamsha of 23 deg 20' 56"." "('Ayanamsha' indicates the difference in sidereal and tropical longitudes as of Jan. 1, 1900. It is internally precessed approximately 50.26"/year +/- from the cold-start or user-defined figure as required by the date in use.)"
+- Heliocentric (p52): "DR-70 uses the heliocentric-tropical zodiac." "Heliocentric coordinates in DR-70 are always presented in the tropical system only." Sidereal heliocentric: "subtracting precessed Ayanamsha from the heliocentric longitudes obtained from DR-70. See page XVI-25."
+Houses (p52):
+- Placidus and Dalton "same Ascendant and Midheaven" but differ in intermediate cusps, more with latitude. DALTON uses "approximation method" in "Dalton's Tables of Houses". PLACID "uses a more accurate method... Answers in PLACID come back more slowly than the answers for DALTON."
+- "Above 73 deg, it completely breaks down: 'Error' is always lighted for the intermediate cusps. Between 66 deg and 73 deg, DALTON may display an answer for a non-existent cusp. PLACID will not. PLACID will display 'Error' to indicate that the Placidean system breaks down for the latitude and sidereal time in use. For latitudes above 66 deg, use PLACID." (as written; the manual's wording about which is "above 66" is as printed)
+- "With the exception of Meridian (also called Zariel), each of the remaining house systems on DR-70 is latitude-dependent. Each uses the Ascendant ... as its first-house cusp." Meridian is latitude-independent; its first-house cusp "is calculated differently". References Dona Marie Lorenz's "Tools of Astrology: Houses".
+Chart number (p53): "Two natal charts can be temporarily stored in the DR-70. So long as the computer remains on, the data for both charts is operational." Chart Two derived etc.
+Aspects (p53): ASP gives simple angle in degrees and minutes. Table (typeset), name: angle: symbol as drawn:
+ Major: Conjunction 0 (symbol conjunction sign), Opposition 180, Square 90, Trine 120, Sextile 60.
+ Minor: Quintile 72, Septile 51 deg 26', Quincunx 150, Semi-sextile 30, Semi-square 45, Sesquiquadrate 135.
+ Note: "DR-70 searches for aspects in this order. Displaying the first one found within the required orb. Thus if ORB is set to 10 deg, a 40 deg aspect will be picked up as a 10 deg semi-sextile, not a 5 deg semi-square. (See Appendix, p.09)" Search order is the table order as printed (listing order inferred by manual's own statement "in this order").
+ "When one of these aspects is found, DR-70's A ORB and SCAN functions display both the kind of aspect and its orb plus-or-minus from exact. See sections VIII, IX, X." (p54)
+Other (p54): Midpoint definition; Arabian parts "relate the zodiac to mundane (house) positions"; harmonics "as a mathematical operation. See XVI-21"; parallels "Planets that have the same declination... both north; both south; one north one south"; math "adds, subtracts, multiplies and divides in decimal, 60-base and zodiacal"; coordinate exchange.
+Start-up (p56): 110-volt, three-prong outlet; key in slot at rear of right side panel; fan hum on clockwise turn. "Once the fan is on, DR-70 is all set to cast a natal horoscope in a tropical (classical geocentric) zodiac. It will function with its pre-programmed 'cold-start' values until new values are specified by the user." Cold-start values "are functional when you start the computer. They are also the values to which DR-70 returns when the RESET key is pressed." (p56)
+Display (p57): "Seconds are displayed for the Sun only. If seconds come out to .00, they will not be displayed even for the Sun."
+No timing statements (e.g. seconds) found on these pages except relative "more slowly" for PLACID (p52).
+Cold start background (p57): Chart Number: Chart One; Chart Type: Natal; Zodiac Type: Tropical; Planetary Coordinate: Planetary Longitude; Date: December 31, 1899; Time: 0:00 GMT; Latitude 0.00 N*; Longitude 0.00 W*.
+
+## 5. WORKED EXAMPLES
+Example A, p56-57 (cold start Sun/Moon/planets). Typeset text plus a drawing of the display (p56) and boxed typeset readouts (p57).
+ Input: cold start, shift lighted (locked). Key sequence as drawn p56: [SHIFT locked] [<SUN> key, shifted] [ENTER]. Result "Six lights will appear on the display": drawing of display (p56) showing glyph <SUN> (circled dot) top, <CAP> glyph at right of centre, "C1", digits "10.09.38.36", and indicator dots "NATAL", "TROP". Displayed: "10.09.38.36" with caption "sign/deg/min/sec". Text (p57): "9 deg 38' 36" Capricorn is the Sun's position ... 0:00 GMT on December 31, 1899. The Sun and Capricorn lights indicate that 10.09.38.36 applies to the Sun's position and should be read as 9 deg 38' 36" of the tenth sign, Capricorn."
+ Then [ENTER]: displays "9 25.18" (boxed drawing, with gap between "9" and "25.18"): "cold-start Moon is at 25 deg 18' of the ninth sign: Sagittarius."
+ Subsequent [ENTER] presses give (typeset list p57): Mercury 18 deg 22' Sagittarius; Venus 5 deg 46' Aquarius; Mars 13 deg 29' Capricorn; Jupiter 1 deg 02' Sagittarius; Saturn 27 deg 39' Sagittarius; Uranus 10 deg 07' Sagittarius; Neptune 25 deg 14' Gemini (retrograde); Pluto 15 deg 15' Gemini (retrograde); Dragon's Head 20 deg 16 [no minute mark printed] Sagittarius (retrograde). Order as printed: Mercury, Venus, Mars, Jupiter, Saturn, Uranus, Neptune, Pluto, Dragon's Head. Printed display format for these planets (sign + deg.min) not shown beyond Moon example.
+ (Sign numbers: Capricorn = 10th, Sagittarius = 9th per the manual's own wording; Aquarius, Gemini numbers not stated.)
+Only one example family on these pages.
+
+## 6. OPEN QUESTIONS
+- Section III (keyboard) and IV (display) hold full key and light descriptions; shift states of chart-type/zodiac keys (p49-52) not stated here.
+- Entry procedure for date, time, latitude, longitude: sections VII, XV (p46-47 TOC).
+- Southern latitude / eastern longitude entry: "section XV, pages 01-02" (p57).
+- ORB/A ORB/SCAN behaviour: sections VIII, IX, X; "Appendix, p.09" (p53).
+- Heliocentric sidereal: XVI-25 (p52).
+- Harmonics XVI-21 (p54).
+- How ayanamsha is precessed and the date-dependent sign convention: only "+/-" "as required" (p51).
+- MEMory, INTVL, DYF, 90D functions not explained here (p58); "(any)" for MEM.
+- How many digits/precision on display, rounding vs truncation: not stated.
+- Which planets/asteroids are supported (asteroid names, Chiron): not stated here.
+- Foreword mentions section list I-XX (p39, 41, 43), including Scan, Idle, Auto-Enter, printer.
+
+### Table of contents, literal transcription (p45-47)
+p45: "TABLE OF CONTENTS"; "Foreword"; "I. Charts, Zodiacs, House Systems and Functions": A. Chart Types 02; B. Zodiacs 03; C. Houses 05; D. Chart Number 06; E. Functions 06. "II. Starting the DR-70": "Cold-start" 01. "III. Keyboard". "IV. Display": A. Number Display 01; B-N. Terms on the Display 03. "V. The DR-70 Self-Help And Information Center": A. Error? : SHIFT 01; B. Still waiting? : ENTER 02; C. Wrong key? : C/CE 03; D. Forgot? : RECL 04; E. That bad? : RESET 06. "VI. The Basics": A. Natal Chart: Construction 01; Aspects 05. B. Secondary Progressions: Construction 06; Aspects to Natal Chart 08. C. Transits: Locating planets 09; To Natal Chart 11; To Secondary Progressions 12; Reference List For Details 14.
+p46: "VII. Chart Construction": Chart Number 01; Chart Type 01; Zodiac Type 02; Planetary Coordinate 02; Date 03; Time 03; 24-Hour Clock Adjustment 04; GMT Adjustment 04; Plus-or-Minus Twelve 06; Latitude 07; Longitude 07; House Cusps 09; Planet Positions 10. "VIII. Chart Analysis": Aspects 01; Midpoints 03; Arabian Parts 04; Aspect-orbs 07. "IX. Auto-Enter": A. Houses 03; B. Planets 04; C. Aspects: ASPect Function 05; Aspect ORB Function 08; D. Midpoints 10; E. Arabian Parts 11. "X. SCAN". "XI. 90-Dial". "XII. Derived Charts": General Information 01; Example For First 03; Example For Subsequent 04; DR DT, JL DT, ST 06. "XIII. Primary Directions": Method One 04; Method 2A 08; Method 2B 10.
+p47 (header "v.5"): "XIV. Chart Comparison": A. Natal and Derived 02; B. Two Natal, Transits 13; C. Different Number and Type 17. "XV. Coordinates": A. LONG/LAT 01; B. NW/SE 01; C. P LON/P LAT/RA/DECL 02; D. CRD X 03; E. Terrestrial Light 07; F. Parallels 07. "XVI. Mathematical Operations": A. Number Formats 01; B. Keys That Can Be Used 15; C. Applications: Adjusting Birth Time on DR-70 15; Composite Charts 16; Harmonics 21; ST and GMT for a Given MC 26; Planet at Ascendant 26. "XVII. Timesavers". "XVIII. Mid-stream Entry". "XIX. Printer Functions": A. Setting up / Printer Maintenance 02; B. Example: Natal chart/Aspects/Progressions/Transits 06; C. CHART Function 14; D. TABLE Function 24; E. PRINT Function 37; F. LIST Function 41. "Appendix I. Star (asterisk glyph) Functions": A. Series 01: Define A-B-C-D 05; B. Series 10 and 11: Selective Aspect Search 09; C. Printer-Associated Star Functions - Series 12, 30, 33, 34, 34, 35 15; D. Series 46 and 47: Equal House System 18. "Index". (Printed "34, 34" as in manual; no Section XX in TOC though foreword p43 says "Section XX is a comprehensive index".)
+Foreword section guide (p39/41/43) summarises I-XX: III keyboard; IV display; V keys in detail; VI natal, secondary progressions, transits; VII chart construction, birth-time adjustments, horoscope sheet; VIII aspects, orbs, midpoints, Arabian parts; IX Auto-Enter flow; X Scan "fastest method of calculating aspects"; XI 90-dial "cluster-analysis techniques employed by cosmobiologists"; XII secondary, tertiary progressions, solar returns, lunar returns, solar arc; XIII "two methods of calculating primary directions"; XIV chart comparison; XV coordinates and parallels; XVI math; XVII Idle feature; XVIII mid-stream entry; XIX printer; XX index. Note: foreword section V is "some of the important keys in detail" whereas TOC titles V "Self-Help and Information Center" (not contradictory but differently described).
+
+## 7. UNCERTAIN
+1. p47 header "v.5": read as such; likely "v." with stray mark (alt "v").
+2. p39 and p45-46 have no printed page number visible; "iv", "vi" inferred nowhere; not assigned.
+3. p57 planet-range glyphs "(Mercury glyph - north node glyph)" read from small print; alt: node glyph could be ascending/descending node (text says Dragon's Head).
+4. p57 Dragon's Head "20 deg 16" has no minute mark printed (as printed, not corrected).
+5. p57 Mars line printed "- 13 deg 29'" with dash like others; Venus line has no dash. As printed.
+6. p56 display drawing: text says "Six lights" but five indicators are drawn (<SUN>, <CAP>, C1, NATAL, TROP). Sixth unidentified.
+7. p53 aspect symbols are glyph drawings; Septile drawn as "$"-like symbol, Quintile as "Q", Sesquiquadrate as a box-like glyph; transcription of glyphs uncertain, names and angles certain.
+8. p53 "A ORB" (p54) vs "ORB" cap text: whether "A ORB" is one key labelled A ORB or two keys [A] [ORB]; not resolved.
+9. p52 Dalton/Placid latitude text: manual says Dalton breaks down above 73, Placid said to be needed above 66; read at normal resolution, numbers 73 and 66 read with good confidence (not zoomed).
+10. p51 "50.26" seconds"; "23 deg 20' 56"" read at 250 dpi p58 with confidence; p51 and p50 "23 deg 26'" read at normal resolution only.
+11. Mars-to-Pluto and Moon values on p57 were read at 250 dpi crop; minute digits confident. Moon "9   25.18": spacing between sign and degrees as drawn.

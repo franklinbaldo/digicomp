@@ -1,0 +1,104 @@
+# DR-70 manual, section VII Chart Construction, notes (pdf pages 90-101)
+
+## 1. PAGES
+| pdf | printed | content |
+|---|---|---|
+| 90 | VII-01 | Section VII intro; Step one Chart Number; Step two Chart Type |
+| 91 | VII-02 | Step three Zodiac; Step four Planetary Coordinate |
+| 92 | VII-03 | Step five Date, Alan Leo example; start of Step six Time |
+| 93 | VII-04 | Clock to GMT conversion: 24-hour clock, time zone adjustment |
+| 94 | VII-05 | DST; summary of adjustments; worked adjustment examples |
+| 95 | VII-06 | Time key sequence for Alan Leo; Plus-or-Minus Twelve; CHS |
+| 96 | VII-07 | Step seven Latitude; start of Step eight Longitude |
+| 97 | VII-08 | Longitude example; synopsis of steps 1-8; entry flexibility; CE |
+| 98 | VII-09 | Change of settings mid-chart; Step nine House Cusps; House Dial |
+| 99 | VII-10 | Cusp result; Step ten Planet Positions |
+| 100 | VII-11 | Synopsis of Section VII |
+| 101 | (none) | blank page |
+
+All illustrations are typeset-page drawings (keyboard diagrams with arrows, boxed display drawings), not facsimiles of machine output. Each key diagram shows a small grid (display/light panel drawing) with one column shaded dark and an arrow from the key box; the meaning of the dark cells is not explained on these pages (see UNCERTAIN/OPEN).
+
+## 2. KEYS AND CONTROLS
+Keys named, as boxed caps in the manual:
+- [C1], [C2] chart number keys. p90: "Press C1 or C2 as required." "The chart number in effect is illuminated in red on the display." Cold-start: Chart One, "the C1 light was illuminated". (Diagram shows only C1 box. Section I says four charts; this section names only C1 and C2.)
+- [NATAL] chart type key. p90: "Press the key that indicates the chart type you want." Cold-start Natal, "the NATAL light was illuminated on the display."
+- [TROP], [SIDL], [HELIO] zodiac keys. p91: "Select zodiac type in this step by pressing TROP SIDL or HELIO as required." Cold-start Tropical. TROP described as "Tropical (classical geocentric) zodiac". Only [TROP] drawn as a box; SIDL and HELIO appear in running text only.
+- [P LON], [P LAT], [RA], [DECL] coordinate keys. p91: "P LON (planetary longitude), P LAT (planetary latitude), RA (right ascension) or DECL (declination)." Cold-start P LON. "Only one of these coordinates can be displayed at one time."
+- [DATE] p92. [TIME] p92/95. [LAT] p96. [LONG] p96/97. [HOUSE] p98/99. (Entry-defining keys, see 3.)
+- [ENTER] completes an entry (pp92, 95, 96, 97, 98, 99).
+- [.] decimal point key, used as separator (pp92, 95, 96, 97).
+- Digit keys [0]-[9]; [10], [11], [12] keys for house cusps 10-12 (p99: "10 11 and 12 keys are used for requesting tenth, eleventh, and twelfth house cusps. See section III, pages 2-3").
+- [CHS] "(change-sign) key is used in entering minus times." (p95)
+- [CE] p97: "If you press a wrong digit key in making an entry, press CE and start the entry again."
+- [RECLL] p97: "Date, time, latitude and longitude will appear on the number-register in response to DATE RECLL, TIME RECLL, etc. See section V." p99: "Do not use recall key to display positions that have already been calculated." p100: "RECLL key", "Review page V-04".
+- Coordinate-modifier keys [N], [S], [W], [E]. p96: "Coordinate-modifier keys NW and/or SE indicate whether latitude is north or south of the equator." p96 longitude: "NW and/or SE indicate whether longitude is west or east". Diagram: N key and S key point to the LAT key area; W and E point to the LONG key area. So the keys are labelled N/W (key cap text typeset as "NW" in running text, "N" and "W" in the key boxes) and S/E; the exact physical cap is uncertain (see UNCERTAIN).
+- Shift key. Two states shown in key sequences by symbols: normal (unlighted) shown as a box with a small circle [o]; lighted shown as a box with a filled dot with dashes [-*-]. p100: "Houses are calculated with the shift key in the normal (unlighted) position. The normal shift position is indicated in key sequences by: [o]". "Planets are calculated with the shift key in the lighted position. The "shift lighted" position is indicated in key sequences by: [-*-]". p99: "(SHIFT LIGHTED)" printed above the [-*-] key in the Sun example.
+- Planet keys shown as glyphs: Sun glyph (circle with dot) p99. p99 text: "Substitute the appropriate planet ( moon-glyph - north-node-glyph ) for sun-glyph above." The north node key: "refers to the north lunar node only; nodes of other planets can not be calculated by means of this key."
+- House Dial (rotary selector, not a key), p98: positions listed top to bottom, long names with capitalised abbreviations: "PLACIDus, DALTON, KOCH, PORPHyry, REGIOmontanus, MERIDian, CAMPanus". Example two drawing shows abbreviations "PLACID, DALTON, KOCH, PORPH, REGIO, MERID, CAMP" (the dial itself carries these labels in the second drawing; DALTON label printed as such).
+- Display lights (indicators): chart number lights (C1 red), chart type light (NATAL), zodiac light, coordinate lights; p91: "The coordinate in use will be indicated by lights on the display. See section IV, "Terrestrial Light."" p90-91 captions: "The Chart Number in use is illuminated on the display." "The Chart Type in use is illuminated on the display." "The Zodiac Type in use is illuminated on the display." p97: "Chart number, chart type, zodiac and coordinate are indicated by lights on the display."
+- Entry-complete marker: a corner glyph (upper-left bracket) displayed before the first digit: "As soon as [corner] appears, the date-entry is completed." (p92); "When [corner] appears, the time-entry is completed" (p95).
+- Hemisphere indicators on display: after latitude entry, "-N-" shown to the right of the digits (p96); after longitude entry "-W -" (p97).
+
+## 3. INPUT CONVENTIONS
+- Date (p92): requirements "Month / Day / Year in full". "DR-70 separates month, day and year with a decimal point. The year must be entered in full." Display legend "(mo.)(day) (year)". Order month.day.year.
+- Time (p92, 93, 95): requirements "24-hour clock / GMT of birth". Display legend "(hrs.) (min.) (sec.)", entered hrs.min.sec with decimal points. "The normal conversion of clock time to true local time at the place of birth is not required on DR-70. Sidereal time and longitude corrections are handled internally. Only two simple adjustments of clock time are required." Adjustments: (1) 24-hour clock, (2) GMT adjustment (time zone in whole hours, DST).
+  - 24-hour rules (p93): "A.M. times are converted to the 24-hour clock by simply dropping the A.M. notation: the numbers remain the same." "P.M. times are converted ... by adding twelve hours to their number value, then dropping the P.M. notation." Note: "Clock times from midnight to 1:00 A.M. are read on the 24-hour clock as 0: hours plus 'n' minutes. Example: 12:17 A.M. is read as 0:17." "Clock times from noon to 1:00 P.M. require no numerical adjustment. Example: 12:17 P.M. is read as 12:17."
+  - Time zone (p93): "simply add or subtract the number of hours that correspond to the number of time zones that the birthplace is distant from Greenwich. Use whole numbers only.*" West: add; east: subtract. "*Exception: For India, subtract 5 1/2 hours."
+  - DST (p94): "Subtract one hour from clock time when Daylight Savings Time is in effect."
+  - Summary (p94): births west: "clock time adjusted to 24-hour clock + time zones from Greenwich - one hour when DST in effect"; births east: "clock time adjusted to 24-hour clock - time zones from Greenwich + one hour if DST in effect". (Manual states "+ one hour if DST" for east births, as printed, which differs from the p94 DST rule "subtract one hour". Recorded as printed; see UNCERTAIN/OPEN.)
+  - Minus times: "Corrections of clock time to GMT frequently involve a change of effective chart-date. DR-70's Plus-or-Minus Twelve feature allows you to keep the date already entered." "DR-70 is programmed to accept times that fall within a range of plus-or-minus twelve hours allotted to any given date. Times from -12:00 to +36:00 can be entered." "The CHS (change-sign) key is used in entering minus times." "Plus-or-Minus Twelve refers to the forty-eight-hour range of times that DR-70 will accept." (p95)
+  - Leningrad 1:17 A.M. example (p95): 1:17 + 0:00 = 1:17; "- 2:00 (two time zones east)"; "- :43 (subtract in 60-base)"; "Normally, you would call this time either 11:17 P.M. or 23:17 of the previous date."
+- Latitude (p96): "Latitude of birthplace must be entered." Requirements "latitude of birth / north or south". "DR-70 cold-starts to north latitude: if no coordinate modifier is included in the latitude entry, north will be used." Digit format degrees.minutes.seconds, display legend "(d./m./sec.)". Entered with [LAT] then digits and [.] separators, then [N]/[S], then [ENTER].
+- Longitude (p96-97): "Longitude of birth must be entered." "DR-70 cold-starts to west longitude: if no coordinate-modifier is included in the longitude entry, west will be used." Requirements "longitude of birth / west or east". Westminster example enters 0.0.30 W (degrees.minutes.seconds).
+- Flexible order (p97): "After Chart Number and Type have been specified or implied, the order of the remaining steps is flexible. Latitude can be entered first, date can be entered after longitude, etc. Also, within any step that involves number input (date, time, latitude, longitude), the term that defines the entry can be pressed anywhere before ENTER in the key sequence." "If you pressed only 5 . 5 1 . 3 5, for example, you don't have to start over. Just press TIME before you press the ENTER key. Or the sequence could go: 5 . 5 1 . 3 TIME 5 ENTER." "Any of these keys can be pressed more than once within a sequence ... Press it a dozen times if you like." "once you have pressed ENTER, the data is entered, and subsequent pressing of the DATE, TIME, etc., keys will refer to the next item of data."
+
+## 4. BEHAVIOUR RULES
+- Cold-start defaults: Chart One (C1) p90; Natal p90; Tropical zodiac p91 ("If no zodiac type is specified from cold-start, Tropical will be used"); planetary longitude p91 ("If no coordinate is specified, planetary longitude will be used"); north latitude p96; west longitude p97.
+- Persistence: p91 "DR-70 will display positions according to the user-indicated coordinate for that chart (number and type) until otherwise directed by the user." Chart handling: p90 "DR-70 handles four charts simultaneously through a classification according to chart number and type."
+- Only one coordinate (P LON/P LAT/RA/DECL) displays at a time (p91).
+- Longitude displayed in "the familiar signs/degrees/minutes/seconds format: it measures longitude in the ecliptic." (p91)
+- Changes mid-session (p98): "Chart type, zodiac, coordinate, date, time, latitude and/or longitude can be changed at any stage of input or calculations. Positions will be re-calculated for the re-defined background information. Chart type can be changed without the loss of natal data already calculated. See section XII." (p98 top)
+- House system chosen by House Dial position; the House 1 calculation key sequence works with shift normal.
+- Recall rule (p99): "Do not use recall key to display positions that have already been calculated. Repeat the sequence by which the calculation was performed." (houses, and p99 same for planets).
+- Display formats: cusp shown as sign/deg./min.; Sun as sign/deg/min/sec; "Seconds are displayed for the Sun only. Other planets are displayed in signs/degrees/minutes." (p99)
+- Planet series (p99): "Note that the Moon's north node is included in DR-70's planet series." South node: "included by implication: it is always opposite [north node]."
+- Sign numbering inferred only from example: Leo displayed as 5 in 5.27.36 and 5.14.52.45 (p99, text says Leo). Manual does not state the numbering rule on these pages.
+- Time range accepted: -12:00 to +36:00 (p95). No timing ("in n seconds") statements on these pages. No accuracy or date-range claims on these pages.
+- Time entry errors: "(If you make an error, see section V.)" (p92). No error indicators named on these pages.
+- Zodiac/coordinate/chart-number lights: red for chart number (p90).
+- Section XV referenced for astrological coordinates (p91). Section IX has faster methods for cusps and planets (p99).
+
+## 5. WORKED EXAMPLES
+All below are typeset text/drawings, not machine-output facsimiles.
+1. Date, Alan Leo born August 7, 1860 (p92). Keys: [o] (shift normal), [DATE], [8], [.], [7], [.], [1], [8], [6], [0], [ENTER]. First drawn key is a small box whose glyph is hard to read (see UNCERTAIN); on p99-100 the shift-normal symbol is a box with a small circle. While keying the display drawing reads `8 . 7 . 1 8 6 0`; on completion `[corner]8 . 7 . 1 8 6 0`.
+2. Time, Alan Leo 5h 51m 35s after midnight, Westminster (p94-95). Adjustment worked: 5:51.35 + 0:00.00 = 5:51.35 (24-hour); + 0:00.00 same zone; - 0:00.00 no DST; adjusted 5:51.35 (p94, shown with decimal point before seconds). Keys: [o], [TIME], [5], [.], [5], [1], [.], [3], [5], [ENTER] (p95). Display while keying `5 . 5 1 . 3 5`; completed `[corner]5 . 5 1 . 3 5`.
+3. Time, New York 10:17 A.M. (p94): 10:17 + 0:00 (A.M.) = 10:17; + 5:00 (5 time zones west) = 15:17; - 0:00 (DST not in effect) = 15:17 "ready to ENTER". Also p93 prose: GMT-adjusted 15:17. Leningrad 3:17 A.M. same moment: two zones east, subtract 2 hours, 1:17 (p93).
+4. Minus time (p95): keys TIME . 4 3 CHS ENTER (typeset words; no shift symbol shown). Display drawing: `-` at left, `[corner]` above, then `0.43`, described as "is displayed as the completed time-entry." Exact spacing: `-  [corner] 0.43`.
+5. Latitude, Westminster 51deg 29' 30" N (p96): keys [o], [LAT], [5], [1], [.], [2], [9], [.], [3], [0], [N], [ENTER]. Display: `[corner]51.29.30` with `-N-` indicator beside it, legend "(d./m./sec.)".
+6. Longitude, Westminster 0deg 0' 30" W (p97): keys [o], [LONG], [0], [.], [0], [.], [3], [0], [W], [ENTER]. Display: `[corner]0.0.30` with `-W -` indicator.
+7. House 1 / Ascendant (p98-99): dial at Placidus. Keys: [o], [HOUSE], [1], [ENTER]. Display `5.27.36` legend "(sign/deg./min.)". Text: "Alan Leo's ascendant is at 27deg36' of Leo." Note 2 (p99): repeat [HOUSE] [1] [ENTER] to see it again.
+8. Sun (p99): (shift lighted) keys [-*-], [Sun glyph], [ENTER]. Display `5.14.52.45` legend "(sign/deg/min/sec*)". Text: "natal Sun is at 14deg53'04" of Leo." (Note: display reads .52.45 while the text says 53'04", see UNCERTAIN.)
+9. Dial drawings (p98): example one pointer at Regiomontanus (REGIOmontanus), "The dial will generate houses according to the system of Regiomontanus." Example two pointer at top "The dial is set to generate houses according to Placidus."
+
+## 6. OPEN QUESTIONS
+- C3/C4 (chart numbers three and four) not named on these pages; section I says four charts.
+- Chart types other than NATAL are not listed here; "derived" charts and section XII are cited (p98, p100). Time/latitude/longitude not required for many derived charts (p100).
+- SIDL and HELIO behaviour, section XV (coordinates), section IV "Terrestrial Light", section V (recall, errors, p V-04), section III pages 2-3 (10/11/12 keys), section IX (faster cusp/planet methods) are cross-references only.
+- Meaning of dark/hatched cells in key-location grids not stated.
+- How the shift key lights/toggles is not described on these pages.
+- Planet key set listed only as "( Moon - north node )" range; keys other than Sun not shown.
+- Whether [N]/[S]/[W]/[E] are two physical keys (NW and SE) or four is not stated precisely; text says "NW and/or SE".
+- Output range/behavior when DST applies for east births (see UNCERTAIN).
+- Handwritten annotations: none noticed on pages 90-101 beyond printing artefacts.
+
+## 7. UNCERTAIN
+1. p92: first key glyph in the date key sequence is a small box with unclear glyph (probably the shift-normal [o]); p96-98 and p99 show the same box with a small circle. Alternatives: [o] shift normal. Not further resolved.
+2. p99: Sun display `5.14.52.45` vs text "14deg53'04"". Digits as read on 250 dpi crop: display "5.14.52.45", text "14°53'04"". They do not agree (52.45 vs 53'04"); recorded as printed, not corrected.
+3. p94 vs p93-94 DST: p94 B says subtract one hour when DST in effect; summary for east births says "+ one hour if DST in effect". Recorded as printed.
+4. p94: summary 24-hour "See Note, p. CC:04" is the printed cross-reference text (read as "CC:04"; may be "VII-04").
+5. p95: Leningrad subtraction line "- :43 (subtract in 60-base)" read as shown; the arithmetic is the manual's.
+6. p96-97: key box glyphs for coordinate modifiers read as N, S, W, E; running text prints "NW" and "SE".
+7. p98: dial drawing pointers: example one pointer points between KOCH and PORPH/REGIO lines (read as REGIO per caption); example two pointer near PLACID (read per caption).
+8. p99: planet glyphs (moon, north node, sun) not rendered as sign text; sun glyph read as circle with dot.
+9. p95: minus-time display drawing: "-" and "0.43" with corner glyph above; position of corner relative to the minus sign uncertain.
+UNCERTAIN count: 9
