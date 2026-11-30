@@ -1,0 +1,85 @@
+[
+ {"folha":1,"ordem":1,"linhas_cabecalho":[],
+  "itens":[
+   {"rotulo":"<NEP>","valor":"09<SCO>34"},
+   {"rotulo":"<SUN>","valor":"28<VIR>34"},
+   {"rotulo":"<G?>","valor":"26<LEO>56"},
+   {"rotulo":"<MAR>","valor":"23<LIB>18"},
+   {"rotulo":"<VEN>","valor":"27<LEO>48"},
+   {"rotulo":"<MER>","valor":"23<LIB>41"},
+   {"rotulo":"<URA>","valor":"28<LEO>11"},
+   {"rotulo":"<PLU>","valor":"08<VIR>35"},
+   {"rotulo":"<SAT>","valor":"23<CAP>16R"},
+   {"rotulo":"<MOO>","valor":"21<AQU>27"},
+   {"rotulo":"<POF>","valor":"02<TAU>01"},
+   {"rotulo":"<JUP>","valor":"27<CAP>19R"},
+   {"rotulo":"<G?>","valor":"26<AQU>56"}
+  ],
+  "linhas_livres":["18<SCO>38","11<CAN>45","09<SAG>06","09<GEM>06","11<CAP>45","18<TAU>38","19<AQU>05","25<PIS>06","24<ARI>51"],
+  "duvidas":[
+   {"onde":"itens[0].rotulo","lido":"<NEP>","alternativas":["<G?>","<MER>"],"nota":"glyph cut at top edge of figure"},
+   {"onde":"itens[2].rotulo","lido":"<G?>","alternativas":["<NNODE>"],"nota":"solid spade-like glyph, same as last row of planet table"},
+   {"onde":"itens[7].rotulo","lido":"<PLU>","alternativas":["<MER>","<NEP>"]},
+   {"onde":"itens[12].rotulo","lido":"<G?>","alternativas":["<NEP>"],"nota":"solid heart-like glyph"},
+   {"onde":"linhas_cabecalho","lido":"","alternativas":["chart is cropped at top of figure; any line above it is not visible"]}
+  ]},
+ {"folha":1,"ordem":2,"linhas_cabecalho":["C1 NATAL TROP P.LONG KOCH ZOD","<SUN> SCAN <MOO>","ORB 10°00' 10.01 11.11"],
+  "itens":[],
+  "linhas_livres":["MATRIZ-NAO-TRANSCRITA"],
+  "duvidas":[
+   {"onde":"linhas_cabecalho[0] (C1 NATAL TROP P.LONG KOCH ZOD, matrix) last token","lido":"ZOD","alternativas":["Z: straight strokes, no slash; O (2nd char): plain oval with curved sides and empty interior, NO diagonal slash, unlike the table zeros which have a diagonal slash that makes them look like 8; D (3rd char): straight vertical left side with curved right side, no slash, also unlike a slashed zero"]},
+   {"onde":"linhas_cabecalho[2]","lido":"10°00'","alternativas":["10°08'"],"nota":"degree mark dark/blotted"}
+  ]},
+ {"folha":1,"ordem":3,"linhas_cabecalho":["C1 NATAL TROP P.LONG KOCH ZOD","H01"],
+  "itens":[
+   {"rotulo":"H01","valor":"09<SAG>08"},
+   {"rotulo":"H02","valor":"05<CAP>59"},
+   {"rotulo":"H03","valor":"09<AQU>38"},
+   {"rotulo":"H04","valor":"25<PIS>08"},
+   {"rotulo":"H05","valor":"19<ARI>58"},
+   {"rotulo":"H06","valor":"14<TAU>29"},
+   {"rotulo":"H07","valor":"09<GEM>06"},
+   {"rotulo":"H08","valor":"05<CAN>59"},
+   {"rotulo":"H09","valor":"09<LEO>38"},
+   {"rotulo":"H10","valor":"25<VIR>06"},
+   {"rotulo":"H11","valor":"19<LIB>58"},
+   {"rotulo":"H12","valor":"14<SCO>29"}
+  ],
+  "linhas_livres":[],
+  "duvidas":[
+   {"onde":"linhas_cabecalho[0] (C1 NATAL TROP P.LONG KOCH ZOD, table) last token","lido":"ZOD","alternativas":["Z: straight strokes, no slash; O (2nd char): plain oval with curved sides, NO diagonal slash, unlike the slashed table zeros; D (3rd char): straight vertical left side and curved right side, no slash"]},
+   {"onde":"linhas_cabecalho[0]","lido":"P.LONG","alternativas":["P LONG"],"nota":"dot very faint"},
+   {"onde":"itens[0].valor","lido":"09<SAG>08","alternativas":["09<SAG>06"]},
+   {"onde":"itens[3].valor","lido":"25<PIS>08","alternativas":["25<PIS>06"]},
+   {"onde":"itens[6].valor","lido":"09<GEM>06","alternativas":["09<GEM>08"]},
+   {"onde":"itens[9].valor","lido":"25<VIR>06","alternativas":["25<VIR>08"]}
+  ]},
+ {"folha":1,"ordem":4,"linhas_cabecalho":["C1 SEC TROP P.LONG KOCH ZOD","DATE RECL = 4.01.1981"],
+  "itens":[],
+  "linhas_livres":[],
+  "duvidas":[
+   {"onde":"linhas_cabecalho[0] (C1 SEC TROP P.LONG KOCH ZOD) last token","lido":"ZOD","alternativas":["Z: straight strokes, no slash; O (2nd char): plain oval with curved sides, NO diagonal slash, unlike the slashed table zeros; D (3rd char): straight vertical left side and curved right side, no slash"]},
+   {"onde":"linhas_cabecalho[1]","lido":"DATE RECL = 4.01.1981","alternativas":["could be an item rotulo DATE RECL valor 4.01.1981"]}
+  ]},
+ {"folha":1,"ordem":5,"linhas_cabecalho":["C1 SEC TROP P.LONG KOCH ZOD <SUN>"],
+  "itens":[
+   {"rotulo":"<SUN>","valor":"17<LIB>47 05"},
+   {"rotulo":"<MOO>","valor":"05<SCO>52"},
+   {"rotulo":"<MER>","valor":"08<SCO>01R"},
+   {"rotulo":"<VEN>","valor":"21<VIR>39"},
+   {"rotulo":"<MAR>","valor":"06<SCO>29"},
+   {"rotulo":"<JUP>","valor":"27<CAP>50"},
+   {"rotulo":"<SAT>","valor":"23<CAP>24"},
+   {"rotulo":"<URA>","valor":"29<LEO>11"},
+   {"rotulo":"<NEP>","valor":"10<SCO>12"},
+   {"rotulo":"<PLU>","valor":"09<VIR>11"},
+   {"rotulo":"<G?>","valor":"25<LEO>56R"}
+  ],
+  "linhas_livres":[],
+  "duvidas":[
+   {"onde":"linhas_cabecalho[0] (C1 SEC TROP P.LONG KOCH ZOD <SUN>) last token","lido":"<SUN>","alternativas":["circle glyph: round/oval with curved sides and a central dot, NO diagonal slash, unlike the slashed table zeros (the preceding ZOD likewise has an unslashed oval O and a straight-left-sided D)"]},
+   {"onde":"itens[10].rotulo","lido":"<G?>","alternativas":["<NNODE>"],"nota":"solid spade-like glyph"},
+   {"onde":"itens[7].rotulo","lido":"<URA>","alternativas":["<NEP>"]},
+   {"onde":"itens[8].rotulo","lido":"<NEP>","alternativas":["<MER>"]}
+  ]}
+]

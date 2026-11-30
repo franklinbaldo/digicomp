@@ -32,6 +32,8 @@ Fonte: Shawn Carlson, [*A double-blind test of astrology*](https://doi.org/10.10
 | Matriz | `ORB` e uma palavra semelhante a `SCAN` | Abreviaturas e números contíguos exigem cotejo em imagem de maior resolução |
 | Data no corpo | `DATE REC` ou semelhante, `4.01.1981` | Transcrição aproximada; **não** inferir formato de calendário nem que seja input digitado |
 
+**Atualização de 30/11/2026:** a figura foi confrontada com o manual no marco M4; ver [resultados](m4-resultados.md). O último token se lê `ZOD` por dois leitores independentes.
+
 **Atualização de 29/11/2026:** o manual de 1978 mostra fac-símiles de cabeçalho terminados em `ZOD` e em `10B`, nunca em `200`; ver [o último token do cabeçalho](manual-1978-token-de-formato.md). A leitura da figura de Carlson segue pendente.
 
 **Correção de leitura pendente:** o catálogo anterior reproduziu a terminação `200`, e a habilidade O1 ainda a cita. Uma inspeção visual do fac-símile de 1985 favorece **`ZOD`** como leitura possível, mas também existem extrações automáticas divergentes (`Z00`, `ZOO`, `200`). **Nenhuma é promovida a literal definitivo.** `200` não é base segura para inferir precisão, versão ou capacidade; `ZOD` também não demonstra algoritmo zodiacal. Similarmente, `P.LONG` é grafia candidata, não token de firmware autenticado.

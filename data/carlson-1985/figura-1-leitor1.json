@@ -1,0 +1,298 @@
+[
+ {
+  "folha": 1,
+  "ordem": 1,
+  "linhas_cabecalho": [],
+  "itens": [
+   {
+    "rotulo": "<G?>",
+    "valor": "09<SAG>34"
+   },
+   {
+    "rotulo": "<SUN>",
+    "valor": "28<SCO>34"
+   },
+   {
+    "rotulo": "<MAR>",
+    "valor": "23<LIB>18"
+   },
+   {
+    "rotulo": "<MER>",
+    "valor": "23<LIB>41"
+   },
+   {
+    "rotulo": "<G?>",
+    "valor": "26<LEO>56"
+   },
+   {
+    "rotulo": "<VEN>",
+    "valor": "27<LEO>48"
+   },
+   {
+    "rotulo": "<URA>",
+    "valor": "28<LEO>11"
+   },
+   {
+    "rotulo": "<G?>",
+    "valor": "08<VIR>35"
+   },
+   {
+    "rotulo": "<SAT>",
+    "valor": "23<SAG>16<G?>"
+   },
+   {
+    "rotulo": "<JUP>",
+    "valor": "27<SAG>19<G?>"
+   },
+   {
+    "rotulo": "<MOO>",
+    "valor": "21<AQU>27"
+   },
+   {
+    "rotulo": "<G?>",
+    "valor": "26<AQU>56"
+   },
+   {
+    "rotulo": "<G?>",
+    "valor": "02<TAU>01"
+   }
+  ],
+  "linhas_livres": [
+   "Chart top part cropped in supplied image; cusp values on box lines (not assigned to houses): 18<SAG>38 | 11<CAN>45 | 09<SAG>08 | 09<GEM>06 | 11<CAP>45 | 18<TAU>38 | 19<AQU>05 | 25<PIS>06 | 24<ARI>51"
+  ],
+  "duvidas": [
+   {
+    "onde": "linhas_livres[0]",
+    "lido": "cusp values",
+    "alternativas": [
+     "house identity not stated in boxes; top of chart not visible in crop"
+    ]
+   },
+   {
+    "onde": "itens[*].rotulo",
+    "lido": "glyphs",
+    "alternativas": [
+     "several planet glyphs ambiguous"
+    ]
+   }
+  ]
+ },
+ {
+  "folha": 1,
+  "ordem": 2,
+  "linhas_cabecalho": [
+   "C1 NATAL TROP P.LONG KOCH ZOD",
+   "<SUN> SCAN <MOO>",
+   "ORB 10°00' 10.01 11.11"
+  ],
+  "itens": [],
+  "linhas_livres": [
+   "MATRIZ-NAO-TRANSCRITA"
+  ],
+  "duvidas": [
+   {
+    "onde": "linhas_cabecalho[0]",
+    "lido": "ZOD",
+    "alternativas": [
+     "Letters Z, O, D: the Z has a horizontal top and bottom bar with a diagonal stroke; the O is an oval with curved sides and, at this resolution, no clear diagonal slash through it (unlike the slashed digit zeros in H01-H12, which have a visible diagonal bar); the D has a straight left side and curved right side.",
+     "If the O is in fact slashed it would be a zero: Z0D"
+    ]
+   },
+   {
+    "onde": "linhas_cabecalho[2]",
+    "lido": "ORB 10°00' 10.01 11.11",
+    "alternativas": [
+     "10'00'",
+     "10.00 10.01 11.11"
+    ]
+   }
+  ]
+ },
+ {
+  "folha": 1,
+  "ordem": 3,
+  "linhas_cabecalho": [
+   "C1 NATAL TROP P.LONG KOCH ZOD",
+   "H01"
+  ],
+  "itens": [
+   {
+    "rotulo": "H01",
+    "valor": "09<SAG>08"
+   },
+   {
+    "rotulo": "H02",
+    "valor": "05<CAP>59"
+   },
+   {
+    "rotulo": "H03",
+    "valor": "09<AQU>38"
+   },
+   {
+    "rotulo": "H04",
+    "valor": "25<PIS>08"
+   },
+   {
+    "rotulo": "H05",
+    "valor": "19<ARI>58"
+   },
+   {
+    "rotulo": "H06",
+    "valor": "14<TAU>29"
+   },
+   {
+    "rotulo": "H07",
+    "valor": "09<GEM>08"
+   },
+   {
+    "rotulo": "H08",
+    "valor": "05<CAN>59"
+   },
+   {
+    "rotulo": "H09",
+    "valor": "09<LEO>38"
+   },
+   {
+    "rotulo": "H10",
+    "valor": "25<VIR>08"
+   },
+   {
+    "rotulo": "H11",
+    "valor": "19<LIB>58"
+   },
+   {
+    "rotulo": "H12",
+    "valor": "14<SCO>29"
+   }
+  ],
+  "linhas_livres": [],
+  "duvidas": [
+   {
+    "onde": "linhas_cabecalho[0]",
+    "lido": "ZOD",
+    "alternativas": [
+     "Letters Z, O, D: the Z has a horizontal top and bottom bar with a diagonal stroke; the O is an oval with curved sides and, at this resolution, no clear diagonal slash through it (unlike the slashed digit zeros in H01-H12, which have a visible diagonal bar); the D has a straight left side and curved right side.",
+     "If the O is in fact slashed it would be a zero: Z0D"
+    ]
+   },
+   {
+    "onde": "itens[1].valor",
+    "lido": "05<CAP>59",
+    "alternativas": [
+     "05<SAG>59"
+    ]
+   },
+   {
+    "onde": "itens[11].valor",
+    "lido": "14<SCO>29",
+    "alternativas": [
+     "14<VIR>29"
+    ]
+   },
+   {
+    "onde": "itens[9].valor",
+    "lido": "25<VIR>08",
+    "alternativas": [
+     "25<SCO>08"
+    ]
+   }
+  ]
+ },
+ {
+  "folha": 1,
+  "ordem": 4,
+  "linhas_cabecalho": [
+   "C1 SEC TROP P.LONG KOCH ZOD",
+   "DATE RECL = 4.01.1981"
+  ],
+  "itens": [],
+  "linhas_livres": [],
+  "duvidas": [
+   {
+    "onde": "linhas_cabecalho[0]",
+    "lido": "ZOD",
+    "alternativas": [
+     "Letters Z, O, D: the Z has a horizontal top and bottom bar with a diagonal stroke; the O is an oval with curved sides and, at this resolution, no clear diagonal slash through it (unlike the slashed digit zeros in H01-H12, which have a visible diagonal bar); the D has a straight left side and curved right side.",
+     "If the O is in fact slashed it would be a zero: Z0D"
+    ]
+   }
+  ]
+ },
+ {
+  "folha": 1,
+  "ordem": 5,
+  "linhas_cabecalho": [
+   "C1 SEC TROP P.LONG KOCH ZOD <SUN>"
+  ],
+  "itens": [
+   {
+    "rotulo": "<SUN>",
+    "valor": "17<LIB>47 05"
+   },
+   {
+    "rotulo": "<MOO>",
+    "valor": "05<SCO>52"
+   },
+   {
+    "rotulo": "<MER>",
+    "valor": "08<SCO>01R"
+   },
+   {
+    "rotulo": "<VEN>",
+    "valor": "21<VIR>39"
+   },
+   {
+    "rotulo": "<MAR>",
+    "valor": "06<SCO>29"
+   },
+   {
+    "rotulo": "<JUP>",
+    "valor": "27<CAP>50"
+   },
+   {
+    "rotulo": "<SAT>",
+    "valor": "23<CAP>24"
+   },
+   {
+    "rotulo": "<URA>",
+    "valor": "29<LEO>11"
+   },
+   {
+    "rotulo": "<G?>",
+    "valor": "10<SCO>12"
+   },
+   {
+    "rotulo": "<G?>",
+    "valor": "09<VIR>11"
+   },
+   {
+    "rotulo": "<G?>",
+    "valor": "25<LEO>56R"
+   }
+  ],
+  "linhas_livres": [],
+  "duvidas": [
+   {
+    "onde": "linhas_cabecalho[0]",
+    "lido": "<SUN>",
+    "alternativas": [
+     "Last token is a single glyph: a circle with a small mark/dot inside (sun glyph), round curved sides, no diagonal slash across it; the digit zeros in the tables have straight-ish oval sides with a diagonal slash."
+    ]
+   },
+   {
+    "onde": "itens[2].valor",
+    "lido": "08<SCO>01R",
+    "alternativas": [
+     "small suffix mark may not be R"
+    ]
+   },
+   {
+    "onde": "itens[10].valor",
+    "lido": "25<LEO>56R",
+    "alternativas": [
+     "suffix uncertain"
+    ]
+   }
+  ]
+ }
+]
