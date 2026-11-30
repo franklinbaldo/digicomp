@@ -104,3 +104,58 @@ O pré-registro fala em "maior resíduo absoluto" sem dizer como tratar interval
 - **Sol:** no desenvolvimento o Sol foi medido com segundos; nos mapas do holdout ele aparece truncado ao minuto. Para ele o teste é outro: passa se o intervalo `[d, d+1)` contiver zero com folga de 0,06', que é o maior resíduo do Sol no desenvolvimento.
 - Como a pergunta 2 ficou indecidida, o holdout é avaliado nas duas escalas.
 - Referencial: variante A.
+
+## Parte 2: holdout
+
+Aberto uma única vez, depois de a parte 1 estar commitada (commit `0c9d351`). Entraram as posições das folhas 297 e 298 em que os dois leitores concordam num rótulo de planeta: três mapas, de 28 de março, 3 de abril e 16 de abril de 1979, às 16h GMT.
+
+| Escala | Posições testadas | Dentro da tolerância |
+| --- | --- | --- |
+| Hora como UT | 21 | 21 |
+| Hora como TT | 21 | 21 |
+
+**O modelo passa** para Sol, Lua, Mercúrio, Vênus, Marte, Júpiter e Saturno. O maior `|d|` foi de 0,99' (Vênus em 3 de abril, UT), contra uma tolerância de 1,17'.
+
+**Não foram testados** Urano, Netuno e Plutão: nos mapas em caixas os leitores não concordaram nos rótulos desses três, e a regra do pré-registro os exclui. Para eles o modelo fica sustentado só pelo desenvolvimento.
+
+### Fora do teste pré-registrado
+
+Os três mapas do holdout trazem o Sol com segundos no cabeçalho. Não estavam no teste, porque essa linha não tem rótulo. Registro como exploratório:
+
+| Data | Impresso | Resíduo, hora como UT | Hora como TT |
+| --- | --- | --- | --- |
+| 28 mar 1979 | `07<ARI>22 42` | −2,9" | −0,8" |
+| 3 abr 1979 | `13<ARI>18 14` | −3,1" | −1,0" |
+| 16 abr 1979 | `26<ARI>03 59` | −2,7" | −0,7" |
+
+É o mesmo padrão dos quatro valores de 1979 do desenvolvimento. Não muda o veredito da pergunta 2, que foi decidido pela regra escrita antes; reforça a leitura de que a hora digitada é tratada como tempo de efemérides.
+
+## Resumo
+
+| Pergunta | Estado | Resposta |
+| --- | --- | --- |
+| 1. Arredondamento | Decidida para o Sol nos mapas | Trunca os segundos |
+| 2. Escala de tempo | Indecidida pela regra | Os dados favorecem tempo de efemérides |
+| 3. Referencial | Decidida | Longitude aparente: equinócio verdadeiro da data, com nutação e aberração |
+| 4. Previsões do fabricante | Lua e planetas não refutadas; Sol depende da pergunta 2 | Plutão dentro de 1' nas quatro posições; asteroides `NOT_RUN` |
+| 5. Nodo | Decidida | Nodo verdadeiro |
+| 6. Casas | Não rejeitadas | Placidus por semiarcos, Porphyry por trissecção, casas iguais a partir do Ascendente |
+| Holdout | Passa | 21 de 21, nas duas escalas |
+
+## O que isto autoriza e o que não autoriza
+
+**Autoriza**, para o marco M5: uma reimplementação que calcule longitudes aparentes geocêntricas com uma efeméride moderna, nodo verdadeiro e Placidus por semiarcos reproduz os valores do manual dentro de um minuto de arco, nas três épocas testadas.
+
+**Não autoriza:**
+
+- Dizer qual teoria o DR-70 usa por dentro. Concordar com uma efeméride moderna dentro de um minuto não distingue séries diferentes de boa qualidade. O manual diz que as posições foram conferidas contra fitas do U.S. Naval Observatory, e é isso que se vê.
+- Reproduzir o último dígito. Os planetas têm `d` de até 0,9' em módulo; a reimplementação vai divergir do manual em um minuto numa parte das posições, e não há como saber de antemão em quais.
+- Estender o resultado a um exemplar. A classe de evidência é referência do fabricante.
+
+## Pendências
+
+- **Regra de arredondamento dos planetas:** inferida, sem teste pré-registrado. Um teste limpo pede posições de planetas impressas com segundos, que o manual mostra nos displays datilografados mas não em fac-símile.
+- **Escala de tempo:** sete valores do Sol em 1979 apontam para tempo de efemérides. Uma regra nova, escrita antes de qualquer dado novo, poderia decidir.
+- **Urano, Netuno e Plutão no holdout:** dependem de resolver os rótulos dos mapas em caixas pela imagem.
+- **Asteroides:** precisam de outro comparador.
+

@@ -1,6 +1,6 @@
 """Resíduos do corpus de referência contra uma efeméride moderna (marco M3).
 
-Uso: python3 tools/m3_residuos.py CAMINHO/de440s.bsp
+Uso: python3 tools/m3_residuos.py CAMINHO/de440s.bsp [--holdout]
 
 Segue docs/m3-pre-registro.md. Precisa do Skyfield. Só mede: nenhum valor
 do corpus é alterado. Todas as longitudes em minutos de arco.
@@ -214,5 +214,56 @@ def main(caminho):
     print("  todas no minuto do Ascendente:", all(v % 1800 == asc for v in rotulados(357).values()))
 
 
+def holdout(caminho):
+    """Parte 2: só depois de as respostas do desenvolvimento estarem commitadas."""
+    import re
+    ceu, folhas = Ceu(caminho), carregar()
+    tolerancias = {}
+    for escala in ("ut", "tt"):
+        for numero in (257, 246, 277, 281):
+            for rotulo, instante, valor in pares_por_caso(folhas[numero], numero):
+                if rotulo in CORPOS and rotulo != "<SUN>":
+                    d = dif(minutos(valor)[0], ceu.longitude(CORPOS[rotulo], ceu.instante(instante, escala)))
+                    tolerancias[(escala, rotulo)] = max(tolerancias.get((escala, rotulo), 0), abs(d) + 0.5)
+    leitura = json.load(open("data/manual-1978/leituras/m2-leitor2-lote4.json", encoding="utf-8"))
+    print("== Holdout: folhas 297 e 298, rótulo de planeta concorde entre os leitores ==")
+    contagem = {"ut": [0, 0], "tt": [0, 0]}
+    for impressao in sorted(leitura, key=lambda p: (p["folha"], p["ordem"])):
+        numero = impressao["folha"]
+        if numero not in (297, 298):
+            continue
+        mes, dia, ano, hora = map(int, re.search(r"DRDT (\d\d)\.(\d\d)\.(\d{4}) (\d\d)\.00", impressao["linhas_cabecalho"][0]).groups())
+        instante = (ano, mes, dia, hora, 0, 0)
+        concordes = {p["posicao"]: p["rotulo"] for p in folhas[numero]["posicoes"] if isinstance(p["rotulo"], str)}
+        print(f"folha {numero}, {ano}-{mes:02d}-{dia:02d} {hora}h GMT")
+        for item in impressao["itens"]:
+            rotulo = item["rotulo"]
+            achado = re.match(r"\d{2}<[A-Z]{3}>\d{2}", item["valor"])
+            if rotulo not in CORPOS or not achado or concordes.get(achado.group()) != rotulo:
+                continue
+            linha = f"  {rotulo:6s} {achado.group():10s}"
+            for escala in ("ut", "tt"):
+                d = dif(minutos(achado.group())[0], ceu.longitude(CORPOS[rotulo], ceu.instante(instante, escala)))
+                if rotulo == "<SUN>":
+                    passa = d - 0.06 <= 0 < d + 1 + 0.06
+                    linha += f"  {escala.upper()} [{d:+5.2f},{d+1:+5.2f}) {'passa' if passa else 'FORA'}"
+                else:
+                    tol = tolerancias[(escala, rotulo)]
+                    passa = abs(d) <= tol
+                    linha += f"  {escala.upper()} d {d:+5.2f} tol {tol:4.2f} {'passa' if passa else 'FORA'}"
+                contagem[escala][0] += passa
+                contagem[escala][1] += 1
+            print(linha)
+        sol = [l for l in impressao["linhas_cabecalho"] if re.fullmatch(r"\d{2}<[A-Z]{3}>\d{2} \d{2}", l)]
+        for valor in sol:
+            rs = [dif(minutos(valor)[0], ceu.longitude("sun", ceu.instante(instante, e))) * 60 for e in ("ut", "tt")]
+            print(f"  (fora do teste pré-registrado) Sol com segundos {valor}: UT {rs[0]:+.1f}\"  TT {rs[1]:+.1f}\"")
+    for escala, (passam, total) in contagem.items():
+        print(f"{escala.upper()}: {passam} de {total} posições dentro da tolerância")
+
+
 if __name__ == "__main__":
-    main(sys.argv[1])
+    if len(sys.argv) > 2 and sys.argv[2] == "--holdout":
+        holdout(sys.argv[1])
+    else:
+        main(sys.argv[1])
