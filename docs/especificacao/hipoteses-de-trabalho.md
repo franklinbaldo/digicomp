@@ -8,7 +8,7 @@ estado: provisorio
 
 # Hipóteses de trabalho
 
-Parte da [especificação operacional](README.md). O manual de 1978 não declara tudo de que uma reimplementação precisa. O que ele declara está nas outras partes, com a marca **declarado** e a citação. O que segue é o resto: quatro pontos em que a especificação adota uma leitura que o manual não afirma.
+Parte da [especificação operacional](README.md). O manual de 1978 não declara tudo de que uma reimplementação precisa. O que ele declara está nas outras partes, com a marca **declarado** e a citação. O que segue é o resto: quatro pontos, um deles já confirmado por observação, em que a especificação adota uma leitura que o manual não afirma.
 
 Uma hipótese de trabalho pode ser usada nos marcos seguintes do [roadmap](../roadmap.md), desde que apareça rotulada como hipótese em todo lugar onde for usada, inclusive em código e em resultados. Um resultado que dependa de uma delas herda o grau **inferido**. Nenhuma vira fato por repetição; só por uma observação que a confirme.
 
@@ -25,6 +25,8 @@ Uma hipótese de trabalho pode ser usada nos marcos seguintes do [roadmap](../ro
 Detalhe e histórico em [o último token do cabeçalho](../manual-1978-token-de-formato.md).
 
 ## H2. O glifo de nodo invertido é o nodo sul
+
+**Estado em 30/11/2026: observada.** No [corpus de referência](../corpus-de-referencia.md), as cinco folhas de desenvolvimento com mapa em caixas trazem o glifo invertido no mesmo grau e minuto do nodo norte, em signo oposto. Deixa de ser hipótese de trabalho quanto à posição; o nome continua sendo do projeto.
 
 | | |
 | --- | --- |

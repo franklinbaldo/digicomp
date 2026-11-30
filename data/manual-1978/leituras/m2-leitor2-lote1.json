@@ -1,0 +1,699 @@
+[
+ {
+  "folha": 240,
+  "ordem": 1,
+  "linhas_cabecalho": [
+   "C1 NATAL TROP P.LONG PLAC",
+   "DATE 8.7.1860 GMT 5.51.35",
+   "LAT 51°29'30\"N LONG 0°00'30\"W"
+  ],
+  "itens": [],
+  "linhas_livres": [
+   "14<LEO>52 45"
+  ],
+  "duvidas": []
+ },
+ {
+  "folha": 240,
+  "ordem": 2,
+  "linhas_cabecalho": [],
+  "itens": [
+   {
+    "rotulo": "casa-11",
+    "valor": "25<GEM>15"
+   },
+   {
+    "rotulo": "casa-10",
+    "valor": "16<TAU>20"
+   },
+   {
+    "rotulo": "casa-9",
+    "valor": "12<ARI>46"
+   },
+   {
+    "rotulo": "<VEN>",
+    "valor": "18<CAN>21R+"
+   },
+   {
+    "rotulo": "<URA>",
+    "valor": "11<GEM>20"
+   },
+   {
+    "rotulo": "<MOO>",
+    "valor": "15<ARI>20"
+   },
+   {
+    "rotulo": "<NEP>",
+    "valor": "29<PIS>04R"
+   },
+   {
+    "rotulo": "<POF>",
+    "valor": "28<ARI>03"
+   },
+   {
+    "rotulo": "<PLU>",
+    "valor": "09<TAU>29R†"
+   },
+   {
+    "rotulo": "casa-12",
+    "valor": "30<CAN>00"
+   },
+   {
+    "rotulo": "casa-8",
+    "valor": "17<PIS>07"
+   },
+   {
+    "rotulo": "<SNODE>",
+    "valor": "01<LEO>58R"
+   },
+   {
+    "rotulo": "<JUP>",
+    "valor": "08<LEO>26"
+   },
+   {
+    "rotulo": "<SUN>",
+    "valor": "14<LEO>52"
+   },
+   {
+    "rotulo": "<MER>",
+    "valor": "20<LEO>11R"
+   },
+   {
+    "rotulo": "casa-1",
+    "valor": "27<LEO>36"
+   },
+   {
+    "rotulo": "casa-7",
+    "valor": "27<AQU>36"
+   },
+   {
+    "rotulo": "<SAT>",
+    "valor": "27<LEO>36"
+   },
+   {
+    "rotulo": "<NNODE>",
+    "valor": "01<AQU>58R"
+   },
+   {
+    "rotulo": "casa-2",
+    "valor": "17<VIR>07"
+   },
+   {
+    "rotulo": "casa-6",
+    "valor": "30<CAP>00"
+   },
+   {
+    "rotulo": "<MAR>",
+    "valor": "20<CAP>10R"
+   },
+   {
+    "rotulo": "casa-3",
+    "valor": "12<LIB>46"
+   },
+   {
+    "rotulo": "casa-4",
+    "valor": "16<SCO>20"
+   },
+   {
+    "rotulo": "casa-5",
+    "valor": "25<SAG>15"
+   }
+  ],
+  "linhas_livres": [],
+  "duvidas": [
+   {
+    "onde": "itens[3].valor",
+    "lido": "18<CAN>21R+",
+    "alternativas": [
+     "18<CAN>21R†"
+    ]
+   },
+   {
+    "onde": "itens[8].valor",
+    "lido": "09<TAU>29R†",
+    "alternativas": [
+     "09<TAU>29R+"
+    ]
+   },
+   {
+    "onde": "itens[11].rotulo",
+    "lido": "<SNODE>",
+    "alternativas": [
+     "<G?>"
+    ]
+   }
+  ]
+ },
+ {
+  "folha": 246,
+  "ordem": 1,
+  "linhas_cabecalho": [
+   "C2 NATAL TROP P.LONG PLAC 10B",
+   "<SUN>"
+  ],
+  "itens": [
+   {
+    "rotulo": "<SUN>",
+    "valor": "14<LEO>41 14"
+   },
+   {
+    "rotulo": "<MOO>",
+    "valor": "05<PIS>38"
+   },
+   {
+    "rotulo": "<MER>",
+    "valor": "03<LEO>42"
+   },
+   {
+    "rotulo": "<VEN>",
+    "valor": "26<VIR>26"
+   },
+   {
+    "rotulo": "<MAR>",
+    "valor": "05<VIR>55"
+   },
+   {
+    "rotulo": "<JUP>",
+    "valor": "24<CAN>11"
+   },
+   {
+    "rotulo": "<SAT>",
+    "valor": "01<SCO>29"
+   },
+   {
+    "rotulo": "<URA>",
+    "valor": "15<SCO>56D+"
+   },
+   {
+    "rotulo": "<NEP>",
+    "valor": "17<GEM>32"
+   },
+   {
+    "rotulo": "<PLU>",
+    "valor": "12<GEM>32"
+   },
+   {
+    "rotulo": "<NNODE>",
+    "valor": "12<PIS>57R"
+   }
+  ],
+  "linhas_livres": [],
+  "duvidas": [
+   {
+    "onde": "itens[6].valor",
+    "lido": "01<SCO>29",
+    "alternativas": [
+     "01<SCO>27"
+    ]
+   }
+  ]
+ },
+ {
+  "folha": 248,
+  "ordem": 1,
+  "linhas_cabecalho": [
+   "C1 NATAL TROP P.LONG PLAC",
+   "DATE 8.7.1860 GMT 5.51.35",
+   "LAT 51°29'30\"N LONG 0°00'30\"W"
+  ],
+  "itens": [
+   {
+    "rotulo": "casa-11",
+    "valor": "25<GEM>15"
+   },
+   {
+    "rotulo": "casa-10",
+    "valor": "16<TAU>20"
+   },
+   {
+    "rotulo": "casa-9",
+    "valor": "12<ARI>46"
+   },
+   {
+    "rotulo": "<VEN>",
+    "valor": "18<CAN>21R+"
+   },
+   {
+    "rotulo": "<URA>",
+    "valor": "11<GEM>20"
+   },
+   {
+    "rotulo": "<MOO>",
+    "valor": "15<ARI>20"
+   },
+   {
+    "rotulo": "<NEP>",
+    "valor": "29<PIS>04R"
+   },
+   {
+    "rotulo": "<POF>",
+    "valor": "28<ARI>03"
+   },
+   {
+    "rotulo": "<PLU>",
+    "valor": "09<TAU>29R†"
+   },
+   {
+    "rotulo": "casa-12",
+    "valor": "30<CAN>00"
+   },
+   {
+    "rotulo": "casa-8",
+    "valor": "17<PIS>07"
+   },
+   {
+    "rotulo": "<SNODE>",
+    "valor": "01<LEO>58R"
+   },
+   {
+    "rotulo": "<JUP>",
+    "valor": "08<LEO>26"
+   },
+   {
+    "rotulo": "<SUN>",
+    "valor": "14<LEO>52"
+   },
+   {
+    "rotulo": "<MER>",
+    "valor": "20<LEO>11R"
+   },
+   {
+    "rotulo": "casa-1",
+    "valor": "27<LEO>36"
+   },
+   {
+    "rotulo": "casa-7",
+    "valor": "27<AQU>36"
+   },
+   {
+    "rotulo": "<SAT>",
+    "valor": "27<LEO>36"
+   },
+   {
+    "rotulo": "<NNODE>",
+    "valor": "01<AQU>58R"
+   },
+   {
+    "rotulo": "casa-2",
+    "valor": "17<VIR>07"
+   },
+   {
+    "rotulo": "casa-6",
+    "valor": "30<CAP>00"
+   },
+   {
+    "rotulo": "<MAR>",
+    "valor": "20<CAP>10R"
+   },
+   {
+    "rotulo": "casa-3",
+    "valor": "12<LIB>46"
+   },
+   {
+    "rotulo": "casa-4",
+    "valor": "16<SCO>20"
+   },
+   {
+    "rotulo": "casa-5",
+    "valor": "25<SAG>15"
+   }
+  ],
+  "linhas_livres": [
+   "14<LEO>52 45"
+  ],
+  "duvidas": [
+   {
+    "onde": "itens[3].valor",
+    "lido": "18<CAN>21R+",
+    "alternativas": [
+     "18<CAN>21R†"
+    ]
+   },
+   {
+    "onde": "itens[8].valor",
+    "lido": "09<TAU>29R†",
+    "alternativas": [
+     "09<TAU>29R+"
+    ]
+   },
+   {
+    "onde": "itens[11].rotulo",
+    "lido": "<SNODE>",
+    "alternativas": [
+     "<G?>"
+    ]
+   },
+   {
+    "onde": "itens[19].valor",
+    "lido": "17<VIR>07",
+    "alternativas": [
+     "17<G?>07"
+    ]
+   }
+  ]
+ },
+ {
+  "folha": 249,
+  "ordem": 1,
+  "linhas_cabecalho": [
+   "C1 SEC TROP P.LONG PLAC",
+   "DATE 8.7.1895 GMT 5.51.35",
+   "LAT 51°29'30\"N LONG 0°00'30\"W",
+   "DRDT 09.11.1860 5?48?42'"
+  ],
+  "itens": [
+   {
+    "rotulo": "casa-11",
+    "valor": "25<CAN>20"
+   },
+   {
+    "rotulo": "casa-10",
+    "valor": "18<GEM>38"
+   },
+   {
+    "rotulo": "casa-9",
+    "valor": "13<TAU>09"
+   },
+   {
+    "rotulo": "<POF>",
+    "valor": "25<CAN>48"
+   },
+   {
+    "rotulo": "<MOO>",
+    "valor": "23<CAN>12"
+   },
+   {
+    "rotulo": "<URA>",
+    "valor": "12<GEM>01D†"
+   },
+   {
+    "rotulo": "<PLU>",
+    "valor": "09<TAU>18R"
+   },
+   {
+    "rotulo": "<SNODE>",
+    "valor": "01<LEO>03"
+   },
+   {
+    "rotulo": "<VEN>",
+    "valor": "03<LEO>47"
+   },
+   {
+    "rotulo": "<JUP>",
+    "valor": "15<LEO>53"
+   },
+   {
+    "rotulo": "casa-12",
+    "valor": "26<LEO>24"
+   },
+   {
+    "rotulo": "casa-8",
+    "valor": "14<ARI>05"
+   },
+   {
+    "rotulo": "<SAT>",
+    "valor": "02<VIR>01"
+   },
+   {
+    "rotulo": "<NEP>",
+    "valor": "28<PIS>15R"
+   },
+   {
+    "rotulo": "<MER>",
+    "valor": "09<VIR>02"
+   },
+   {
+    "rotulo": "<SUN>",
+    "valor": "18<VIR>40"
+   },
+   {
+    "rotulo": "casa-1",
+    "valor": "21<VIR>17"
+   },
+   {
+    "rotulo": "casa-7",
+    "valor": "21<PIS>17"
+   },
+   {
+    "rotulo": "casa-2",
+    "valor": "14<LIB>05"
+   },
+   {
+    "rotulo": "casa-6",
+    "valor": "26<AQU>24"
+   },
+   {
+    "rotulo": "<MAR>",
+    "valor": "22<CAP>58D+"
+   },
+   {
+    "rotulo": "<NNODE>",
+    "valor": "01<AQU>03"
+   },
+   {
+    "rotulo": "casa-3",
+    "valor": "13<SCO>09"
+   },
+   {
+    "rotulo": "casa-4",
+    "valor": "18<SAG>38"
+   },
+   {
+    "rotulo": "casa-5",
+    "valor": "25<CAP>20"
+   }
+  ],
+  "linhas_livres": [
+   "18<VIR>40 44"
+  ],
+  "duvidas": [
+   {
+    "onde": "linhas_cabecalho[1]",
+    "lido": "DATE 8.7.1895 GMT 5.51.35",
+    "alternativas": [
+     "DATE 8.7 1895 GMT 5.51.35"
+    ]
+   },
+   {
+    "onde": "linhas_cabecalho[3]",
+    "lido": "DRDT 09.11.1860 5?48?42'",
+    "alternativas": [
+     "DRDT 09.11.1860 5:48'42'",
+     "DRDT 09.11.1860 5.48.42"
+    ]
+   },
+   {
+    "onde": "linhas_cabecalho[3]",
+    "lido": "09.11.1860",
+    "alternativas": [
+     "07.11.1860"
+    ]
+   },
+   {
+    "onde": "linhas_livres[0]",
+    "lido": "18<VIR>40 44",
+    "alternativas": [
+     "18<G?>40 44"
+    ]
+   },
+   {
+    "onde": "itens[5].valor",
+    "lido": "12<GEM>01D†",
+    "alternativas": [
+     "12<GEM>81D†",
+     "12<GEM>01D+"
+    ]
+   },
+   {
+    "onde": "itens[7].rotulo",
+    "lido": "<SNODE>",
+    "alternativas": [
+     "<G?>"
+    ]
+   },
+   {
+    "onde": "itens[12].valor",
+    "lido": "02<VIR>01",
+    "alternativas": [
+     "02<G?>01"
+    ]
+   },
+   {
+    "onde": "itens[19].valor",
+    "lido": "26<AQU>24",
+    "alternativas": [
+     "26<PIS>24"
+    ]
+   },
+   {
+    "onde": "itens[20].valor",
+    "lido": "22<CAP>58D+",
+    "alternativas": [
+     "22<SAG>58D+",
+     "22<CAP>50D+"
+    ]
+   },
+   {
+    "onde": "itens[23].valor",
+    "lido": "18<SAG>38",
+    "alternativas": [
+     "18<SAG>30"
+    ]
+   }
+  ]
+ },
+ {
+  "folha": 250,
+  "ordem": 1,
+  "linhas_cabecalho": [
+   "C1 <SUN>ARC TROP P.LONG PLAC",
+   "DATE 8.7.1895 GMT 5.51.35",
+   "LAT 51°29'30\"N LONG 0°00'30\"W",
+   "DRDT 08.07.1860 5.51.35"
+  ],
+  "itens": [],
+  "linhas_livres": [
+   "18<VIR>40 44"
+  ],
+  "duvidas": [
+   {
+    "onde": "linhas_livres[0]",
+    "lido": "18<VIR>40 44",
+    "alternativas": [
+     "18<G?>40 44"
+    ]
+   }
+  ]
+ },
+ {
+  "folha": 251,
+  "ordem": 1,
+  "linhas_cabecalho": [],
+  "itens": [
+   {
+    "rotulo": "casa-11",
+    "valor": "29<CAN>03"
+   },
+   {
+    "rotulo": "casa-10",
+    "valor": "20<GEM>08"
+   },
+   {
+    "rotulo": "casa-9",
+    "valor": "16<TAU>34"
+   },
+   {
+    "rotulo": "<VEN>",
+    "valor": "22<LEO>09R+"
+   },
+   {
+    "rotulo": "<URA>",
+    "valor": "15<CAN>08"
+   },
+   {
+    "rotulo": "<MOO>",
+    "valor": "19<TAU>08"
+   },
+   {
+    "rotulo": "<NEP>",
+    "valor": "02<TAU>52R"
+   },
+   {
+    "rotulo": "<POF>",
+    "valor": "01<GEM>51"
+   },
+   {
+    "rotulo": "<PLU>",
+    "valor": "13<GEM>17R†"
+   },
+   {
+    "rotulo": "casa-12",
+    "valor": "03<VIR>48"
+   },
+   {
+    "rotulo": "casa-8",
+    "valor": "20<ARI>55"
+   },
+   {
+    "rotulo": "<SNODE>",
+    "valor": "05<VIR>46R"
+   },
+   {
+    "rotulo": "<JUP>",
+    "valor": "12<VIR>14"
+   },
+   {
+    "rotulo": "<SUN>",
+    "valor": "18<VIR>40"
+   },
+   {
+    "rotulo": "<MER>",
+    "valor": "23<VIR>59R"
+   },
+   {
+    "rotulo": "casa-1",
+    "valor": "01<LIB>24"
+   },
+   {
+    "rotulo": "casa-7",
+    "valor": "01<ARI>24"
+   },
+   {
+    "rotulo": "<SAT>",
+    "valor": "01<LIB>24"
+   },
+   {
+    "rotulo": "<NNODE>",
+    "valor": "05<PIS>46R"
+   },
+   {
+    "rotulo": "casa-2",
+    "valor": "20<LIB>55"
+   },
+   {
+    "rotulo": "casa-6",
+    "valor": "03<PIS>48"
+   },
+   {
+    "rotulo": "<MAR>",
+    "valor": "23<AQU>58R"
+   },
+   {
+    "rotulo": "casa-3",
+    "valor": "16<SCO>34"
+   },
+   {
+    "rotulo": "casa-4",
+    "valor": "20<SAG>08"
+   },
+   {
+    "rotulo": "casa-5",
+    "valor": "29<CAP>03"
+   }
+  ],
+  "linhas_livres": [],
+  "duvidas": [
+   {
+    "onde": "itens[3].valor",
+    "lido": "22<LEO>09R+",
+    "alternativas": [
+     "22<LEO>09R†"
+    ]
+   },
+   {
+    "onde": "itens[8].valor",
+    "lido": "13<GEM>17R†",
+    "alternativas": [
+     "13<GEM>17R+"
+    ]
+   },
+   {
+    "onde": "itens[11].rotulo",
+    "lido": "<SNODE>",
+    "alternativas": [
+     "<G?>"
+    ]
+   }
+  ]
+ }
+]

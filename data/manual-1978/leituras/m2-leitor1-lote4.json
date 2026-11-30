@@ -1,0 +1,748 @@
+[
+ {
+  "folha": 296,
+  "ordem": 1,
+  "linhas_cabecalho": [
+   "C1 NATAL DRDT 03.21.1979 16.00",
+   "C1 NATAL TROP P.LONG PLAC",
+   "DATE 3.21.1979 GMT 16",
+   "LAT 42°15'N LONG 71°07'W"
+  ],
+  "itens": [
+   {
+    "rotulo": "<MAR>",
+    "valor": "17<PIS>12"
+   },
+   {
+    "rotulo": "<NEP>",
+    "valor": "17<PIS>24"
+   },
+   {
+    "rotulo": "<SUN>",
+    "valor": "00<ARI>26"
+   },
+   {
+    "rotulo": "<MER>",
+    "valor": "05<ARI>46R"
+   },
+   {
+    "rotulo": "<POF>",
+    "valor": "11<ARI>55"
+   },
+   {
+    "rotulo": "<VEN>",
+    "valor": "21<AQU>07"
+   },
+   {
+    "rotulo": "<MOO>",
+    "valor": "02<CAP>55"
+   },
+   {
+    "rotulo": "<G?>",
+    "valor": "20<SAG>30R†"
+   },
+   {
+    "rotulo": "<JUP>",
+    "valor": "29<CAN>02R†"
+   },
+   {
+    "rotulo": "<SAT>",
+    "valor": "09<VIR>00R"
+   },
+   {
+    "rotulo": "<NNODE>",
+    "valor": "17<VIR>24"
+   },
+   {
+    "rotulo": "<G?>",
+    "valor": "18<LIB>19R"
+   },
+   {
+    "rotulo": "<PLU>",
+    "valor": "20<SCO>43R"
+   }
+  ],
+  "linhas_livres": [
+   "00<ARI>26 22",
+   "21<ARI>41",
+   "16<PIS>22",
+   "19<AQU>43",
+   "02<GEM>56",
+   "28<CAP>33",
+   "09<CAN>26",
+   "09<CAP>26",
+   "28<CAN>33",
+   "02<SAG>56",
+   "19<LEO>43",
+   "16<VIR>22",
+   "21<LIB>41"
+  ],
+  "duvidas": [
+   {
+    "onde": "itens[7].rotulo",
+    "lido": "<G?>",
+    "alternativas": [
+     "<NEP>"
+    ]
+   },
+   {
+    "onde": "itens[7].valor",
+    "lido": "20<SAG>30R†",
+    "alternativas": [
+     "20<SAG>30R"
+    ]
+   },
+   {
+    "onde": "itens[8].valor",
+    "lido": "29<CAN>02R†",
+    "alternativas": [
+     "29<CAN>02R"
+    ]
+   },
+   {
+    "onde": "itens[10].rotulo",
+    "lido": "<NNODE>",
+    "alternativas": [
+     "<SNODE>"
+    ]
+   },
+   {
+    "onde": "itens[11].rotulo",
+    "lido": "<G?>",
+    "alternativas": [
+     "<URA>"
+    ]
+   }
+  ]
+ },
+ {
+  "folha": 296,
+  "ordem": 2,
+  "linhas_cabecalho": [
+   "C1 NATAL DRDT 03.22.1979 16.00",
+   "C1 NATAL TROP P.LONG PLAC",
+   "DATE 3.21.1979 GMT 16",
+   "LAT 42°15'N LONG 71°07'W"
+  ],
+  "itens": [
+   {
+    "rotulo": "<POF>",
+    "valor": "25<ARI>48"
+   },
+   {
+    "rotulo": "<MAR>",
+    "valor": "17<PIS>59"
+   },
+   {
+    "rotulo": "<SUN>",
+    "valor": "01<ARI>25"
+   },
+   {
+    "rotulo": "<MER>",
+    "valor": "04<ARI>58R"
+   },
+   {
+    "rotulo": "<VEN>",
+    "valor": "22<AQU>19"
+   },
+   {
+    "rotulo": "<NEP>",
+    "valor": "17<PIS>24"
+   },
+   {
+    "rotulo": "<MOO>",
+    "valor": "16<CAP>57"
+   },
+   {
+    "rotulo": "<JUP>",
+    "valor": "29<CAN>01R†"
+   },
+   {
+    "rotulo": "<G?>",
+    "valor": "20<SAG>30R†"
+   },
+   {
+    "rotulo": "<SAT>",
+    "valor": "08<VIR>56R"
+   },
+   {
+    "rotulo": "<NNODE>",
+    "valor": "17<VIR>24"
+   },
+   {
+    "rotulo": "<G?>",
+    "valor": "18<LIB>18R"
+   },
+   {
+    "rotulo": "<PLU>",
+    "valor": "20<SCO>42R"
+   }
+  ],
+  "linhas_livres": [
+   "01<ARI>25 56",
+   "22<ARI>53",
+   "17<PIS>26",
+   "20<AQU>37",
+   "04<GEM>01",
+   "29<CAP>22",
+   "10<CAN>17",
+   "10<CAP>17",
+   "29<CAN>22",
+   "04<SAG>01",
+   "20<LEO>37",
+   "17<VIR>26",
+   "22<LIB>53"
+  ],
+  "duvidas": [
+   {
+    "onde": "itens[7].valor",
+    "lido": "29<CAN>01R†",
+    "alternativas": [
+     "29<CAN>01R"
+    ]
+   },
+   {
+    "onde": "itens[8].rotulo",
+    "lido": "<G?>",
+    "alternativas": [
+     "<NEP>"
+    ]
+   },
+   {
+    "onde": "itens[8].valor",
+    "lido": "20<SAG>30R†",
+    "alternativas": [
+     "20<SAG>30R"
+    ]
+   },
+   {
+    "onde": "itens[10].rotulo",
+    "lido": "<NNODE>",
+    "alternativas": [
+     "<SNODE>"
+    ]
+   },
+   {
+    "onde": "itens[11].rotulo",
+    "lido": "<G?>",
+    "alternativas": [
+     "<URA>"
+    ]
+   }
+  ]
+ },
+ {
+  "folha": 297,
+  "ordem": 1,
+  "linhas_cabecalho": [
+   "C1 NATAL DRDT 03.28.1979 16.00",
+   "C1 NATAL TROP P.LONG PLAC",
+   "DATE 3.21.1979 GMT 16",
+   "LAT 42°15'N LONG 71°07'W"
+  ],
+  "itens": [
+   {
+    "rotulo": "<MER>",
+    "valor": "29<PIS>49R"
+   },
+   {
+    "rotulo": "<VEN>",
+    "valor": "29<AQU>27"
+   },
+   {
+    "rotulo": "<SUN>",
+    "valor": "07<ARI>22"
+   },
+   {
+    "rotulo": "<NEP>",
+    "valor": "17<PIS>26R"
+   },
+   {
+    "rotulo": "<MOO>",
+    "valor": "14<ARI>43"
+   },
+   {
+    "rotulo": "<MAR>",
+    "valor": "22<PIS>41"
+   },
+   {
+    "rotulo": "<POF>",
+    "valor": "22<CAN>35"
+   },
+   {
+    "rotulo": "<JUP>",
+    "valor": "29<CAN>01D†"
+   },
+   {
+    "rotulo": "<G?>",
+    "valor": "20<SAG>30R†"
+   },
+   {
+    "rotulo": "<SAT>",
+    "valor": "08<VIR>31R"
+   },
+   {
+    "rotulo": "<NNODE>",
+    "valor": "17<VIR>26R"
+   },
+   {
+    "rotulo": "<G?>",
+    "valor": "18<LIB>08R"
+   },
+   {
+    "rotulo": "<PLU>",
+    "valor": "20<SCO>33R"
+   }
+  ],
+  "linhas_livres": [
+   "07<ARI>22 42",
+   "29<ARI>59",
+   "23<PIS>51",
+   "26<AQU>05",
+   "10<GEM>20",
+   "04<AQU>19",
+   "15<CAN>15",
+   "15<CAP>15",
+   "04<LEO>19",
+   "10<SAG>20",
+   "26<LEO>05",
+   "23<VIR>51",
+   "29<LIB>59"
+  ],
+  "duvidas": [
+   {
+    "onde": "itens[7].valor",
+    "lido": "29<CAN>01D†",
+    "alternativas": [
+     "29<CAN>01D"
+    ]
+   },
+   {
+    "onde": "itens[8].rotulo",
+    "lido": "<G?>",
+    "alternativas": [
+     "<NEP>"
+    ]
+   },
+   {
+    "onde": "itens[8].valor",
+    "lido": "20<SAG>30R†",
+    "alternativas": [
+     "20<SAG>30R"
+    ]
+   },
+   {
+    "onde": "itens[10].rotulo",
+    "lido": "<NNODE>",
+    "alternativas": [
+     "<SNODE>"
+    ]
+   },
+   {
+    "onde": "itens[11].rotulo",
+    "lido": "<G?>",
+    "alternativas": [
+     "<URA>"
+    ]
+   }
+  ]
+ },
+ {
+  "folha": 297,
+  "ordem": 2,
+  "linhas_cabecalho": [
+   "C1 NATAL DRDT 04.03.1979 16.00",
+   "C1 NATAL TROP P.LONG PLAC",
+   "DATE 3.21.1979 GMT 16",
+   "LAT 42°15'N LONG 71°07'W"
+  ],
+  "itens": [
+   {
+    "rotulo": "<SUN>",
+    "valor": "13<ARI>18"
+   },
+   {
+    "rotulo": "<VEN>",
+    "valor": "06<PIS>37"
+   },
+   {
+    "rotulo": "<NEP>",
+    "valor": "17<PIS>10R"
+   },
+   {
+    "rotulo": "<MER>",
+    "valor": "26<PIS>19R†"
+   },
+   {
+    "rotulo": "<MAR>",
+    "valor": "27<PIS>22"
+   },
+   {
+    "rotulo": "<MOO>",
+    "valor": "04<CAN>56"
+   },
+   {
+    "rotulo": "<JUP>",
+    "valor": "29<CAN>08"
+   },
+   {
+    "rotulo": "<G?>",
+    "valor": "20<SAG>28R†"
+   },
+   {
+    "rotulo": "<SAT>",
+    "valor": "08<VIR>09R"
+   },
+   {
+    "rotulo": "<NNODE>",
+    "valor": "17<VIR>10R"
+   },
+   {
+    "rotulo": "<POF>",
+    "valor": "11<LIB>43"
+   },
+   {
+    "rotulo": "<G?>",
+    "valor": "17<LIB>58R"
+   },
+   {
+    "rotulo": "<PLU>",
+    "valor": "20<SCO>23R"
+   }
+  ],
+  "linhas_livres": [
+   "13<ARI>18 14",
+   "06<TAU>55",
+   "00<ARI>18",
+   "01<PIS>37",
+   "16<GEM>23",
+   "09<AQU>15",
+   "20<CAN>06",
+   "20<CAP>06",
+   "09<LEO>15",
+   "16<SAG>23",
+   "01<VIR>37",
+   "00<LIB>18",
+   "06<SCO>55"
+  ],
+  "duvidas": [
+   {
+    "onde": "itens[3].valor",
+    "lido": "26<PIS>19R†",
+    "alternativas": [
+     "26<PIS>19R"
+    ]
+   },
+   {
+    "onde": "itens[7].rotulo",
+    "lido": "<G?>",
+    "alternativas": [
+     "<NEP>"
+    ]
+   },
+   {
+    "onde": "itens[7].valor",
+    "lido": "20<SAG>28R†",
+    "alternativas": [
+     "20<SAG>28R"
+    ]
+   },
+   {
+    "onde": "itens[9].rotulo",
+    "lido": "<NNODE>",
+    "alternativas": [
+     "<SNODE>"
+    ]
+   },
+   {
+    "onde": "itens[11].rotulo",
+    "lido": "<G?>",
+    "alternativas": [
+     "<URA>"
+    ]
+   }
+  ]
+ },
+ {
+  "folha": 298,
+  "ordem": 1,
+  "linhas_cabecalho": [
+   "C1 NATAL DRDT 04.16.1979 16.00",
+   "C1 NATAL TROP P.LONG PLAC",
+   "DATE 3.21.1979 GMT 16",
+   "LAT 42°15'N LONG 71°07'W"
+  ],
+  "itens": [
+   {
+    "rotulo": "<SUN>",
+    "valor": "26<ARI>03"
+   },
+   {
+    "rotulo": "<NEP>",
+    "valor": "16<PIS>47R"
+   },
+   {
+    "rotulo": "<POF>",
+    "valor": "20<PIS>20"
+   },
+   {
+    "rotulo": "<VEN>",
+    "valor": "22<PIS>11"
+   },
+   {
+    "rotulo": "<MER>",
+    "valor": "29<PIS>22D†"
+   },
+   {
+    "rotulo": "<MAR>",
+    "valor": "07<ARI>28"
+   },
+   {
+    "rotulo": "<JUP>",
+    "valor": "29<CAN>44"
+   },
+   {
+    "rotulo": "<SAT>",
+    "valor": "07<VIR>31R"
+   },
+   {
+    "rotulo": "<NNODE>",
+    "valor": "16<VIR>47R"
+   },
+   {
+    "rotulo": "<G?>",
+    "valor": "17<LIB>36R"
+   },
+   {
+    "rotulo": "<PLU>",
+    "valor": "19<SCO>56R"
+   },
+   {
+    "rotulo": "<G?>",
+    "valor": "20<SAG>20R"
+   },
+   {
+    "rotulo": "<MOO>",
+    "valor": "16<SAG>06"
+   }
+  ],
+  "linhas_livres": [
+   "26<ARI>03 59",
+   "21<TAU>16",
+   "14<ARI>13",
+   "13<PIS>45",
+   "28<GEM>40",
+   "19<AQU>57",
+   "00<LEO>18",
+   "00<AQU>18",
+   "19<LEO>57",
+   "28<SAG>40",
+   "13<VIR>45",
+   "14<LIB>13",
+   "21<SCO>16"
+  ],
+  "duvidas": [
+   {
+    "onde": "itens[4].valor",
+    "lido": "29<PIS>22D†",
+    "alternativas": [
+     "29<PIS>22D"
+    ]
+   },
+   {
+    "onde": "itens[8].rotulo",
+    "lido": "<NNODE>",
+    "alternativas": [
+     "<SNODE>"
+    ]
+   },
+   {
+    "onde": "itens[9].rotulo",
+    "lido": "<G?>",
+    "alternativas": [
+     "<URA>"
+    ]
+   },
+   {
+    "onde": "itens[11].rotulo",
+    "lido": "<G?>",
+    "alternativas": [
+     "<NEP>"
+    ]
+   }
+  ]
+ },
+ {
+  "folha": 335,
+  "ordem": 1,
+  "linhas_cabecalho": [
+   "LIST",
+   "C1 NATAL TROP P.LONG PLAC 10B",
+   "<SUN> SCAN <MOO>",
+   "INTUL 1 12.02",
+   "ORB 10°00' 10.01 11.11",
+   "30.00 27",
+   "C1 NATAL DRDT 06.28.1980 5.00",
+   "C1 NATAL <MER> 25<CAN>06R†"
+  ],
+  "itens": [
+   {
+    "rotulo": "01 55",
+    "valor": "<MOO><G?><JUP>"
+   },
+   {
+    "rotulo": "02- 24-",
+    "valor": "<MOO><G?><NNODE>"
+   },
+   {
+    "rotulo": "04 01",
+    "valor": "<SUN><G?><MOO>"
+   },
+   {
+    "rotulo": "04- 14-",
+    "valor": "<MOO><G?><PLU>"
+   },
+   {
+    "rotulo": "06- 58-",
+    "valor": "<SUN><G?><PLU>"
+   },
+   {
+    "rotulo": "- 12- - 36-",
+    "valor": "<NEP><G?><NNODE>"
+   },
+   {
+    "rotulo": "15- 41-",
+    "valor": "<MOO><G?><PLU>"
+   },
+   {
+    "rotulo": "22- 39-",
+    "valor": "<MOO><G?><VEN>"
+   }
+  ],
+  "linhas_livres": [],
+  "duvidas": [
+   {
+    "onde": "itens[0].valor",
+    "lido": "<MOO><G?><JUP>",
+    "alternativas": []
+   },
+   {
+    "onde": "itens[1].valor",
+    "lido": "<MOO><G?><NNODE>",
+    "alternativas": []
+   },
+   {
+    "onde": "itens[2].valor",
+    "lido": "<SUN><G?><MOO>",
+    "alternativas": []
+   },
+   {
+    "onde": "itens[3].valor",
+    "lido": "<MOO><G?><PLU>",
+    "alternativas": []
+   },
+   {
+    "onde": "itens[4].valor",
+    "lido": "<SUN><G?><PLU>",
+    "alternativas": []
+   },
+   {
+    "onde": "itens[5].valor",
+    "lido": "<NEP><G?><NNODE>",
+    "alternativas": []
+   },
+   {
+    "onde": "itens[6].valor",
+    "lido": "<MOO><G?><PLU>",
+    "alternativas": []
+   },
+   {
+    "onde": "itens[7].valor",
+    "lido": "<MOO><G?><VEN>",
+    "alternativas": []
+   }
+  ]
+ },
+ {
+  "folha": 335,
+  "ordem": 2,
+  "linhas_cabecalho": [
+   "LIST",
+   "C1 NATAL TROP P.LONG PLAC 10B",
+   "<SUN> SCAN <MOO>",
+   "INTUL 1 12.02",
+   "ORB 10°00' 10.01 11.11",
+   "30.00 27",
+   "C1 NATAL DRDT 03.19.1980 5.00",
+   "C1 NATAL <MER> 07<PIS>26D†"
+  ],
+  "itens": [
+   {
+    "rotulo": "00 25",
+    "valor": "<SUN><G?><VEN>"
+   },
+   {
+    "rotulo": "05- 13-",
+    "valor": "<SUN><G?><NNODE>"
+   },
+   {
+    "rotulo": "07- 18",
+    "valor": "<MOO><G?><MER>"
+   },
+   {
+    "rotulo": "07 43",
+    "valor": "<MOO><G?><NEP>"
+   },
+   {
+    "rotulo": "08- 35-",
+    "valor": "<MOO><G?><SAT>"
+   },
+   {
+    "rotulo": "18 56",
+    "valor": "<SUN><G?><MOO>"
+   },
+   {
+    "rotulo": "19 03",
+    "valor": "<MOO><G?><VEN>"
+   }
+  ],
+  "linhas_livres": [],
+  "duvidas": [
+   {
+    "onde": "itens[0].valor",
+    "lido": "<SUN><G?><VEN>",
+    "alternativas": []
+   },
+   {
+    "onde": "itens[1].valor",
+    "lido": "<SUN><G?><NNODE>",
+    "alternativas": []
+   },
+   {
+    "onde": "itens[2].valor",
+    "lido": "<MOO><G?><MER>",
+    "alternativas": []
+   },
+   {
+    "onde": "itens[3].valor",
+    "lido": "<MOO><G?><NEP>",
+    "alternativas": []
+   },
+   {
+    "onde": "itens[4].valor",
+    "lido": "<MOO><G?><SAT>",
+    "alternativas": []
+   },
+   {
+    "onde": "itens[5].valor",
+    "lido": "<SUN><G?><MOO>",
+    "alternativas": []
+   },
+   {
+    "onde": "itens[6].valor",
+    "lido": "<MOO><G?><VEN>",
+    "alternativas": []
+   }
+  ]
+ }
+]

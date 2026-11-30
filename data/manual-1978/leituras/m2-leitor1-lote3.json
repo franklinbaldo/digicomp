@@ -1,0 +1,238 @@
+[
+ {
+  "folha": 276,
+  "ordem": 1,
+  "linhas_cabecalho": [],
+  "itens": [
+   {
+    "rotulo": "<SUN>",
+    "valor": "12<AQU>01 52"
+   }
+  ],
+  "linhas_livres": [],
+  "duvidas": []
+ },
+ {
+  "folha": 276,
+  "ordem": 2,
+  "linhas_cabecalho": [
+   "C1 NATAL DROT 02.02.1979 12.00"
+  ],
+  "itens": [],
+  "linhas_livres": [],
+  "duvidas": []
+ },
+ {
+  "folha": 276,
+  "ordem": 3,
+  "linhas_cabecalho": [],
+  "itens": [
+   {
+    "rotulo": "<SUN>",
+    "valor": "13<AQU>02 46"
+   }
+  ],
+  "linhas_livres": [],
+  "duvidas": []
+ },
+ {
+  "folha": 277,
+  "ordem": 1,
+  "linhas_cabecalho": [
+   "C1 NATAL DROT 03.26.1979 12.00"
+  ],
+  "itens": [],
+  "linhas_livres": [],
+  "duvidas": []
+ },
+ {
+  "folha": 277,
+  "ordem": 2,
+  "linhas_cabecalho": [],
+  "itens": [
+   {
+    "rotulo": "<MOO>",
+    "valor": "12<PIS>54"
+   }
+  ],
+  "linhas_livres": [],
+  "duvidas": []
+ },
+ {
+  "folha": 279,
+  "ordem": 1,
+  "linhas_cabecalho": [
+   "C1 NATAL DROT 03.26.1979 12.00"
+  ],
+  "itens": [],
+  "linhas_livres": [],
+  "duvidas": []
+ },
+ {
+  "folha": 279,
+  "ordem": 2,
+  "linhas_cabecalho": [],
+  "itens": [
+   {
+    "rotulo": "H01",
+    "valor": "29<ARI>26"
+   }
+  ],
+  "linhas_livres": [],
+  "duvidas": []
+ },
+ {
+  "folha": 281,
+  "ordem": 1,
+  "linhas_cabecalho": [
+   "C1 NATAL DROT 03.01.1979 12.00",
+   "C1 NATAL TROP P.LONG PLAC 10B",
+   "<SUN>"
+  ],
+  "itens": [
+   {
+    "rotulo": "<SUN>",
+    "valor": "10<PIS>18 22"
+   },
+   {
+    "rotulo": "<MOO>",
+    "valor": "18<ARI>47"
+   },
+   {
+    "rotulo": "<MER>",
+    "valor": "26<PIS>23"
+   },
+   {
+    "rotulo": "<VEN>",
+    "valor": "27<SAG>25"
+   },
+   {
+    "rotulo": "<MAR>",
+    "valor": "01<PIS>19"
+   },
+   {
+    "rotulo": "<JUP>",
+    "valor": "29<CAN>57R"
+   },
+   {
+    "rotulo": "<SAT>",
+    "valor": "10<VIR>33R"
+   },
+   {
+    "rotulo": "<URA>",
+    "valor": "20<SCO>59R†"
+   },
+   {
+    "rotulo": "<NEP>",
+    "valor": "20<SAG>22"
+   },
+   {
+    "rotulo": "<PLU>",
+    "valor": "18<LIB>48R"
+   },
+   {
+    "rotulo": "<NNODE>",
+    "valor": "17<VIR>27"
+   }
+  ],
+  "linhas_livres": [],
+  "duvidas": [
+   {
+    "onde": "itens[10].rotulo",
+    "lido": "<NNODE>",
+    "alternativas": [
+     "<G?>"
+    ]
+   },
+   {
+    "onde": "itens[10].valor",
+    "lido": "17<VIR>28",
+    "alternativas": [
+     "17<SCO>28"
+    ]
+   }
+  ]
+ },
+ {
+  "folha": 281,
+  "ordem": 2,
+  "linhas_cabecalho": [
+   "C1 NATAL DROT 03.02.1979 12.00",
+   "C1 NATAL TROP P.LONG PLAC 10B",
+   "<SUN>"
+  ],
+  "itens": [
+   {
+    "rotulo": "<SUN>",
+    "valor": "11<PIS>18 35"
+   },
+   {
+    "rotulo": "<MOO>",
+    "valor": "02<TAU>47"
+   },
+   {
+    "rotulo": "<MER>",
+    "valor": "27<PIS>57"
+   },
+   {
+    "rotulo": "<VEN>",
+    "valor": "28<SAG>35"
+   },
+   {
+    "rotulo": "<MAR>",
+    "valor": "02<PIS>06"
+   },
+   {
+    "rotulo": "<JUP>",
+    "valor": "29<CAN>53R"
+   },
+   {
+    "rotulo": "<SAT>",
+    "valor": "10<VIR>29R"
+   },
+   {
+    "rotulo": "<URA>",
+    "valor": "20<SCO>59R†"
+   },
+   {
+    "rotulo": "<NEP>",
+    "valor": "20<SAG>23"
+   },
+   {
+    "rotulo": "<PLU>",
+    "valor": "18<LIB>47R"
+   },
+   {
+    "rotulo": "<NNODE>",
+    "valor": "17<VIR>28"
+   }
+  ],
+  "linhas_livres": [],
+  "duvidas": [
+   {
+    "onde": "itens[10].rotulo",
+    "lido": "<NNODE>",
+    "alternativas": [
+     "<G?>"
+    ]
+   },
+   {
+    "onde": "itens[10].valor",
+    "lido": "17<VIR>28",
+    "alternativas": [
+     "17<SCO>28"
+    ]
+   }
+  ]
+ },
+ {
+  "folha": 282,
+  "ordem": 1,
+  "linhas_cabecalho": [
+   "C2 NATAL DROT 08.01.1895 12.00"
+  ],
+  "itens": [],
+  "linhas_livres": [],
+  "duvidas": []
+ }
+]
