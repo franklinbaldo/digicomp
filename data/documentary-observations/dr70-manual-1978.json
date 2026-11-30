@@ -1,0 +1,166 @@
+{
+  "format_version": 1,
+  "source": {
+    "id": "DR70-CASE-MANUAL-1978",
+    "family": "DIGICOMP-MANUFACTURER-1978-MANUAL-LETTER",
+    "url": "https://www.dvq.com/docs/manuals/dr70.pdf",
+    "bytes": 58421248,
+    "pages": 363,
+    "sha256": "ee03b5e0803e120d9e6c7fcc387180524ec684207a0259210ccf7b16b4ff3a90"
+  },
+  "classification": "MANUFACTURER_DOCUMENTARY_NOT_INSTRUMENTAL",
+  "sample_split": "exploratory",
+  "native_print_authenticated": false,
+  "cases": [
+    {
+      "id": "CARTER-NATAL",
+      "date": "1924-10-01",
+      "gmt": "13:00:00",
+      "zodiac": "tropical",
+      "place": {
+        "latitude_dms": [32, 1, 0, "N"],
+        "longitude_dms": [84, 24, 0, "W"],
+        "houses": "Placidus"
+      },
+      "readings": [
+        {
+          "field": "H01",
+          "pdf_page": 13,
+          "position": ["Libra", 26, 6]
+        },
+        {
+          "field": "H02",
+          "pdf_page": 13,
+          "position": ["Scorpio", 24, 41]
+        },
+        {
+          "field": "H10",
+          "pdf_page": 14,
+          "position": ["Cancer", 28, 28]
+        },
+        {
+          "field": "Sun",
+          "pdf_page": 16,
+          "position": ["Libra", 8, 3, 40]
+        },
+        {
+          "field": "Moon",
+          "pdf_page": 16,
+          "position": ["Scorpio", 13, 48]
+        },
+        {
+          "field": "Uranus",
+          "pdf_page": 16,
+          "position": ["Pisces", 18, 47],
+          "motion": "retrograde"
+        }
+      ]
+    },
+    {
+      "id": "LEO-NATAL",
+      "date": "1860-08-07",
+      "gmt": "05:51:35",
+      "zodiac": "tropical",
+      "place": {
+        "latitude_dms": [51, 29, 30, "N"],
+        "longitude_dms": [0, 0, 30, "W"],
+        "houses": "Placidus"
+      },
+      "readings": [
+        {
+          "field": "H01",
+          "pdf_page": 248,
+          "position": ["Leo", 27, 36]
+        },
+        {
+          "field": "H02",
+          "pdf_page": 248,
+          "position": ["Virgo", 17, 7]
+        },
+        {
+          "field": "Sun",
+          "pdf_page": 257,
+          "position": ["Leo", 14, 52, 45]
+        },
+        {
+          "field": "Moon",
+          "pdf_page": 257,
+          "position": ["Aries", 15, 20]
+        }
+      ]
+    },
+    {
+      "id": "LIST-SUN-FEB01",
+      "date": "1979-02-01",
+      "gmt": "12:00:00",
+      "zodiac": "tropical",
+      "place": null,
+      "readings": [
+        {
+          "field": "Sun",
+          "pdf_page": 276,
+          "position": ["Aquarius", 12, 1, 52]
+        }
+      ]
+    },
+    {
+      "id": "LIST-SUN-FEB02",
+      "date": "1979-02-02",
+      "gmt": "12:00:00",
+      "zodiac": "tropical",
+      "place": null,
+      "readings": [
+        {
+          "field": "Sun",
+          "pdf_page": 276,
+          "position": ["Aquarius", 13, 2, 46]
+        }
+      ]
+    }
+  ],
+  "sec_documentary_only": [
+    {
+      "date": "1880-08-07",
+      "pdf_page": 144,
+      "sidereal_time": "04:14:18",
+      "asc": ["Virgo", 11, 23],
+      "sun": ["Virgo", 4, 7, 58],
+      "moon": ["Capricorn", 18, 18]
+    },
+    {
+      "date": "1881-02-07",
+      "pdf_page": 144,
+      "sidereal_time": "16:22:03",
+      "asc": ["Aquarius", 8, 55],
+      "sun": ["Virgo", 4, 37, 11],
+      "moon": ["Capricorn", 24, 31]
+    }
+  ],
+  "printer": {
+    "chart_header": {
+      "pdf_page": 240,
+      "printed_page": "XIX-07",
+      "tokens": ["C1", "NATAL", "TROP", "P.LONG", "PLAC"]
+    },
+    "table_houses": {
+      "pdf_page": 258,
+      "printed_page": "XIX-25",
+      "tokens": ["H01", "H01", "H02", "H03", "H04", "H05", "H06", "H07", "H08", "H09", "H10", "H11", "H12"]
+    },
+    "table_scan": {
+      "pdf_page": 259,
+      "printed_page": "XIX-26",
+      "tokens": ["SCAN", "ORB", "10.01", "11.11"]
+    },
+    "print": {
+      "pdf_page": 270,
+      "printed_page": "XIX-37",
+      "tokens": ["PRINT"]
+    },
+    "list": {
+      "pdf_page": 274,
+      "printed_page": "XIX-41",
+      "tokens": ["LIST", "INTVL", "*"]
+    }
+  }
+}

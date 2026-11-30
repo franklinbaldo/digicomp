@@ -29,7 +29,7 @@ A reprodução visual do aparelho é secundária. O projeto **não** é uma calc
 | Software, efemérides, sistemas de casas | A edição de 1978 descreve firmware principalmente em assembly e anuncia seis sistemas de casas. Código e algoritmos ainda por recuperar. [Fonte de 1978](docs/tim-smith-matrix-1978.md). |
 | ROM/código original recuperado | **0 artefatos autenticados**; arquitetura de firmware desconhecida. |
 | Observações instrumentais reproduzíveis | **0 casos golden**; [`observations.json`](data/fidelity/observations.json) contém `observations: []`. |
-| Manuais | **Manual de 1978 localizado** (363 páginas, [F19](docs/sources.md)), com teclas, exemplos e reproduções de saída da impressora. [Índice de páginas](docs/manual-1978-indice.md); ordem de trabalho no [roadmap](docs/roadmap.md). |
+| Manuais | **Manual de 1978 localizado** (363 páginas, [F19](docs/sources.md)), com teclas, exemplos e reproduções de saída da impressora. [Índice de páginas](docs/manual-1978-indice.md), [comparação exploratória](docs/dr70-manual-1978.md) e [roadmap](docs/roadmap.md). |
 | Ligação com Joan Quigley | Testemunhos atribuídos a Nicky/Nicki Michaels: **ela** operava DR-70 e fornecia mapas a Quigley (1988/2004); sem impressões autenticadas ou posse por Quigley demonstrada. |
 
 ## Como examinar uma evidência

@@ -71,7 +71,7 @@ O pedido é pequeno e específico: fotos legíveis da placa, uma impressão com 
 1. **Um caminho crítico.** Três ou quatro agentes ativos nele. Dossiê lateral só entra se alimentar um marco aberto.
 2. **Moratória de verificadores.** Nenhum verificador novo antes de o corpus de referência ter dados. Depois, só o que um defeito observado justificar.
 3. **Transcrição dupla.** Todo número que entra no corpus foi lido duas vezes por leitores independentes. Divergência se resolve olhando a imagem, nunca por cálculo.
-4. **Holdout antes dos números.** A partição se define por página, antes de comparar qualquer valor.
+4. **Holdout antes dos números.** Definir a partição antes da comparação, por entrada ou exercício, não apenas por página: todas as variantes de um mesmo exercício ficam no mesmo grupo. Os [casos exploratórios](dr70-manual-1978.md) já comparados ficam fora do holdout. Manter as saídas esperadas fora do contexto de ajuste, inclusive quando já publicadas em uma leitura bruta. Um holdout interno ao manual não é evidência instrumental independente.
 5. **O comparador moderno mede, não corrige.** A diferença para uma efeméride atual é parte do comportamento a reproduzir.
 6. **Carlson é teste, não dado.** A figura só é confrontada depois que formato e modelo numérico estiverem fixados sem ela.
 7. **Inferência tem rótulo.** O que o manual declara e o que o projeto infere ficam separados em todo documento. Uma hipótese de trabalho pode sustentar o marco seguinte, mas o resultado herda o grau dela e ela só vira fato por observação.
