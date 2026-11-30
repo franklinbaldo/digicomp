@@ -41,6 +41,8 @@ Um leitor independente, que viu só as imagens, releu os pontos em aberto. As [n
 - **O contraexemplo da folha 265 se desfaz.** A tabela legendada "Zodiac format" imprime `10B`, e a sequência de teclas que o manual dá para ela não contém a tecla `ZOD`. O mesmo token aparece sob as legendas "Degree-minute format" (folha 262) e "SCAN format" (folha 259). A legenda descreve a apresentação da tabela; o token não depende dela.
 - **O formato numérico é estado persistente.** Folha 194 (p. XV-05): "DR-70 remains in the last-specified number format until a new number format is specified."
 
+- **A folha 357 (p. AI-20) traz o par controlado.** Na mesma página, `[TABLE] [HSE] [1] [ENTER]` imprime `C1 NATAL TROP P.LONG PORP 10B`; em seguida o manual manda `[MEM] [2] [.] [2] [0] [.] [3] [0] [ZOD] [ENTER]` e de novo `[TABLE] [HSE] [1] [ENTER]`, e a impressão correspondente, na folha 358, é `C1 NATAL TROP P.LONG PORP ZOD`. Mesma função, mesmo mapa, mesmo sistema de casas; entre as duas impressões há a tecla `ZOD`, junto com a mudança do tissue 46 e do valor em memória. Conferido na imagem pelo coordenador.
+
 Com isso, todas as observações cabem na leitura proposta: `ZOD` nos dois fac-símiles que seguem a tecla `ZOD` (folhas 353 e 358) e `10B` em todos os outros. Ela continua sendo **inferência**: nenhuma página declara o significado do campo, e `60B` nunca foi visto impresso.
 
 ## O que muda para a figura de Carlson

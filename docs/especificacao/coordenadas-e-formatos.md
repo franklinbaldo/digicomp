@@ -2,7 +2,7 @@
 type: Documento
 title: "Especificação do DR-70: coordenadas, CRD X, paralelos e formatos numéricos"
 description: "Coordenadas planetárias e terrestres, troca de coordenadas CRD X, paralelos e os três formatos numéricos do DR-70, conforme o manual de 1978."
-timestamp: 2026-11-29T22:00:00-04:00
+timestamp: 2026-11-29T23:30:00-04:00
 estado: provisorio
 ---
 
@@ -25,7 +25,7 @@ Todas **declaradas**.
 
 - **declarado**, folha 91: a longitude planetária é mostrada "in the familiar signs/degrees/minutes/seconds format: it measures longitude in the ecliptic."
 - **declarado**, folha 193 (p. XV-04): "Planetary longitude is expressed in the zodiacal number format; planetary latitude, right ascension and declination are expressed in 60-base." "Each coordinate key should be prefixed or followed by the key that activates the number format required by the coordinate in use."
-- A luz N/S para declinação: a folha 67 diz "north of ecliptic", a folha 192 define a declinação a partir do equador celeste. Contradição nas [pendências](pendencias.md).
+- **inconsistência do manual**, luz N/S para declinação: folha 67, "if declination, is north of ecliptic"; folha 192, "Declination is the angular measure of degrees/minutes/seconds (0-90) north or south of the celestial equator." Ver [display](display.md).
 
 ## Troca de coordenadas (CRD X)
 
@@ -48,8 +48,8 @@ Tabela **declarada**, folha 193:
 - **declarado**, folha 195: "If you get different answers for planetary longitude, for "D" and "E" given coordinate-pairs, there is nothing wrong with your machine. Different formulas are used. "E" is more accurate."
 - Sequências **declaradas**, folha 194 (p. XV-05), "(Shift as required.)": exemplo 1 `[P LON] [ZOD] [A] [CRD X] [P LAT] [60B] [B] [CRD X] [RA] ([60B]) [C] [ENTER]`; exemplo 2 `[P LAT] [60B] [B] [CRD X] [P LON] [ZOD] [A] [CRD X] [RA] [60B] [C] [ENTER]`. A, B, C designam os valores. Sem valores de resultado.
 - **declarado**, folha 194: o `60B` do RA pode ficar implícito no exemplo 1, não no 2; sem ele, "DR-70 will attempt to calculate right ascension in the zodiac number format. The answer, if any, will be useless."
-- Sul: folha 195, `P LON ZOD A CRD X P LAT 60B B CHS CRD X RA (60B) C ENTER`; "A minus sign (-) is used to indicate south declination. The S light will not be lighted."
-- **declarado**, folha 196: a luz terrestre indica sistema eclíptico ou equatorial "(Exception: CRD X; see "Related Information" page XIV-06.)". A informação relacionada está em XV-06 (folha 195); a referência impressa fica nas pendências.
+- Sul: folha 195, `P LON ZOD A CRD X P LAT 60B B CHS CRD X RA (60B) C ENTER`; "A minus sign (-) is used to indicate south declination. The S light will not be lighted." e "3) If the "given" latitude or declination is south, the CHS (change-sign) key must be used." Na entrada de latitude o sul usa `SE`; os dois mecanismos estão em [entrada de dados](entrada-de-dados.md#modificadores-de-hemisfério).
+- **declarado**, folha 196: a luz terrestre indica sistema eclíptico ou equatorial "(Exception: CRD X ; see "Related Information" page XIV-06.)". **inconsistência do manual**: a referência impressa é "XIV-06" (f. 196, p. XV-07), mas "Summary of CRD X:" e "Related Information" estão na folha 195, de cabeçalho "XV-06". Não se conferiu se existe uma página XIV-06 com outro conteúdo.
 
 ## Paralelos
 
@@ -69,11 +69,15 @@ Tabela **declarada**, folha 193:
 
 Regras de estado, todas **declaradas**:
 
-- Persistência: "DR-70 remains in the last-specified number format until a new number format is specified." (folha 194, p. XV-05, pela leitura de coordenadas; a leitura de formatos a encabeça como "PDF 195 (XV-05 area)" e diz que a leu em resolução de mosaico).
-- Indicação: "If ZOD, a zodiacal sign will be illumined for the number in use; if 60B, the 60B light will be illumined; if neither of these two systems are indicated, decimal is in use." (folha 194). Não há luz para base 10: **inferido** pela leitura de formatos a partir da lista de luzes das folhas 64–69.
+- Persistência, **declarado**, conferido em segunda leitura, folha 194 (p. XV-05): "In the present example, however, the 60B required for RA can be an implied key: DR-70 remains in the last-specified number format until a new number format is specified." e, em caixa, "DR-70 remains in the last-specified number format until a new number format is specified." A folha 195 (p. XV-06) não tem essa frase; a leitura de formatos a situava em "PDF 195 (XV-05 area)".
+- Indicação: "If ZOD, a zodiacal sign will be illumined for the number in use; if 60B, the 60B light will be illumined; if neither of these two systems are indicated, decimal is in use." (folha 194). Luz para base 10: o diagrama da folha 64 e as letras A–N não têm nenhuma, e a folha 68 só define "J. 60B: Indicates that 60-base number format is in use for calculations." Que não exista luz de base 10 **o manual não diz** em frase (folhas conferidas em segunda leitura: 60, 64, 68); a primeira leitura o dava como inferido pela omissão.
 - Teste, folha 209 (p. XVI-12): "a) Blank the number register by pressing the CE key. b) Press any digit key (0-9): if the zodiacal sign corresponding to the digit you pressed appears on the display, DR-70 is in Zodiac; if no sign appears, DR-70 is in 10-Base."
 - Operações binárias, folha 209: "At the conclusion of a binary arithmetical operation, DR-70 resumes the number format used as first operand in the calculation."
 - Formato implícito, folha 209: "If DR-70 is already in the number format required by the term in use, the number format key can be implied."
-- Mistura de formatos, associação de teclas a operandos e reformatação da memória: pp. XVI-11, XVI-13 e XVI-14, folhas 208 (deduzida da numeração consecutiva XVI-01 = folha 198), 210 e 211; a leitura só as cita, sem regra transcrita.
+- As folhas 208–211 trazem impressos os rótulos XVI-11 a XVI-14 (conferido em segunda leitura; a primeira leitura deduzia a folha 208 da numeração).
+- Mistura de formatos, **declarado**, conferido em segunda leitura, folha 208 (p. XVI-11, "Additional Comments on Number Formats"): "each number must be associated with the number format appropriate to itself"; exemplo do quinto harmônico com `ZOD` e `X 5 10B`.
+- Associação a operandos, folha 210 (p. XVI-13): "The number format key ... can be pressed either immediately before or immediately after the term with which it is to be associated." O exemplo dá `3 16.40`: "The operation concludes in the zodiac number format."
+- Reformatação, folha 211 (p. XVI-14): "5. Changing the Number Format of any Number: MEM", por `MEM 60 B RECL`, `MEM 10 B RECL`, `MEM ZOD RECL` e "MEM NEW FORMAT ENTER". A folha 211 termina no passo b) do procedimento; a folha 212 não foi lida.
+- A folha 209 diz "The last number format we specified was 10-Base" e o resultado sai em zodiacal porque o primeiro operando era `ZOD`; o próprio manual o explica pela regra das operações binárias.
 - No formato zodiacal, `10`, `11`, `12` precedidos de `ZOD` significam Capricórnio, Aquário e Peixes (folhas 61–62).
 - Formato numérico e token final do cabeçalho da impressora: ver [impressora](impressora.md).
