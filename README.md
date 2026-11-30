@@ -29,7 +29,7 @@ A reprodução visual do aparelho é secundária. O projeto **não** é uma calc
 | Software, efemérides, sistemas de casas | A edição de 1978 descreve firmware principalmente em assembly e anuncia seis sistemas de casas. Código e algoritmos ainda por recuperar. [Fonte de 1978](docs/tim-smith-matrix-1978.md). |
 | ROM/código original recuperado | **0 artefatos autenticados**; arquitetura de firmware desconhecida. |
 | Observações instrumentais reproduzíveis | **0 casos golden**; [`observations.json`](data/fidelity/observations.json) contém `observations: []`. |
-| Manuais | Smith descreve um manual com mapas de exemplo e apêndices de teclas. O Calcuseum fotografa um impresso de instruções com o L606. O conteúdo do manual segue por recuperar. |
+| Manuais | **Manual de 1978 localizado** (363 páginas, [F19](docs/sources.md)), com teclas, exemplos e reproduções de saída da impressora. [Índice de páginas](docs/manual-1978-indice.md); ordem de trabalho no [roadmap](docs/roadmap.md). |
 | Ligação com Joan Quigley | Testemunhos atribuídos a Nicky/Nicki Michaels: **ela** operava DR-70 e fornecia mapas a Quigley (1988/2004); sem impressões autenticadas ou posse por Quigley demonstrada. |
 
 ## Como examinar uma evidência
@@ -42,6 +42,7 @@ A figura 1 de Carlson (1985) **não está autenticada como impressão literal do
 
 - [Catálogo de fontes](docs/sources.md): o que cada fonte afirma, separando fato confirmado de hipótese.
 - [Linha do tempo de Nicky/Nicki Michaels e Joan Quigley](docs/cadeia-dr70-quigley.md): operadora do DR-70, destinatária de cálculos e graus de evidência.
+- [Roadmap](docs/roadmap.md): caminho crítico em marcos, com produto e critério de parada; define a prioridade.
 - [Plano de pesquisa](docs/research-plan.md): frentes de investigação, critérios de conclusão e limites.
 - [História comercial Matrix/Astrion](docs/matrix-dr70-astrion-trail.md): evidências documentais e hipóteses separadas de emulação.
 - [Arquitetura](docs/architecture.md): possibilidades de implementação, todas provisórias.
