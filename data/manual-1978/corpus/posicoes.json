@@ -24,124 +24,11 @@
    },
    "posicoes": [
     {
-     "posicao": "01<AQU>58",
-     "rotulo": "<NNODE>",
-     "sufixo": "R",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "01<LEO>58",
-     "rotulo": {
-      "leitor_1": "<G?>",
-      "leitor_2": "<SNODE>"
-     },
-     "sufixo": "R",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "08<LEO>26",
-     "rotulo": "<JUP>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "09<TAU>29",
-     "rotulo": "<PLU>",
-     "sufixo": "R†",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "11<GEM>20",
-     "rotulo": {
-      "leitor_1": "<G?>",
-      "leitor_2": "<URA>"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "12<ARI>46",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-9"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "12<LIB>46",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-3"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "14<LEO>52",
-     "rotulo": "<SUN>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
      "posicao": "14<LEO>52 45",
      "rotulo": "",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "15<ARI>20",
-     "rotulo": "<MOO>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "16<SCO>20",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-4"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "16<TAU>20",
-     "rotulo": "casa-10",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "17<PIS>07",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-8"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "17<VIR>07",
-     "rotulo": "casa-2",
-     "sufixo": "",
-     "estado": "so-leitor-2"
-    },
-    {
-     "posicao": "18<CAN>21",
-     "rotulo": "<VEN>",
-     "sufixo": "R+",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "20<CAP>10",
-     "rotulo": "<MAR>",
-     "sufixo": "R",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "20<LEO>11",
-     "rotulo": "<MER>",
-     "sufixo": "R",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 1
     },
     {
      "posicao": "25<GEM>15",
@@ -150,55 +37,70 @@
       "leitor_2": "casa-11"
      },
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 2
     },
     {
-     "posicao": "25<SAG>15",
+     "posicao": "16<TAU>20",
+     "rotulo": "casa-10",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 3
+    },
+    {
+     "posicao": "12<ARI>46",
      "rotulo": {
       "leitor_1": "",
-      "leitor_2": "casa-5"
+      "leitor_2": "casa-9"
      },
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 4
     },
     {
-     "posicao": "27<AQU>36",
+     "posicao": "18<CAN>21",
+     "rotulo": "<VEN>",
+     "sufixo": "R+",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 5
+    },
+    {
+     "posicao": "11<GEM>20",
      "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-7"
+      "leitor_1": "<G?>",
+      "leitor_2": "<URA>"
      },
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 6
     },
     {
-     "posicao": "27<LEO>36",
-     "rotulo": {
-      "leitor_1": "<SAT>",
-      "leitor_2": "casa-1"
-     },
+     "posicao": "15<ARI>20",
+     "rotulo": "<MOO>",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "27<LEO>36",
-     "rotulo": {
-      "leitor_1": "casa-1",
-      "leitor_2": "<SAT>"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "28<ARI>03",
-     "rotulo": "<POF>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 7
     },
     {
      "posicao": "29<PIS>04",
      "rotulo": "<NEP>",
      "sufixo": "R",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 8
+    },
+    {
+     "posicao": "28<ARI>03",
+     "rotulo": "<POF>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 9
+    },
+    {
+     "posicao": "09<TAU>29",
+     "rotulo": "<PLU>",
+     "sufixo": "R†",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 10
     },
     {
      "posicao": "30<CAN>00",
@@ -207,7 +109,93 @@
       "leitor_2": "casa-12"
      },
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 11
+    },
+    {
+     "posicao": "17<PIS>07",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-8"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 12
+    },
+    {
+     "posicao": "01<LEO>58",
+     "rotulo": {
+      "leitor_1": "<G?>",
+      "leitor_2": "<SNODE>"
+     },
+     "sufixo": "R",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 13
+    },
+    {
+     "posicao": "08<LEO>26",
+     "rotulo": "<JUP>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 14
+    },
+    {
+     "posicao": "14<LEO>52",
+     "rotulo": "<SUN>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 15
+    },
+    {
+     "posicao": "20<LEO>11",
+     "rotulo": "<MER>",
+     "sufixo": "R",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 16
+    },
+    {
+     "posicao": "27<LEO>36",
+     "rotulo": {
+      "leitor_1": "<SAT>",
+      "leitor_2": "casa-1"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 17
+    },
+    {
+     "posicao": "27<AQU>36",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-7"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 18
+    },
+    {
+     "posicao": "27<LEO>36",
+     "rotulo": {
+      "leitor_1": "casa-1",
+      "leitor_2": "<SAT>"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 19
+    },
+    {
+     "posicao": "01<AQU>58",
+     "rotulo": "<NNODE>",
+     "sufixo": "R",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 20
+    },
+    {
+     "posicao": "17<VIR>07",
+     "rotulo": "casa-2",
+     "sufixo": "",
+     "estado": "so-leitor-2",
+     "ordem_de_leitura": 21
     },
     {
      "posicao": "30<CAP>00",
@@ -216,7 +204,45 @@
       "leitor_2": "casa-6"
      },
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 22
+    },
+    {
+     "posicao": "20<CAP>10",
+     "rotulo": "<MAR>",
+     "sufixo": "R",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 23
+    },
+    {
+     "posicao": "12<LIB>46",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-3"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 24
+    },
+    {
+     "posicao": "16<SCO>20",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-4"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 25
+    },
+    {
+     "posicao": "25<SAG>15",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-5"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 26
     }
    ]
   },
@@ -229,70 +255,81 @@
    ],
    "posicoes": [
     {
-     "posicao": "01<SCO>29",
-     "rotulo": "<SAT>",
+     "posicao": "14<LEO>41 14",
+     "rotulo": "<SUN>",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "03<LEO>42",
-     "rotulo": "<MER>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 1
     },
     {
      "posicao": "05<PIS>38",
      "rotulo": "<MOO>",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 2
     },
     {
-     "posicao": "05<VIR>55",
-     "rotulo": "<MAR>",
+     "posicao": "03<LEO>42",
+     "rotulo": "<MER>",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "12<GEM>32",
-     "rotulo": "<PLU>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "12<PIS>57",
-     "rotulo": "<NNODE>",
-     "sufixo": "R",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "14<LEO>41 14",
-     "rotulo": "<SUN>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "15<SCO>56",
-     "rotulo": "<URA>",
-     "sufixo": "D+",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "17<GEM>32",
-     "rotulo": "<NEP>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "24<CAN>11",
-     "rotulo": "<JUP>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 3
     },
     {
      "posicao": "26<VIR>26",
      "rotulo": "<VEN>",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 4
+    },
+    {
+     "posicao": "05<VIR>55",
+     "rotulo": "<MAR>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 5
+    },
+    {
+     "posicao": "24<CAN>11",
+     "rotulo": "<JUP>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 6
+    },
+    {
+     "posicao": "01<SCO>29",
+     "rotulo": "<SAT>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 7
+    },
+    {
+     "posicao": "15<SCO>56",
+     "rotulo": "<URA>",
+     "sufixo": "D+",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 8
+    },
+    {
+     "posicao": "17<GEM>32",
+     "rotulo": "<NEP>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 9
+    },
+    {
+     "posicao": "12<GEM>32",
+     "rotulo": "<PLU>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 10
+    },
+    {
+     "posicao": "12<PIS>57",
+     "rotulo": "<NNODE>",
+     "sufixo": "R",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 11
     }
    ]
   },
@@ -314,40 +351,21 @@
    },
    "posicoes": [
     {
-     "posicao": "01<AQU>58",
-     "rotulo": "<NNODE>",
-     "sufixo": "R",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "01<LEO>58",
+     "posicao": "25<GEM>15",
      "rotulo": {
-      "leitor_1": "<G?>",
-      "leitor_2": "<SNODE>"
-     },
-     "sufixo": "R",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "08<LEO>26",
-     "rotulo": "<JUP>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "09<TAU>29",
-     "rotulo": "<PLU>",
-     "sufixo": "R†",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "11<GEM>20",
-     "rotulo": {
-      "leitor_1": "<G?>",
-      "leitor_2": "<URA>"
+      "leitor_1": "",
+      "leitor_2": "casa-11"
      },
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 1
+    },
+    {
+     "posicao": "16<TAU>20",
+     "rotulo": "casa-10",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 2
     },
     {
      "posicao": "12<ARI>46",
@@ -356,139 +374,53 @@
       "leitor_2": "casa-9"
      },
      "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "12<LIB>46",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-3"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "14<LEO>52",
-     "rotulo": "<SUN>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "14<LEO>52 45",
-     "rotulo": "",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "15<ARI>20",
-     "rotulo": "<MOO>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "16<SCO>20",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-4"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "16<TAU>20",
-     "rotulo": "casa-10",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "17<PIS>07",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-8"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "17<VIR>07",
-     "rotulo": "casa-2",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 3
     },
     {
      "posicao": "18<CAN>21",
      "rotulo": "<VEN>",
      "sufixo": "R+",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 4
     },
     {
-     "posicao": "20<CAP>10",
-     "rotulo": "<MAR>",
-     "sufixo": "R",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "20<LEO>11",
-     "rotulo": "<MER>",
-     "sufixo": "R",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "25<GEM>15",
+     "posicao": "11<GEM>20",
      "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-11"
+      "leitor_1": "<G?>",
+      "leitor_2": "<URA>"
      },
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 5
     },
     {
-     "posicao": "25<SAG>15",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-5"
-     },
+     "posicao": "15<ARI>20",
+     "rotulo": "<MOO>",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "27<AQU>36",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-7"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "27<LEO>36",
-     "rotulo": {
-      "leitor_1": "<SAT>",
-      "leitor_2": "casa-1"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "27<LEO>36",
-     "rotulo": {
-      "leitor_1": "casa-1",
-      "leitor_2": "<SAT>"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "28<ARI>03",
-     "rotulo": "<POF>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 6
     },
     {
      "posicao": "29<PIS>04",
      "rotulo": "<NEP>",
      "sufixo": "R",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 7
+    },
+    {
+     "posicao": "28<ARI>03",
+     "rotulo": "<POF>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 8
+    },
+    {
+     "posicao": "09<TAU>29",
+     "rotulo": "<PLU>",
+     "sufixo": "R†",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 9
     },
     {
      "posicao": "30<CAN>00",
@@ -497,7 +429,93 @@
       "leitor_2": "casa-12"
      },
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 10
+    },
+    {
+     "posicao": "17<PIS>07",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-8"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 11
+    },
+    {
+     "posicao": "01<LEO>58",
+     "rotulo": {
+      "leitor_1": "<G?>",
+      "leitor_2": "<SNODE>"
+     },
+     "sufixo": "R",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 12
+    },
+    {
+     "posicao": "08<LEO>26",
+     "rotulo": "<JUP>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 13
+    },
+    {
+     "posicao": "14<LEO>52",
+     "rotulo": "<SUN>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 14
+    },
+    {
+     "posicao": "20<LEO>11",
+     "rotulo": "<MER>",
+     "sufixo": "R",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 15
+    },
+    {
+     "posicao": "27<LEO>36",
+     "rotulo": {
+      "leitor_1": "<SAT>",
+      "leitor_2": "casa-1"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 16
+    },
+    {
+     "posicao": "27<AQU>36",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-7"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 17
+    },
+    {
+     "posicao": "27<LEO>36",
+     "rotulo": {
+      "leitor_1": "casa-1",
+      "leitor_2": "<SAT>"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 18
+    },
+    {
+     "posicao": "01<AQU>58",
+     "rotulo": "<NNODE>",
+     "sufixo": "R",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 19
+    },
+    {
+     "posicao": "17<VIR>07",
+     "rotulo": "casa-2",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 20
     },
     {
      "posicao": "30<CAP>00",
@@ -506,7 +524,52 @@
       "leitor_2": "casa-6"
      },
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 21
+    },
+    {
+     "posicao": "20<CAP>10",
+     "rotulo": "<MAR>",
+     "sufixo": "R",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 22
+    },
+    {
+     "posicao": "12<LIB>46",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-3"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 23
+    },
+    {
+     "posicao": "16<SCO>20",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-4"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 24
+    },
+    {
+     "posicao": "25<SAG>15",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-5"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 25
+    },
+    {
+     "posicao": "14<LEO>52 45",
+     "rotulo": "",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 26
     }
    ]
   },
@@ -530,94 +593,14 @@
    },
    "posicoes": [
     {
-     "posicao": "01<AQU>03",
-     "rotulo": "<NNODE>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "01<LEO>03",
-     "rotulo": {
-      "leitor_1": "<G?>",
-      "leitor_2": "<SNODE>"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "02<VIR>01",
-     "rotulo": "<SAT>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "03<LEO>47",
-     "rotulo": "<VEN>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "09<TAU>18",
-     "rotulo": "<PLU>",
-     "sufixo": "R",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "09<VIR>02",
-     "rotulo": "<MER>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "12<GEM>01",
-     "rotulo": {
-      "leitor_1": "<G?>",
-      "leitor_2": "<URA>"
-     },
-     "sufixo": "D†",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "13<SCO>09",
+     "posicao": "25<CAN>20",
      "rotulo": {
       "leitor_1": "",
-      "leitor_2": "casa-3"
+      "leitor_2": "casa-11"
      },
      "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "13<TAU>09",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-9"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "14<ARI>05",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-8"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "14<LIB>05",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-2"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "15<LEO>53",
-     "rotulo": "<JUP>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 1
     },
     {
      "posicao": "18<GEM>38",
@@ -626,91 +609,73 @@
       "leitor_2": "casa-10"
      },
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 2
     },
     {
-     "posicao": "18<SAG>38",
+     "posicao": "13<TAU>09",
      "rotulo": {
       "leitor_1": "",
-      "leitor_2": "casa-4"
+      "leitor_2": "casa-9"
      },
      "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "18<VIR>40",
-     "rotulo": "<SUN>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "18<VIR>40 44",
-     "rotulo": "",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "21<PIS>17",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-7"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "21<VIR>17",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-1"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "22<CAP>58",
-     "rotulo": "<MAR>",
-     "sufixo": "D+",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "23<CAN>12",
-     "rotulo": "<MOO>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "25<CAN>20",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-11"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 3
     },
     {
      "posicao": "25<CAN>48",
      "rotulo": "<POF>",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 4
     },
     {
-     "posicao": "25<CAP>20",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-5"
-     },
+     "posicao": "23<CAN>12",
+     "rotulo": "<MOO>",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 5
     },
     {
-     "posicao": "26<AQU>24",
+     "posicao": "12<GEM>01",
      "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-6"
+      "leitor_1": "<G?>",
+      "leitor_2": "<URA>"
+     },
+     "sufixo": "D†",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 6
+    },
+    {
+     "posicao": "09<TAU>18",
+     "rotulo": "<PLU>",
+     "sufixo": "R",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 7
+    },
+    {
+     "posicao": "01<LEO>03",
+     "rotulo": {
+      "leitor_1": "<G?>",
+      "leitor_2": "<SNODE>"
      },
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 8
+    },
+    {
+     "posicao": "03<LEO>47",
+     "rotulo": "<VEN>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 9
+    },
+    {
+     "posicao": "15<LEO>53",
+     "rotulo": "<JUP>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 10
     },
     {
      "posicao": "26<LEO>24",
@@ -719,13 +684,137 @@
       "leitor_2": "casa-12"
      },
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 11
+    },
+    {
+     "posicao": "14<ARI>05",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-8"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 12
+    },
+    {
+     "posicao": "02<VIR>01",
+     "rotulo": "<SAT>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 13
     },
     {
      "posicao": "28<PIS>15",
      "rotulo": "<NEP>",
      "sufixo": "R",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 14
+    },
+    {
+     "posicao": "09<VIR>02",
+     "rotulo": "<MER>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 15
+    },
+    {
+     "posicao": "18<VIR>40",
+     "rotulo": "<SUN>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 16
+    },
+    {
+     "posicao": "21<VIR>17",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-1"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 17
+    },
+    {
+     "posicao": "21<PIS>17",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-7"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 18
+    },
+    {
+     "posicao": "14<LIB>05",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-2"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 19
+    },
+    {
+     "posicao": "26<AQU>24",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-6"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 20
+    },
+    {
+     "posicao": "22<CAP>58",
+     "rotulo": "<MAR>",
+     "sufixo": "D+",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 21
+    },
+    {
+     "posicao": "01<AQU>03",
+     "rotulo": "<NNODE>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 22
+    },
+    {
+     "posicao": "13<SCO>09",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-3"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 23
+    },
+    {
+     "posicao": "18<SAG>38",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-4"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 24
+    },
+    {
+     "posicao": "25<CAP>20",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-5"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 25
+    },
+    {
+     "posicao": "18<VIR>40 44",
+     "rotulo": "",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 26
     }
    ]
   },
@@ -752,7 +841,8 @@
      "posicao": "18<VIR>40 44",
      "rotulo": "",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 1
     }
    ]
   },
@@ -762,136 +852,14 @@
    "cabecalhos": [],
    "posicoes": [
     {
-     "posicao": "01<ARI>24",
+     "posicao": "29<CAN>03",
      "rotulo": {
       "leitor_1": "",
-      "leitor_2": "casa-7"
+      "leitor_2": "casa-11"
      },
      "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "01<GEM>51",
-     "rotulo": "<POF>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "01<LIB>24",
-     "rotulo": {
-      "leitor_1": "<SAT>",
-      "leitor_2": "casa-1"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "01<LIB>24",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "<SAT>"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "02<TAU>52",
-     "rotulo": "<NEP>",
-     "sufixo": "R",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "03<PIS>48",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-6"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "03<VIR>48",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-12"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "05<PIS>46",
-     "rotulo": "<NNODE>",
-     "sufixo": "R",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "05<VIR>46",
-     "rotulo": {
-      "leitor_1": "<G?>",
-      "leitor_2": "<SNODE>"
-     },
-     "sufixo": "R",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "12<VIR>14",
-     "rotulo": "<JUP>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "13<GEM>17",
-     "rotulo": "<PLU>",
-     "sufixo": "R†",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "15<CAN>08",
-     "rotulo": {
-      "leitor_1": "<G?>",
-      "leitor_2": "<URA>"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "16<SCO>34",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-3"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "16<TAU>34",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-9"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "18<VIR>40",
-     "rotulo": "<SUN>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "19<TAU>08",
-     "rotulo": "<MOO>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "20<ARI>55",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-8"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 1
     },
     {
      "posicao": "20<GEM>08",
@@ -900,7 +868,151 @@
       "leitor_2": "casa-10"
      },
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 2
+    },
+    {
+     "posicao": "16<TAU>34",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-9"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 3
+    },
+    {
+     "posicao": "22<LEO>09",
+     "rotulo": "<VEN>",
+     "sufixo": "R+",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 4
+    },
+    {
+     "posicao": "15<CAN>08",
+     "rotulo": {
+      "leitor_1": "<G?>",
+      "leitor_2": "<URA>"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 5
+    },
+    {
+     "posicao": "19<TAU>08",
+     "rotulo": "<MOO>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 6
+    },
+    {
+     "posicao": "02<TAU>52",
+     "rotulo": "<NEP>",
+     "sufixo": "R",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 7
+    },
+    {
+     "posicao": "01<GEM>51",
+     "rotulo": "<POF>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 8
+    },
+    {
+     "posicao": "13<GEM>17",
+     "rotulo": "<PLU>",
+     "sufixo": "R†",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 9
+    },
+    {
+     "posicao": "03<VIR>48",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-12"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 10
+    },
+    {
+     "posicao": "20<ARI>55",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-8"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 11
+    },
+    {
+     "posicao": "05<VIR>46",
+     "rotulo": {
+      "leitor_1": "<G?>",
+      "leitor_2": "<SNODE>"
+     },
+     "sufixo": "R",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 12
+    },
+    {
+     "posicao": "12<VIR>14",
+     "rotulo": "<JUP>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 13
+    },
+    {
+     "posicao": "18<VIR>40",
+     "rotulo": "<SUN>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 14
+    },
+    {
+     "posicao": "23<VIR>59",
+     "rotulo": "<MER>",
+     "sufixo": "R",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 15
+    },
+    {
+     "posicao": "01<LIB>24",
+     "rotulo": {
+      "leitor_1": "<SAT>",
+      "leitor_2": "casa-1"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 16
+    },
+    {
+     "posicao": "01<ARI>24",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-7"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 17
+    },
+    {
+     "posicao": "01<LIB>24",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "<SAT>"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 18
+    },
+    {
+     "posicao": "05<PIS>46",
+     "rotulo": "<NNODE>",
+     "sufixo": "R",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 19
     },
     {
      "posicao": "20<LIB>55",
@@ -909,7 +1021,35 @@
       "leitor_2": "casa-2"
      },
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 20
+    },
+    {
+     "posicao": "03<PIS>48",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-6"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 21
+    },
+    {
+     "posicao": "23<AQU>58",
+     "rotulo": "<MAR>",
+     "sufixo": "R",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 22
+    },
+    {
+     "posicao": "16<SCO>34",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-3"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 23
     },
     {
      "posicao": "20<SAG>08",
@@ -918,34 +1058,8 @@
       "leitor_2": "casa-4"
      },
      "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "22<LEO>09",
-     "rotulo": "<VEN>",
-     "sufixo": "R+",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "23<AQU>58",
-     "rotulo": "<MAR>",
-     "sufixo": "R",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "23<VIR>59",
-     "rotulo": "<MER>",
-     "sufixo": "R",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "29<CAN>03",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-11"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 24
     },
     {
      "posicao": "29<CAP>03",
@@ -954,7 +1068,8 @@
       "leitor_2": "casa-5"
      },
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 25
     }
    ]
   },
@@ -970,16 +1085,32 @@
    ],
    "posicoes": [
     {
+     "posicao": "11<TAU>37",
+     "rotulo": "<PLU>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 1
+    },
+    {
      "posicao": "05<ARI>49",
      "rotulo": "<NEP>",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 2
     },
     {
-     "posicao": "05<LEO>19 12",
-     "rotulo": "",
-     "sufixo": "<SAG>49",
-     "estado": "lido-duas-vezes"
+     "posicao": "19<PIS>15",
+     "rotulo": "<POF>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 3
+    },
+    {
+     "posicao": "14<AQU>41",
+     "rotulo": "<MOO>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 4
     },
     {
      "posicao": "06<GEM>55",
@@ -988,115 +1119,43 @@
       "leitor_2": "<G?>"
      },
      "sufixo": "R",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "06<SAG>55",
-     "rotulo": "<NNODE>",
-     "sufixo": "R",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "11<TAU>37",
-     "rotulo": "<PLU>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "12<GEM>49 05",
-     "rotulo": "",
-     "sufixo": "<AQU>19",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "14<AQU>41",
-     "rotulo": "<MOO>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 5
     },
     {
      "posicao": "15<GEM>00",
      "rotulo": "<SUN>",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "15<GEM>00 41",
-     "rotulo": "",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "17<LIB>33",
-     "rotulo": "<JUP>",
-     "sufixo": {
-      "leitor_1": "R†",
-      "leitor_2": "R+"
-     },
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "19<CAN>35 19",
-     "rotulo": "",
-     "sufixo": {
-      "leitor_1": "<SAG>35",
-      "leitor_2": "<CAP>35"
-     },
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "19<PIS>15",
-     "rotulo": "<POF>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 6
     },
     {
      "posicao": "20<GEM>28",
      "rotulo": "<URA>",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "24<AQU>10",
-     "rotulo": "",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "24<CAN>10",
-     "rotulo": "<MAR>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "24<LEO>10 19",
-     "rotulo": "",
-     "sufixo": "<VIR>49",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "25<CAN>46",
-     "rotulo": "<VEN>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 7
     },
     {
      "posicao": "25<GEM>43",
      "rotulo": "<MER>",
      "sufixo": "R",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 8
     },
     {
-     "posicao": "27<ARI>03 19",
-     "rotulo": "",
-     "sufixo": "<PIS>49",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "27<LIB>03",
-     "rotulo": "",
+     "posicao": "24<CAN>10",
+     "rotulo": "<MAR>",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 9
+    },
+    {
+     "posicao": "25<CAN>46",
+     "rotulo": "<VEN>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 10
     },
     {
      "posicao": "28<VIR>45",
@@ -1105,7 +1164,84 @@
       "leitor_1": "D†",
       "leitor_2": "D+"
      },
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 11
+    },
+    {
+     "posicao": "06<SAG>55",
+     "rotulo": "<NNODE>",
+     "sufixo": "R",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 12
+    },
+    {
+     "posicao": "17<LIB>33",
+     "rotulo": "<JUP>",
+     "sufixo": {
+      "leitor_1": "R†",
+      "leitor_2": "R+"
+     },
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 13
+    },
+    {
+     "posicao": "15<GEM>00 41",
+     "rotulo": "",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 14
+    },
+    {
+     "posicao": "27<ARI>03 19",
+     "rotulo": "",
+     "sufixo": "<PIS>49",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 15
+    },
+    {
+     "posicao": "24<AQU>10",
+     "rotulo": "",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 16
+    },
+    {
+     "posicao": "12<GEM>49 05",
+     "rotulo": "",
+     "sufixo": "<AQU>19",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 17
+    },
+    {
+     "posicao": "19<CAN>35 19",
+     "rotulo": "",
+     "sufixo": {
+      "leitor_1": "<SAG>35",
+      "leitor_2": "<CAP>35"
+     },
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 18
+    },
+    {
+     "posicao": "05<LEO>19 12",
+     "rotulo": "",
+     "sufixo": "<SAG>49",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 19
+    },
+    {
+     "posicao": "24<LEO>10 19",
+     "rotulo": "",
+     "sufixo": "<VIR>49",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 20
+    },
+    {
+     "posicao": "27<LIB>03",
+     "rotulo": "",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 21
     }
    ]
   },
@@ -1126,118 +1262,46 @@
    ],
    "posicoes": [
     {
-     "posicao": "01<SCO>30",
-     "rotulo": "<SAT>",
+     "posicao": "20<SCO>14",
+     "rotulo": "<POF>",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 1
     },
     {
-     "posicao": "01<SCO>41",
-     "rotulo": "<SAT>",
+     "posicao": "15<SCO>59",
+     "rotulo": "<URA>",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "04<LEO>06",
-     "rotulo": "<MER>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "06<VIR>02",
-     "rotulo": "<MAR>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "08<AQU>17 13",
-     "rotulo": "",
-     "sufixo": {
-      "leitor_1": "<TAU>24",
-      "leitor_2": "<SCO>24"
-     },
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "08<GEM>45 27",
-     "rotulo": "",
-     "sufixo": "<GEM>14",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "08<PIS>00",
-     "rotulo": "<MOO>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "08<SAG>45",
-     "rotulo": "",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "08<VIR>02",
-     "rotulo": "<MAR>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "09<AQU>47 09",
-     "rotulo": "",
-     "sufixo": "<GEM>33",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "09<SAG>33 09",
-     "rotulo": "",
-     "sufixo": "<LEO>47",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "10<LEO>27",
-     "rotulo": "<MER>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "12<GEM>33",
-     "rotulo": "<PLU>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "12<GEM>35",
-     "rotulo": "<PLU>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "12<PIS>57",
-     "rotulo": "<NNODE>",
-     "sufixo": "R",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "12<VIR>57",
-     "rotulo": {
-      "leitor_1": "<SNODE>",
-      "leitor_2": "<G?>"
-     },
-     "sufixo": "R",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 2
     },
     {
      "posicao": "13<PIS>00",
      "rotulo": "<NNODE>",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 3
     },
     {
-     "posicao": "13<TAU>24 08",
-     "rotulo": "",
-     "sufixo": "<LEO>17",
-     "estado": "lido-duas-vezes"
+     "posicao": "01<SCO>41",
+     "rotulo": "<SAT>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 4
+    },
+    {
+     "posicao": "28<VIR>25",
+     "rotulo": "<VEN>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 5
+    },
+    {
+     "posicao": "15<ARI>20",
+     "rotulo": "<MOO>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 6
     },
     {
      "posicao": "13<VIR>00",
@@ -1246,37 +1310,123 @@
       "leitor_2": "<G?>"
      },
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 7
     },
     {
-     "posicao": "14<LEO>52",
+     "posicao": "08<VIR>02",
+     "rotulo": "<MAR>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 8
+    },
+    {
+     "posicao": "17<LEO>54",
      "rotulo": "<SUN>",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 9
     },
     {
-     "posicao": "14<LEO>52 45",
+     "posicao": "10<LEO>27",
+     "rotulo": "<MER>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 10
+    },
+    {
+     "posicao": "12<GEM>35",
+     "rotulo": "<PLU>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 11
+    },
+    {
+     "posicao": "24<CAN>55",
+     "rotulo": "<JUP>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 12
+    },
+    {
+     "posicao": "17<GEM>36",
+     "rotulo": "<NEP>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 13
+    },
+    {
+     "posicao": "17<LEO>54 18",
      "rotulo": "",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "15<ARI>20",
-     "rotulo": "<MOO>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "15<CAN>11",
-     "rotulo": "",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 14
     },
     {
      "posicao": "15<CAP>11 27",
      "rotulo": "",
      "sufixo": "<SAG>14",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 15
+    },
+    {
+     "posicao": "08<SAG>45",
+     "rotulo": "",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 16
+    },
+    {
+     "posicao": "08<AQU>17 13",
+     "rotulo": "",
+     "sufixo": {
+      "leitor_1": "<TAU>24",
+      "leitor_2": "<SCO>24"
+     },
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 17
+    },
+    {
+     "posicao": "22<PIS>48 22",
+     "rotulo": "",
+     "sufixo": "<VIR>48",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 18
+    },
+    {
+     "posicao": "13<TAU>24 08",
+     "rotulo": "",
+     "sufixo": "<LEO>17",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 19
+    },
+    {
+     "posicao": "08<GEM>45 27",
+     "rotulo": "",
+     "sufixo": "<GEM>14",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 20
+    },
+    {
+     "posicao": "15<CAN>11",
+     "rotulo": "",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 21
+    },
+    {
+     "posicao": "01<SCO>30",
+     "rotulo": "<SAT>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 22
+    },
+    {
+     "posicao": "26<VIR>34",
+     "rotulo": "<VEN>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 23
     },
     {
      "posicao": "15<SCO>56",
@@ -1285,109 +1435,137 @@
       "leitor_1": "D†",
       "leitor_2": "D+"
      },
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 24
     },
     {
-     "posicao": "15<SCO>59",
-     "rotulo": "<URA>",
+     "posicao": "12<VIR>57",
+     "rotulo": {
+      "leitor_1": "<SNODE>",
+      "leitor_2": "<G?>"
+     },
+     "sufixo": "R",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 25
+    },
+    {
+     "posicao": "06<VIR>02",
+     "rotulo": "<MAR>",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 26
     },
     {
-     "posicao": "17<GEM>32",
-     "rotulo": "<NEP>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "17<GEM>36",
-     "rotulo": "<NEP>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "17<LEO>54",
+     "posicao": "14<LEO>52",
      "rotulo": "<SUN>",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 27
     },
     {
-     "posicao": "17<LEO>54 18",
-     "rotulo": "",
+     "posicao": "04<LEO>06",
+     "rotulo": "<MER>",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "18<CAN>42",
-     "rotulo": "<POF>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "20<SCO>14",
-     "rotulo": "<POF>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "22<PIS>48 22",
-     "rotulo": "",
-     "sufixo": "<VIR>48",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "22<SCO>18 00",
-     "rotulo": "",
-     "sufixo": "<SCO>12",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "22<TAU>18",
-     "rotulo": "",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 28
     },
     {
      "posicao": "24<CAN>14",
      "rotulo": "<JUP>",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 29
     },
     {
-     "posicao": "24<CAN>55",
-     "rotulo": "<JUP>",
+     "posicao": "18<CAN>42",
+     "rotulo": "<POF>",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 30
     },
     {
-     "posicao": "25<SAG>35 25",
-     "rotulo": "",
-     "sufixo": "<GEM>35",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "26<VIR>34",
-     "rotulo": "<VEN>",
+     "posicao": "17<GEM>32",
+     "rotulo": "<NEP>",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 31
     },
     {
-     "posicao": "27<PIS>28 00",
+     "posicao": "12<GEM>33",
+     "rotulo": "<PLU>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 32
+    },
+    {
+     "posicao": "08<PIS>00",
+     "rotulo": "<MOO>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 33
+    },
+    {
+     "posicao": "12<PIS>57",
+     "rotulo": "<NNODE>",
+     "sufixo": "R",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 34
+    },
+    {
+     "posicao": "14<LEO>52 45",
      "rotulo": "",
-     "sufixo": "<TAU>12",
-     "estado": "lido-duas-vezes"
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 35
+    },
+    {
+     "posicao": "22<SCO>18 00",
+     "rotulo": "",
+     "sufixo": "<SCO>12",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 36
     },
     {
      "posicao": "27<VIR>28",
      "rotulo": "",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 37
     },
     {
-     "posicao": "28<VIR>25",
-     "rotulo": "<VEN>",
+     "posicao": "09<SAG>33 09",
+     "rotulo": "",
+     "sufixo": "<LEO>47",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 38
+    },
+    {
+     "posicao": "25<SAG>35 25",
+     "rotulo": "",
+     "sufixo": "<GEM>35",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 39
+    },
+    {
+     "posicao": "09<AQU>47 09",
+     "rotulo": "",
+     "sufixo": "<GEM>33",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 40
+    },
+    {
+     "posicao": "27<PIS>28 00",
+     "rotulo": "",
+     "sufixo": "<TAU>12",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 41
+    },
+    {
+     "posicao": "22<TAU>18",
+     "rotulo": "",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 42
     }
    ]
   },
@@ -1400,40 +1578,25 @@
    ],
    "posicoes": [
     {
-     "posicao": "01<AQU>58",
-     "rotulo": "<NNODE>",
-     "sufixo": "R",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "08<LEO>26",
-     "rotulo": "<JUP>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "09<TAU>29",
-     "rotulo": "<PLU>",
-     "sufixo": "R†",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "11<GEM>20",
-     "rotulo": "<URA>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
      "posicao": "14<LEO>52 45",
      "rotulo": "<SUN>",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 1
     },
     {
      "posicao": "15<ARI>20",
      "rotulo": "<MOO>",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 2
+    },
+    {
+     "posicao": "20<LEO>11",
+     "rotulo": "<MER>",
+     "sufixo": "R",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 3
     },
     {
      "posicao": "18<CAN>21",
@@ -1442,31 +1605,57 @@
       "leitor_1": "R†",
       "leitor_2": "R+"
      },
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 4
     },
     {
      "posicao": "20<CAP>10",
      "rotulo": "<MAR>",
      "sufixo": "R",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 5
     },
     {
-     "posicao": "20<LEO>11",
-     "rotulo": "<MER>",
-     "sufixo": "R",
-     "estado": "lido-duas-vezes"
+     "posicao": "08<LEO>26",
+     "rotulo": "<JUP>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 6
     },
     {
      "posicao": "27<LEO>36",
      "rotulo": "<SAT>",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 7
+    },
+    {
+     "posicao": "11<GEM>20",
+     "rotulo": "<URA>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 8
     },
     {
      "posicao": "29<PIS>04",
      "rotulo": "<NEP>",
      "sufixo": "R",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 9
+    },
+    {
+     "posicao": "09<TAU>29",
+     "rotulo": "<PLU>",
+     "sufixo": "R†",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 10
+    },
+    {
+     "posicao": "01<AQU>58",
+     "rotulo": "<NNODE>",
+     "sufixo": "R",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 11
     }
    ]
   },
@@ -1479,76 +1668,88 @@
    ],
    "posicoes": [
     {
-     "posicao": "12<ARI>46",
-     "rotulo": "H09",
+     "posicao": "27<LEO>36",
+     "rotulo": "H01",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "12<LIB>46",
-     "rotulo": "H03",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "16<SCO>20",
-     "rotulo": "H04",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "16<TAU>20",
-     "rotulo": "H10",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "17<PIS>07",
-     "rotulo": "H08",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 1
     },
     {
      "posicao": "17<VIR>07",
      "rotulo": "H02",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 2
     },
     {
-     "posicao": "25<GEM>15",
-     "rotulo": "H11",
+     "posicao": "12<LIB>46",
+     "rotulo": "H03",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 3
+    },
+    {
+     "posicao": "16<SCO>20",
+     "rotulo": "H04",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 4
     },
     {
      "posicao": "25<SAG>15",
      "rotulo": "H05",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "27<AQU>36",
-     "rotulo": "H07",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "27<LEO>36",
-     "rotulo": "H01",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "30<CAN>00",
-     "rotulo": "H12",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 5
     },
     {
      "posicao": "30<CAP>00",
      "rotulo": "H06",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 6
+    },
+    {
+     "posicao": "27<AQU>36",
+     "rotulo": "H07",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 7
+    },
+    {
+     "posicao": "17<PIS>07",
+     "rotulo": "H08",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 8
+    },
+    {
+     "posicao": "12<ARI>46",
+     "rotulo": "H09",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 9
+    },
+    {
+     "posicao": "16<TAU>20",
+     "rotulo": "H10",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 10
+    },
+    {
+     "posicao": "25<GEM>15",
+     "rotulo": "H11",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 11
+    },
+    {
+     "posicao": "30<CAN>00",
+     "rotulo": "H12",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 12
     }
    ]
   },
@@ -1571,13 +1772,15 @@
      "posicao": "12<AQU>01 52",
      "rotulo": "<SUN>",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 1
     },
     {
      "posicao": "13<AQU>02 46",
      "rotulo": "<SUN>",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 2
     }
    ]
   },
@@ -1592,7 +1795,8 @@
      "posicao": "12<PIS>54",
      "rotulo": "<MOO>",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 1
     }
    ]
   },
@@ -1607,7 +1811,8 @@
      "posicao": "29<ARI>26",
      "rotulo": "H01",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 1
     }
    ]
   },
@@ -1624,136 +1829,158 @@
    ],
    "posicoes": [
     {
-     "posicao": "01<PIS>19",
-     "rotulo": "<MAR>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "02<PIS>06",
-     "rotulo": "<MAR>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "02<TAU>47",
-     "rotulo": "<MOO>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
      "posicao": "10<PIS>18 22",
      "rotulo": "<SUN>",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "10<VIR>29",
-     "rotulo": "<SAT>",
-     "sufixo": "R",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "10<VIR>33",
-     "rotulo": "<SAT>",
-     "sufixo": "R",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "11<PIS>18 35",
-     "rotulo": "<SUN>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "17<VIR>27",
-     "rotulo": "<NNODE>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "17<VIR>28",
-     "rotulo": "<NNODE>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 1
     },
     {
      "posicao": "18<ARI>47",
      "rotulo": "<MOO>",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "18<LIB>47",
-     "rotulo": "<PLU>",
-     "sufixo": "R",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "18<LIB>48",
-     "rotulo": "<PLU>",
-     "sufixo": "R",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "20<SAG>22",
-     "rotulo": "<NEP>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "20<SAG>23",
-     "rotulo": "<NEP>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "20<SCO>59",
-     "rotulo": "<URA>",
-     "sufixo": "R†",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "20<SCO>59",
-     "rotulo": "<URA>",
-     "sufixo": "R†",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 2
     },
     {
      "posicao": "26<PIS>23",
      "rotulo": "<MER>",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 3
     },
     {
      "posicao": "27<CAP>25",
      "rotulo": "<VEN>",
      "sufixo": "",
-     "estado": "resolvido-pela-imagem"
+     "estado": "resolvido-pela-imagem",
+     "ordem_de_leitura": 4
     },
     {
-     "posicao": "27<PIS>57",
-     "rotulo": "<MER>",
+     "posicao": "01<PIS>19",
+     "rotulo": "<MAR>",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "28<CAP>35",
-     "rotulo": "<VEN>",
-     "sufixo": "",
-     "estado": "resolvido-pela-imagem"
-    },
-    {
-     "posicao": "29<CAN>53",
-     "rotulo": "<JUP>",
-     "sufixo": "R",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 5
     },
     {
      "posicao": "29<CAN>57",
      "rotulo": "<JUP>",
      "sufixo": "R",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 6
+    },
+    {
+     "posicao": "10<VIR>33",
+     "rotulo": "<SAT>",
+     "sufixo": "R",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 7
+    },
+    {
+     "posicao": "20<SCO>59",
+     "rotulo": "<URA>",
+     "sufixo": "R†",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 8
+    },
+    {
+     "posicao": "20<SAG>22",
+     "rotulo": "<NEP>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 9
+    },
+    {
+     "posicao": "18<LIB>48",
+     "rotulo": "<PLU>",
+     "sufixo": "R",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 10
+    },
+    {
+     "posicao": "17<VIR>27",
+     "rotulo": "<NNODE>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 11
+    },
+    {
+     "posicao": "11<PIS>18 35",
+     "rotulo": "<SUN>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 12
+    },
+    {
+     "posicao": "02<TAU>47",
+     "rotulo": "<MOO>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 13
+    },
+    {
+     "posicao": "27<PIS>57",
+     "rotulo": "<MER>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 14
+    },
+    {
+     "posicao": "28<CAP>35",
+     "rotulo": "<VEN>",
+     "sufixo": "",
+     "estado": "resolvido-pela-imagem",
+     "ordem_de_leitura": 15
+    },
+    {
+     "posicao": "02<PIS>06",
+     "rotulo": "<MAR>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 16
+    },
+    {
+     "posicao": "29<CAN>53",
+     "rotulo": "<JUP>",
+     "sufixo": "R",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 17
+    },
+    {
+     "posicao": "10<VIR>29",
+     "rotulo": "<SAT>",
+     "sufixo": "R",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 18
+    },
+    {
+     "posicao": "20<SCO>59",
+     "rotulo": "<URA>",
+     "sufixo": "R†",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 19
+    },
+    {
+     "posicao": "20<SAG>23",
+     "rotulo": "<NEP>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 20
+    },
+    {
+     "posicao": "18<LIB>47",
+     "rotulo": "<PLU>",
+     "sufixo": "R",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 21
+    },
+    {
+     "posicao": "17<VIR>28",
+     "rotulo": "<NNODE>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 22
     }
    ]
   },
@@ -1794,142 +2021,14 @@
    },
    "posicoes": [
     {
-     "posicao": "00<ARI>26",
-     "rotulo": "<SUN>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "00<ARI>26 22",
-     "rotulo": "",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "01<ARI>25",
-     "rotulo": "<SUN>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "01<ARI>25 56",
-     "rotulo": "",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "02<CAP>55",
-     "rotulo": "<MOO>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "02<GEM>56",
+     "posicao": "21<ARI>41",
      "rotulo": {
       "leitor_1": "",
-      "leitor_2": "casa-12"
+      "leitor_2": "casa-11"
      },
      "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "02<SAG>56",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-6"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "04<ARI>58",
-     "rotulo": "<MER>",
-     "sufixo": "R",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "04<GEM>01",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-12"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "04<SAG>01",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-6"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "05<ARI>46",
-     "rotulo": "<MER>",
-     "sufixo": "R",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "08<VIR>56",
-     "rotulo": "<SAT>",
-     "sufixo": "R",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "09<CAN>26",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-1"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "09<CAP>26",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-7"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "09<VIR>00",
-     "rotulo": "<SAT>",
-     "sufixo": "R",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "10<CAN>17",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-1"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "10<CAP>17",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-7"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "11<ARI>55",
-     "rotulo": "<POF>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "16<CAP>57",
-     "rotulo": "<MOO>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 1
     },
     {
      "posicao": "16<PIS>22",
@@ -1938,94 +2037,8 @@
       "leitor_2": "casa-10"
      },
      "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "16<VIR>22",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-4"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "17<PIS>12",
-     "rotulo": "<MAR>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "17<PIS>24",
-     "rotulo": {
-      "leitor_1": "<NEP>",
-      "leitor_2": "<SNODE>"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "17<PIS>24",
-     "rotulo": {
-      "leitor_1": "<NEP>",
-      "leitor_2": "<SNODE>"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "17<PIS>26",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-10"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "17<PIS>59",
-     "rotulo": "<MAR>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "17<VIR>24",
-     "rotulo": "<NNODE>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "17<VIR>24",
-     "rotulo": "<NNODE>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "17<VIR>26",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-4"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "18<LIB>18",
-     "rotulo": {
-      "leitor_1": "<G?>",
-      "leitor_2": "<PLU>"
-     },
-     "sufixo": "R",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "18<LIB>19",
-     "rotulo": {
-      "leitor_1": "<G?>",
-      "leitor_2": "<PLU>"
-     },
-     "sufixo": "R",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 2
     },
     {
      "posicao": "19<AQU>43",
@@ -2034,133 +2047,63 @@
       "leitor_2": "casa-9"
      },
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 3
     },
     {
-     "posicao": "19<LEO>43",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-3"
-     },
+     "posicao": "17<PIS>12",
+     "rotulo": "<MAR>",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "20<AQU>37",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-9"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "20<LEO>37",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-3"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "20<SAG>30",
-     "rotulo": {
-      "leitor_1": "<G?>",
-      "leitor_2": "<NEP>"
-     },
-     "sufixo": "R†",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "20<SAG>30",
-     "rotulo": {
-      "leitor_1": "<G?>",
-      "leitor_2": "<NEP>"
-     },
-     "sufixo": "R†",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "20<SCO>42",
-     "rotulo": {
-      "leitor_1": "<PLU>",
-      "leitor_2": "<URA>"
-     },
-     "sufixo": "R",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "20<SCO>43",
-     "rotulo": {
-      "leitor_1": "<PLU>",
-      "leitor_2": "<URA>"
-     },
-     "sufixo": "R",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 4
     },
     {
      "posicao": "21<AQU>07",
      "rotulo": "<VEN>",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 5
     },
     {
-     "posicao": "21<ARI>41",
+     "posicao": "17<PIS>24",
      "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-11"
+      "leitor_1": "<NEP>",
+      "leitor_2": "<SNODE>"
      },
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 6
     },
     {
-     "posicao": "21<LIB>41",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-5"
-     },
+     "posicao": "00<ARI>26",
+     "rotulo": "<SUN>",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 7
     },
     {
-     "posicao": "22<AQU>19",
-     "rotulo": "<VEN>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "posicao": "05<ARI>46",
+     "rotulo": "<MER>",
+     "sufixo": "R",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 8
     },
     {
-     "posicao": "22<ARI>53",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-11"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "22<LIB>53",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-5"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "25<ARI>48",
+     "posicao": "11<ARI>55",
      "rotulo": "<POF>",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 9
     },
     {
-     "posicao": "28<CAN>33",
+     "posicao": "02<GEM>56",
      "rotulo": {
       "leitor_1": "",
-      "leitor_2": "casa-2"
+      "leitor_2": "casa-12"
      },
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 10
     },
     {
      "posicao": "28<CAP>33",
@@ -2169,16 +2112,65 @@
       "leitor_2": "casa-8"
      },
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 11
     },
     {
-     "posicao": "29<CAN>01",
-     "rotulo": "<JUP>",
-     "sufixo": {
-      "leitor_1": "R†",
-      "leitor_2": "R+"
+     "posicao": "09<CAN>26",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-1"
      },
-     "estado": "lido-duas-vezes"
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 12
+    },
+    {
+     "posicao": "09<CAP>26",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-7"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 13
+    },
+    {
+     "posicao": "02<CAP>55",
+     "rotulo": "<MOO>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 14
+    },
+    {
+     "posicao": "20<SAG>30",
+     "rotulo": {
+      "leitor_1": "<G?>",
+      "leitor_2": "<NEP>"
+     },
+     "sufixo": "R†",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 15
+    },
+    {
+     "posicao": "28<CAN>33",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-2"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 16
+    },
+    {
+     "posicao": "02<SAG>56",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-6"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 17
     },
     {
      "posicao": "29<CAN>02",
@@ -2187,16 +2179,164 @@
       "leitor_1": "R†",
       "leitor_2": "R+"
      },
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 18
     },
     {
-     "posicao": "29<CAN>22",
+     "posicao": "09<VIR>00",
+     "rotulo": "<SAT>",
+     "sufixo": "R",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 19
+    },
+    {
+     "posicao": "17<VIR>24",
+     "rotulo": "<NNODE>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 20
+    },
+    {
+     "posicao": "20<SCO>43",
+     "rotulo": {
+      "leitor_1": "<PLU>",
+      "leitor_2": "<URA>"
+     },
+     "sufixo": "R",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 21
+    },
+    {
+     "posicao": "18<LIB>19",
+     "rotulo": {
+      "leitor_1": "<G?>",
+      "leitor_2": "<PLU>"
+     },
+     "sufixo": "R",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 22
+    },
+    {
+     "posicao": "19<LEO>43",
      "rotulo": {
       "leitor_1": "",
-      "leitor_2": "casa-2"
+      "leitor_2": "casa-3"
      },
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 23
+    },
+    {
+     "posicao": "16<VIR>22",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-4"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 24
+    },
+    {
+     "posicao": "21<LIB>41",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-5"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 25
+    },
+    {
+     "posicao": "00<ARI>26 22",
+     "rotulo": "",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 26
+    },
+    {
+     "posicao": "22<ARI>53",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-11"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 27
+    },
+    {
+     "posicao": "17<PIS>26",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-10"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 28
+    },
+    {
+     "posicao": "20<AQU>37",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-9"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 29
+    },
+    {
+     "posicao": "25<ARI>48",
+     "rotulo": "<POF>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 30
+    },
+    {
+     "posicao": "17<PIS>59",
+     "rotulo": "<MAR>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 31
+    },
+    {
+     "posicao": "22<AQU>19",
+     "rotulo": "<VEN>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 32
+    },
+    {
+     "posicao": "01<ARI>25",
+     "rotulo": "<SUN>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 33
+    },
+    {
+     "posicao": "17<PIS>24",
+     "rotulo": {
+      "leitor_1": "<NEP>",
+      "leitor_2": "<SNODE>"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 34
+    },
+    {
+     "posicao": "04<ARI>58",
+     "rotulo": "<MER>",
+     "sufixo": "R",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 35
+    },
+    {
+     "posicao": "04<GEM>01",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-12"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 36
     },
     {
      "posicao": "29<CAP>22",
@@ -2205,7 +2345,146 @@
       "leitor_2": "casa-8"
      },
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 37
+    },
+    {
+     "posicao": "16<CAP>57",
+     "rotulo": "<MOO>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 38
+    },
+    {
+     "posicao": "10<CAN>17",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-1"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 39
+    },
+    {
+     "posicao": "10<CAP>17",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-7"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 40
+    },
+    {
+     "posicao": "29<CAN>01",
+     "rotulo": "<JUP>",
+     "sufixo": {
+      "leitor_1": "R†",
+      "leitor_2": "R+"
+     },
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 41
+    },
+    {
+     "posicao": "20<SAG>30",
+     "rotulo": {
+      "leitor_1": "<G?>",
+      "leitor_2": "<NEP>"
+     },
+     "sufixo": "R†",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 42
+    },
+    {
+     "posicao": "29<CAN>22",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-2"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 43
+    },
+    {
+     "posicao": "04<SAG>01",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-6"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 44
+    },
+    {
+     "posicao": "08<VIR>56",
+     "rotulo": "<SAT>",
+     "sufixo": "R",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 45
+    },
+    {
+     "posicao": "18<LIB>18",
+     "rotulo": {
+      "leitor_1": "<G?>",
+      "leitor_2": "<PLU>"
+     },
+     "sufixo": "R",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 46
+    },
+    {
+     "posicao": "20<SCO>42",
+     "rotulo": {
+      "leitor_1": "<PLU>",
+      "leitor_2": "<URA>"
+     },
+     "sufixo": "R",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 47
+    },
+    {
+     "posicao": "17<VIR>24",
+     "rotulo": "<NNODE>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 48
+    },
+    {
+     "posicao": "20<LEO>37",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-3"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 49
+    },
+    {
+     "posicao": "17<VIR>26",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-4"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 50
+    },
+    {
+     "posicao": "22<LIB>53",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-5"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 51
+    },
+    {
+     "posicao": "01<ARI>25 56",
+     "rotulo": "",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 52
     }
    ]
   },
@@ -2238,322 +2517,14 @@
    },
    "posicoes": [
     {
-     "posicao": "00<ARI>18",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-10"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "00<LIB>18",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-4"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "01<PIS>37",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-9"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "01<VIR>37",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-3"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "04<AQU>19",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-8"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "04<CAN>56",
-     "rotulo": "<MOO>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "04<LEO>19",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-2"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "06<PIS>37",
-     "rotulo": "<VEN>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "06<SCO>55",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-5"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "06<TAU>55",
+     "posicao": "29<ARI>59",
      "rotulo": {
       "leitor_1": "",
       "leitor_2": "casa-11"
      },
      "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "07<ARI>22",
-     "rotulo": "<SUN>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "07<ARI>22 42",
-     "rotulo": "",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "08<VIR>09",
-     "rotulo": "<SAT>",
-     "sufixo": "R",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "08<VIR>31",
-     "rotulo": "<SAT>",
-     "sufixo": "R",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "09<AQU>15",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-8"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "09<LEO>15",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-2"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "10<GEM>20",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-12"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "10<SAG>20",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-6"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "11<LIB>43",
-     "rotulo": "<POF>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "13<ARI>18",
-     "rotulo": "<SUN>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "13<ARI>18 14",
-     "rotulo": "",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "14<ARI>43",
-     "rotulo": "<MOO>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "15<CAN>15",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-1"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "15<CAP>15",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-7"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "16<GEM>23",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-12"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "16<SAG>23",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-6"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "17<LIB>58",
-     "rotulo": {
-      "leitor_1": "<G?>",
-      "leitor_2": "<PLU>"
-     },
-     "sufixo": "R",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "17<PIS>10",
-     "rotulo": {
-      "leitor_1": "<NEP>",
-      "leitor_2": "<SNODE>"
-     },
-     "sufixo": "R",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "17<PIS>26",
-     "rotulo": {
-      "leitor_1": "<NEP>",
-      "leitor_2": "<SNODE>"
-     },
-     "sufixo": "R",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "17<VIR>10",
-     "rotulo": "<NNODE>",
-     "sufixo": "R",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "17<VIR>26",
-     "rotulo": "<NNODE>",
-     "sufixo": "R",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "18<LIB>08",
-     "rotulo": {
-      "leitor_1": "<G?>",
-      "leitor_2": "<PLU>"
-     },
-     "sufixo": "R",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "20<CAN>06",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-1"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "20<CAP>06",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-7"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "20<SAG>28",
-     "rotulo": {
-      "leitor_1": "<G?>",
-      "leitor_2": "<NEP>"
-     },
-     "sufixo": "R†",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "20<SAG>30",
-     "rotulo": {
-      "leitor_1": "<G?>",
-      "leitor_2": "<NEP>"
-     },
-     "sufixo": "R†",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "20<SCO>23",
-     "rotulo": {
-      "leitor_1": "<PLU>",
-      "leitor_2": "<URA>"
-     },
-     "sufixo": "R",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "20<SCO>33",
-     "rotulo": {
-      "leitor_1": "<PLU>",
-      "leitor_2": "<URA>"
-     },
-     "sufixo": "R",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "22<CAN>35",
-     "rotulo": "<POF>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "22<PIS>41",
-     "rotulo": "<MAR>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 1
     },
     {
      "posicao": "23<PIS>51",
@@ -2562,16 +2533,8 @@
       "leitor_2": "casa-10"
      },
      "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "23<VIR>51",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-4"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 2
     },
     {
      "posicao": "26<AQU>05",
@@ -2580,46 +2543,110 @@
       "leitor_2": "casa-9"
      },
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 3
     },
     {
-     "posicao": "26<LEO>05",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-3"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "26<PIS>19",
+     "posicao": "29<PIS>49",
      "rotulo": "<MER>",
-     "sufixo": {
-      "leitor_1": "R†",
-      "leitor_2": "R+"
-     },
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "27<PIS>22",
-     "rotulo": "<MAR>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "sufixo": "R",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 4
     },
     {
      "posicao": "29<AQU>27",
      "rotulo": "<VEN>",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 5
     },
     {
-     "posicao": "29<ARI>59",
+     "posicao": "07<ARI>22",
+     "rotulo": "<SUN>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 6
+    },
+    {
+     "posicao": "17<PIS>26",
+     "rotulo": {
+      "leitor_1": "<NEP>",
+      "leitor_2": "<SNODE>"
+     },
+     "sufixo": "R",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 7
+    },
+    {
+     "posicao": "14<ARI>43",
+     "rotulo": "<MOO>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 8
+    },
+    {
+     "posicao": "22<PIS>41",
+     "rotulo": "<MAR>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 9
+    },
+    {
+     "posicao": "10<GEM>20",
      "rotulo": {
       "leitor_1": "",
-      "leitor_2": "casa-11"
+      "leitor_2": "casa-12"
      },
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 10
+    },
+    {
+     "posicao": "04<AQU>19",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-8"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 11
+    },
+    {
+     "posicao": "15<CAN>15",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-1"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 12
+    },
+    {
+     "posicao": "15<CAP>15",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-7"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 13
+    },
+    {
+     "posicao": "22<CAN>35",
+     "rotulo": "<POF>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 14
+    },
+    {
+     "posicao": "20<SAG>30",
+     "rotulo": {
+      "leitor_1": "<G?>",
+      "leitor_2": "<NEP>"
+     },
+     "sufixo": "R†",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 15
     },
     {
      "posicao": "29<CAN>01",
@@ -2628,13 +2655,82 @@
       "leitor_1": "D†",
       "leitor_2": "D+"
      },
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 16
     },
     {
-     "posicao": "29<CAN>08",
-     "rotulo": "<JUP>",
+     "posicao": "04<LEO>19",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-2"
+     },
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 17
+    },
+    {
+     "posicao": "10<SAG>20",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-6"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 18
+    },
+    {
+     "posicao": "08<VIR>31",
+     "rotulo": "<SAT>",
+     "sufixo": "R",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 19
+    },
+    {
+     "posicao": "18<LIB>08",
+     "rotulo": {
+      "leitor_1": "<G?>",
+      "leitor_2": "<PLU>"
+     },
+     "sufixo": "R",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 20
+    },
+    {
+     "posicao": "20<SCO>33",
+     "rotulo": {
+      "leitor_1": "<PLU>",
+      "leitor_2": "<URA>"
+     },
+     "sufixo": "R",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 21
+    },
+    {
+     "posicao": "17<VIR>26",
+     "rotulo": "<NNODE>",
+     "sufixo": "R",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 22
+    },
+    {
+     "posicao": "26<LEO>05",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-3"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 23
+    },
+    {
+     "posicao": "23<VIR>51",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-4"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 24
     },
     {
      "posicao": "29<LIB>59",
@@ -2643,13 +2739,248 @@
       "leitor_2": "casa-5"
      },
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 25
     },
     {
-     "posicao": "29<PIS>49",
-     "rotulo": "<MER>",
+     "posicao": "07<ARI>22 42",
+     "rotulo": "",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 26
+    },
+    {
+     "posicao": "06<TAU>55",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-11"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 27
+    },
+    {
+     "posicao": "00<ARI>18",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-10"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 28
+    },
+    {
+     "posicao": "01<PIS>37",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-9"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 29
+    },
+    {
+     "posicao": "13<ARI>18",
+     "rotulo": "<SUN>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 30
+    },
+    {
+     "posicao": "06<PIS>37",
+     "rotulo": "<VEN>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 31
+    },
+    {
+     "posicao": "17<PIS>10",
+     "rotulo": {
+      "leitor_1": "<NEP>",
+      "leitor_2": "<SNODE>"
+     },
      "sufixo": "R",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 32
+    },
+    {
+     "posicao": "26<PIS>19",
+     "rotulo": "<MER>",
+     "sufixo": {
+      "leitor_1": "R†",
+      "leitor_2": "R+"
+     },
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 33
+    },
+    {
+     "posicao": "27<PIS>22",
+     "rotulo": "<MAR>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 34
+    },
+    {
+     "posicao": "16<GEM>23",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-12"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 35
+    },
+    {
+     "posicao": "09<AQU>15",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-8"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 36
+    },
+    {
+     "posicao": "04<CAN>56",
+     "rotulo": "<MOO>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 37
+    },
+    {
+     "posicao": "20<CAN>06",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-1"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 38
+    },
+    {
+     "posicao": "20<CAP>06",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-7"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 39
+    },
+    {
+     "posicao": "29<CAN>08",
+     "rotulo": "<JUP>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 40
+    },
+    {
+     "posicao": "20<SAG>28",
+     "rotulo": {
+      "leitor_1": "<G?>",
+      "leitor_2": "<NEP>"
+     },
+     "sufixo": "R†",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 41
+    },
+    {
+     "posicao": "09<LEO>15",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-2"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 42
+    },
+    {
+     "posicao": "16<SAG>23",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-6"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 43
+    },
+    {
+     "posicao": "08<VIR>09",
+     "rotulo": "<SAT>",
+     "sufixo": "R",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 44
+    },
+    {
+     "posicao": "11<LIB>43",
+     "rotulo": "<POF>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 45
+    },
+    {
+     "posicao": "20<SCO>23",
+     "rotulo": {
+      "leitor_1": "<PLU>",
+      "leitor_2": "<URA>"
+     },
+     "sufixo": "R",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 46
+    },
+    {
+     "posicao": "17<VIR>10",
+     "rotulo": "<NNODE>",
+     "sufixo": "R",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 47
+    },
+    {
+     "posicao": "17<LIB>58",
+     "rotulo": {
+      "leitor_1": "<G?>",
+      "leitor_2": "<PLU>"
+     },
+     "sufixo": "R",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 48
+    },
+    {
+     "posicao": "01<VIR>37",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-3"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 49
+    },
+    {
+     "posicao": "00<LIB>18",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-4"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 50
+    },
+    {
+     "posicao": "06<SCO>55",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-5"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 51
+    },
+    {
+     "posicao": "13<ARI>18 14",
+     "rotulo": "",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 52
     }
    ]
   },
@@ -2673,52 +3004,14 @@
    },
    "posicoes": [
     {
-     "posicao": "00<AQU>18",
+     "posicao": "21<TAU>16",
      "rotulo": {
       "leitor_1": "",
-      "leitor_2": "casa-7"
+      "leitor_2": "casa-11"
      },
      "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "00<LEO>18",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-1"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "07<ARI>28",
-     "rotulo": "<MAR>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "07<VIR>31",
-     "rotulo": "<SAT>",
-     "sufixo": "R",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "13<PIS>45",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-9"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "13<VIR>45",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-3"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 1
     },
     {
      "posicao": "14<ARI>13",
@@ -2727,16 +3020,25 @@
       "leitor_2": "casa-10"
      },
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 2
     },
     {
-     "posicao": "14<LIB>13",
+     "posicao": "13<PIS>45",
      "rotulo": {
       "leitor_1": "",
-      "leitor_2": "casa-4"
+      "leitor_2": "casa-9"
      },
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 3
+    },
+    {
+     "posicao": "26<ARI>03",
+     "rotulo": "<SUN>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 4
     },
     {
      "posicao": "16<PIS>47",
@@ -2745,130 +3047,22 @@
       "leitor_2": "<SNODE>"
      },
      "sufixo": "R",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "16<SAG>06",
-     "rotulo": "<MOO>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "16<VIR>47",
-     "rotulo": "<NNODE>",
-     "sufixo": "R",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "17<LIB>36",
-     "rotulo": {
-      "leitor_1": "<G?>",
-      "leitor_2": "<PLU>"
-     },
-     "sufixo": "R",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "19<AQU>57",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-8"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "19<LEO>57",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-2"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "19<SCO>56",
-     "rotulo": {
-      "leitor_1": "<PLU>",
-      "leitor_2": "<URA>"
-     },
-     "sufixo": "R",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 5
     },
     {
      "posicao": "20<PIS>20",
      "rotulo": "<POF>",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "20<SAG>20",
-     "rotulo": {
-      "leitor_1": "<G?>",
-      "leitor_2": "<NEP>"
-     },
-     "sufixo": "R",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "21<SCO>16",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-5"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "21<TAU>16",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-11"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 6
     },
     {
      "posicao": "22<PIS>11",
      "rotulo": "<VEN>",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "26<ARI>03",
-     "rotulo": "<SUN>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "26<ARI>03 59",
-     "rotulo": "",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "28<GEM>40",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-12"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "28<SAG>40",
-     "rotulo": {
-      "leitor_1": "",
-      "leitor_2": "casa-6"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "29<CAN>44",
-     "rotulo": "<JUP>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 7
     },
     {
      "posicao": "29<PIS>22",
@@ -2877,7 +3071,170 @@
       "leitor_1": "D†",
       "leitor_2": "D+"
      },
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 8
+    },
+    {
+     "posicao": "07<ARI>28",
+     "rotulo": "<MAR>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 9
+    },
+    {
+     "posicao": "28<GEM>40",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-12"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 10
+    },
+    {
+     "posicao": "19<AQU>57",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-8"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 11
+    },
+    {
+     "posicao": "29<CAN>44",
+     "rotulo": "<JUP>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 12
+    },
+    {
+     "posicao": "00<LEO>18",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-1"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 13
+    },
+    {
+     "posicao": "00<AQU>18",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-7"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 14
+    },
+    {
+     "posicao": "19<LEO>57",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-2"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 15
+    },
+    {
+     "posicao": "28<SAG>40",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-6"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 16
+    },
+    {
+     "posicao": "07<VIR>31",
+     "rotulo": "<SAT>",
+     "sufixo": "R",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 17
+    },
+    {
+     "posicao": "16<VIR>47",
+     "rotulo": "<NNODE>",
+     "sufixo": "R",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 18
+    },
+    {
+     "posicao": "17<LIB>36",
+     "rotulo": {
+      "leitor_1": "<G?>",
+      "leitor_2": "<PLU>"
+     },
+     "sufixo": "R",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 19
+    },
+    {
+     "posicao": "20<SAG>20",
+     "rotulo": {
+      "leitor_1": "<G?>",
+      "leitor_2": "<NEP>"
+     },
+     "sufixo": "R",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 20
+    },
+    {
+     "posicao": "19<SCO>56",
+     "rotulo": {
+      "leitor_1": "<PLU>",
+      "leitor_2": "<URA>"
+     },
+     "sufixo": "R",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 21
+    },
+    {
+     "posicao": "16<SAG>06",
+     "rotulo": "<MOO>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 22
+    },
+    {
+     "posicao": "13<VIR>45",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-3"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 23
+    },
+    {
+     "posicao": "14<LIB>13",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-4"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 24
+    },
+    {
+     "posicao": "21<SCO>16",
+     "rotulo": {
+      "leitor_1": "",
+      "leitor_2": "casa-5"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 25
+    },
+    {
+     "posicao": "26<ARI>03 59",
+     "rotulo": "",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 26
     }
    ]
   },
@@ -2890,22 +3247,11 @@
    ],
    "posicoes": [
     {
-     "posicao": "03<CAP>18",
-     "rotulo": "C",
-     "sufixo": "R",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "07<CAN>26",
-     "rotulo": "D",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
      "posicao": "10<GEM>03",
      "rotulo": "A",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 1
     },
     {
      "posicao": "25<ARI>56",
@@ -2914,7 +3260,22 @@
       "leitor_1": "D",
       "leitor_2": "D†"
      },
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 2
+    },
+    {
+     "posicao": "03<CAP>18",
+     "rotulo": "C",
+     "sufixo": "R",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 3
+    },
+    {
+     "posicao": "07<CAN>26",
+     "rotulo": "D",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 4
     }
    ]
   },
@@ -2929,7 +3290,8 @@
      "posicao": "13<LEO>54 49",
      "rotulo": "1 9 * <SUN>",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 1
     }
    ]
   },
@@ -2942,76 +3304,88 @@
    ],
    "posicoes": [
     {
-     "posicao": "16<SCO>20",
-     "rotulo": "H04",
+     "posicao": "27<LEO>36",
+     "rotulo": "H01",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "16<TAU>20",
-     "rotulo": "H10",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "20<ARI>05",
-     "rotulo": "H09",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "20<GEM>05",
-     "rotulo": "H11",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "20<LIB>05",
-     "rotulo": "H03",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "20<SAG>05",
-     "rotulo": "H05",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "23<CAN>50",
-     "rotulo": "H12",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "23<CAP>50",
-     "rotulo": "H06",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "23<PIS>50",
-     "rotulo": "H08",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 1
     },
     {
      "posicao": "23<VIR>50",
      "rotulo": "H02",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 2
+    },
+    {
+     "posicao": "20<LIB>05",
+     "rotulo": "H03",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 3
+    },
+    {
+     "posicao": "16<SCO>20",
+     "rotulo": "H04",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 4
+    },
+    {
+     "posicao": "20<SAG>05",
+     "rotulo": "H05",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 5
+    },
+    {
+     "posicao": "23<CAP>50",
+     "rotulo": "H06",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 6
     },
     {
      "posicao": "27<AQU>36",
      "rotulo": "H07",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 7
     },
     {
-     "posicao": "27<LEO>36",
-     "rotulo": "H01",
+     "posicao": "23<PIS>50",
+     "rotulo": "H08",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 8
+    },
+    {
+     "posicao": "20<ARI>05",
+     "rotulo": "H09",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 9
+    },
+    {
+     "posicao": "16<TAU>20",
+     "rotulo": "H10",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 10
+    },
+    {
+     "posicao": "20<GEM>05",
+     "rotulo": "H11",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 11
+    },
+    {
+     "posicao": "23<CAN>50",
+     "rotulo": "H12",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 12
     }
    ]
   },
@@ -3026,28 +3400,56 @@
    ],
    "posicoes": [
     {
-     "posicao": "01<AQU>58",
-     "rotulo": {
-      "leitor_1": "<G?>",
-      "leitor_2": "<NNODE>"
-     },
-     "sufixo": "R",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "01<LEO>58",
-     "rotulo": {
-      "leitor_1": "<PLU>",
-      "leitor_2": "<SNODE>"
-     },
-     "sufixo": "R",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "08<LEO>26",
-     "rotulo": "<JUP>",
+     "posicao": "20<GEM>05",
+     "rotulo": "casa-11",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 1
+    },
+    {
+     "posicao": "16<TAU>20",
+     "rotulo": "casa-10",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 2
+    },
+    {
+     "posicao": "20<ARI>05",
+     "rotulo": "casa-9",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 3
+    },
+    {
+     "posicao": "18<CAN>21",
+     "rotulo": "<VEN>",
+     "sufixo": "R",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 4
+    },
+    {
+     "posicao": "11<GEM>20",
+     "rotulo": {
+      "leitor_1": "<NEP>",
+      "leitor_2": "<URA>"
+     },
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 5
+    },
+    {
+     "posicao": "28<ARI>03",
+     "rotulo": "<POF>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 6
+    },
+    {
+     "posicao": "15<ARI>20",
+     "rotulo": "<MOO>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 7
     },
     {
      "posicao": "09<TAU>29",
@@ -3059,136 +3461,8 @@
       "leitor_1": "RD",
       "leitor_2": "R†"
      },
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "11<GEM>20",
-     "rotulo": {
-      "leitor_1": "<NEP>",
-      "leitor_2": "<URA>"
-     },
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "14<LEO>52",
-     "rotulo": "<SUN>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "14<LEO>52 45",
-     "rotulo": "",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "15<ARI>20",
-     "rotulo": "<MOO>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "16<SCO>20",
-     "rotulo": "casa-4",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "16<TAU>20",
-     "rotulo": "casa-10",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "18<CAN>21",
-     "rotulo": "<VEN>",
-     "sufixo": "R",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "20<ARI>05",
-     "rotulo": "casa-9",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "20<CAP>10",
-     "rotulo": "<MAR>",
-     "sufixo": "R",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "20<GEM>05",
-     "rotulo": "casa-11",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "20<LEO>11",
-     "rotulo": "<MER>",
-     "sufixo": "R",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "20<LIB>05",
-     "rotulo": "casa-3",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "20<SAG>05",
-     "rotulo": "casa-5",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "23<CAN>50",
-     "rotulo": "casa-12",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "23<CAP>50",
-     "rotulo": "casa-6",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "23<PIS>50",
-     "rotulo": "casa-8",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "23<VIR>50",
-     "rotulo": "casa-2",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "27<AQU>36",
-     "rotulo": "casa-7",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "27<LEO>36",
-     "rotulo": "casa-1",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "27<LEO>36",
-     "rotulo": "<SAT>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "28<ARI>03",
-     "rotulo": "<POF>",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 8
     },
     {
      "posicao": "29<PIS>04",
@@ -3197,7 +3471,133 @@
       "leitor_2": "<NEP>"
      },
      "sufixo": "R",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 9
+    },
+    {
+     "posicao": "23<CAN>50",
+     "rotulo": "casa-12",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 10
+    },
+    {
+     "posicao": "23<PIS>50",
+     "rotulo": "casa-8",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 11
+    },
+    {
+     "posicao": "01<LEO>58",
+     "rotulo": {
+      "leitor_1": "<PLU>",
+      "leitor_2": "<SNODE>"
+     },
+     "sufixo": "R",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 12
+    },
+    {
+     "posicao": "08<LEO>26",
+     "rotulo": "<JUP>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 13
+    },
+    {
+     "posicao": "14<LEO>52",
+     "rotulo": "<SUN>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 14
+    },
+    {
+     "posicao": "20<LEO>11",
+     "rotulo": "<MER>",
+     "sufixo": "R",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 15
+    },
+    {
+     "posicao": "27<LEO>36",
+     "rotulo": "casa-1",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 16
+    },
+    {
+     "posicao": "27<AQU>36",
+     "rotulo": "casa-7",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 17
+    },
+    {
+     "posicao": "27<LEO>36",
+     "rotulo": "<SAT>",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 18
+    },
+    {
+     "posicao": "01<AQU>58",
+     "rotulo": {
+      "leitor_1": "<G?>",
+      "leitor_2": "<NNODE>"
+     },
+     "sufixo": "R",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 19
+    },
+    {
+     "posicao": "23<VIR>50",
+     "rotulo": "casa-2",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 20
+    },
+    {
+     "posicao": "23<CAP>50",
+     "rotulo": "casa-6",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 21
+    },
+    {
+     "posicao": "20<CAP>10",
+     "rotulo": "<MAR>",
+     "sufixo": "R",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 22
+    },
+    {
+     "posicao": "20<LIB>05",
+     "rotulo": "casa-3",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 23
+    },
+    {
+     "posicao": "16<SCO>20",
+     "rotulo": "casa-4",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 24
+    },
+    {
+     "posicao": "20<SAG>05",
+     "rotulo": "casa-5",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 25
+    },
+    {
+     "posicao": "14<LEO>52 45",
+     "rotulo": "",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 26
     }
    ]
   },
@@ -3210,76 +3610,88 @@
    ],
    "posicoes": [
     {
-     "posicao": "27<AQU>36",
-     "rotulo": "H07",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "27<ARI>36",
-     "rotulo": "H09",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "27<CAN>36",
-     "rotulo": "H12",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "27<CAP>36",
-     "rotulo": "H06",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "27<GEM>36",
-     "rotulo": "H11",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
      "posicao": "27<LEO>36",
      "rotulo": "H01",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "27<LIB>36",
-     "rotulo": "H03",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "27<PIS>36",
-     "rotulo": "H08",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "27<SAG>36",
-     "rotulo": "H05",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "27<SCO>36",
-     "rotulo": "H04",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "27<TAU>36",
-     "rotulo": "H10",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 1
     },
     {
      "posicao": "27<VIR>36",
      "rotulo": "H02",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 2
+    },
+    {
+     "posicao": "27<LIB>36",
+     "rotulo": "H03",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 3
+    },
+    {
+     "posicao": "27<SCO>36",
+     "rotulo": "H04",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 4
+    },
+    {
+     "posicao": "27<SAG>36",
+     "rotulo": "H05",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 5
+    },
+    {
+     "posicao": "27<CAP>36",
+     "rotulo": "H06",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 6
+    },
+    {
+     "posicao": "27<AQU>36",
+     "rotulo": "H07",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 7
+    },
+    {
+     "posicao": "27<PIS>36",
+     "rotulo": "H08",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 8
+    },
+    {
+     "posicao": "27<ARI>36",
+     "rotulo": "H09",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 9
+    },
+    {
+     "posicao": "27<TAU>36",
+     "rotulo": "H10",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 10
+    },
+    {
+     "posicao": "27<GEM>36",
+     "rotulo": "H11",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 11
+    },
+    {
+     "posicao": "27<CAN>36",
+     "rotulo": "H12",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 12
     }
    ]
   },
@@ -3292,76 +3704,88 @@
    ],
    "posicoes": [
     {
-     "posicao": "20<AQU>30",
-     "rotulo": "H10",
+     "posicao": "20<TAU>30",
+     "rotulo": "H01",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "20<ARI>30",
-     "rotulo": "H12",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "20<CAN>30",
-     "rotulo": "H03",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "20<CAP>30",
-     "rotulo": "H09",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 1
     },
     {
      "posicao": "20<GEM>30",
      "rotulo": "H02",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 2
+    },
+    {
+     "posicao": "20<CAN>30",
+     "rotulo": "H03",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 3
     },
     {
      "posicao": "20<LEO>30",
      "rotulo": "H04",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "20<LIB>30",
-     "rotulo": "H06",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "20<PIS>30",
-     "rotulo": "H11",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "20<SAG>30",
-     "rotulo": "H08",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "20<SCO>30",
-     "rotulo": "H07",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
-    },
-    {
-     "posicao": "20<TAU>30",
-     "rotulo": "H01",
-     "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 4
     },
     {
      "posicao": "20<VIR>30",
      "rotulo": "H05",
      "sufixo": "",
-     "estado": "lido-duas-vezes"
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 5
+    },
+    {
+     "posicao": "20<LIB>30",
+     "rotulo": "H06",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 6
+    },
+    {
+     "posicao": "20<SCO>30",
+     "rotulo": "H07",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 7
+    },
+    {
+     "posicao": "20<SAG>30",
+     "rotulo": "H08",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 8
+    },
+    {
+     "posicao": "20<CAP>30",
+     "rotulo": "H09",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 9
+    },
+    {
+     "posicao": "20<AQU>30",
+     "rotulo": "H10",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 10
+    },
+    {
+     "posicao": "20<PIS>30",
+     "rotulo": "H11",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 11
+    },
+    {
+     "posicao": "20<ARI>30",
+     "rotulo": "H12",
+     "sufixo": "",
+     "estado": "lido-duas-vezes",
+     "ordem_de_leitura": 12
     }
    ]
   }

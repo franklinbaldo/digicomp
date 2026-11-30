@@ -83,6 +83,7 @@ O pedido é pequeno e específico: fotos legíveis da placa, uma impressão com 
 | M0 | Concluído: [F19](sources.md) e [índice de páginas](manual-1978-indice.md) |
 | M1 | Concluído pelo critério revisto em 30/11/2026: [especificação operacional](especificacao/README.md) com grau em cada item, [segunda leitura](especificacao/segunda-leitura.md) das 83 pendências (46 resolvidas, 15 inconsistências do manual, 25 sem resposta no manual, 4 ainda incertas) e quatro [hipóteses de trabalho](especificacao/hipoteses-de-trabalho.md) rotuladas |
 | M2 | Primeira versão concluída: [corpus de referência](corpus-de-referencia.md) com 424 posições de fac-símiles de impressora, 421 lidas de forma idêntica por dois leitores independentes, partição fixada antes das leituras. Segunda versão pendente: matrizes de aspectos e saídas de busca de trânsitos |
-| M3 | Próximo |
-| M4–M5 | Não iniciados |
+| M3 | Concluído: [pré-registro](m3-pre-registro.md) commitado antes dos cálculos e [resultados](m3-resultados.md). Longitude aparente, nodo verdadeiro, Placidus por semiarcos; holdout passa em 21 de 21 posições. Escala de tempo indecidida pela regra; regra de arredondamento dos planetas inferida |
+| M4 | Próximo |
+| M5 | Não iniciado |
 | M6 | Aguarda decisão do mantenedor |
