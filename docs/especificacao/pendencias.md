@@ -23,6 +23,8 @@ Resolução tentada: segunda leitura a 400–600 dpi sobre scans de 300 dpi nati
 
 ## B. Itens inferidos de que a especificação depende
 
+Estes quatro itens são as [hipóteses de trabalho](hipoteses-de-trabalho.md) H1 a H4 (C02, C04, C10 e N01, nessa ordem). Ficam aqui só como referência cruzada; o tratamento de cada um está naquele documento.
+
 | ID | Folha | Inferência e estado |
 | --- | --- | --- |
 | C02 | 194, 265, 353, 355, 357–358 | Último token do cabeçalho = formato numérico ativo. Nenhuma página o diz; `60B` nunca visto impresso. Ver [impressora](impressora.md). |

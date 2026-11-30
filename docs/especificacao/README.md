@@ -2,7 +2,7 @@
 type: Documento
 title: "Especificação operacional do DR-70 (marco M1)"
 description: "Apresentação da especificação operacional do DR-70 extraída do manual de 1978: grau de evidência, convenção de páginas, legenda de glifos e lista das partes."
-timestamp: 2026-11-29T23:30:00-04:00
+timestamp: 2026-11-30T00:10:00-04:00
 estado: provisorio
 ---
 
@@ -27,7 +27,9 @@ Os 83 itens da lista de pendências da primeira leitura passaram por uma segunda
 
 Nada foi acrescentado por conhecimento astronômico ou geral.
 
-O texto que não traz a nota "conferido em segunda leitura" vem de leitura de passagem única. O critério de parada do M1 ("nenhum item inferido") ainda não foi atingido: os itens inferidos que restam, os incertos e as respostas parciais estão em [pendências](pendencias.md).
+O texto que não traz a nota "conferido em segunda leitura" vem de leitura de passagem única.
+
+O que o manual declara e o que o projeto infere ficam separados. As quatro inferências de que a especificação depende estão em [hipóteses de trabalho](hipoteses-de-trabalho.md), cada uma com o que se sabe, o que se infere e o que a confirmaria ou derrubaria. As leituras incertas e as respostas parciais continuam em [pendências](pendencias.md).
 
 ## Graus usados
 
@@ -82,5 +84,6 @@ Sequências de teclas aparecem como `[KEY]`, com a legenda da tecla em inglês.
 10. [Precisão e limites](precisao-e-limites.md): exatidão e faixas declaradas, limites de latitude das casas, tempos declarados.
 11. [Segunda leitura](segunda-leitura.md): resultado da segunda leitura independente, item a item.
 12. [Pendências](pendencias.md): o que continua aberto depois da segunda leitura.
+13. [Hipóteses de trabalho](hipoteses-de-trabalho.md): as quatro inferências de que a especificação depende, separadas do que o manual declara.
 
 As partes 1–2, 5–6 e 8–9 foram divididas por responsabilidade para respeitar o limite de tamanho de arquivo do projeto.
