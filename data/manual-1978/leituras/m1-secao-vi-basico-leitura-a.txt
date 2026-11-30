@@ -1,0 +1,197 @@
+# DR-70 manual notes: Section VI "The Basics", pdf pages 76-89 (printed VI-01 to VI-14)
+
+Source: scanned page images only. Typeset text is a typewriter-style face. Key pictures are drawn boxes; display pictures are drawn boxes. Horoscope wheel and aspectarians are hand-lettered drawings. No handwritten owner annotations were seen on these pages (only scan specks and binder-hole shadows). Section A/B/C numbering below follows the manual.
+
+## 1. PAGES
+
+| pdf | printed | content |
+|---|---|---|
+| 76 | VI-01 | Section VI intro (natal chart, secondary progressions, transits); A. How To Cast A Natal Chart; power-on; Alan Leo data; CE note; Step one: DATE entry key sequence |
+| 77 | VI-02 | Display of date; Step two TIME; Step three LAT; Step four LONG; notes on south/east; printer pointer |
+| 78 | VI-03 | Step five houses (house dial PLACID, HOUSE 1 ENTER, auto-enter); Step six planets begin (Sun) |
+| 79 | VI-04 | Moon display; auto-entry order and lights; R/SR/SD lights; finished natal wheel (drawing) |
+| 80 | VI-05 | Step seven aspects: SCAN; Sun-Moon; auto-entry; aspect-type numbers; orb cold-start 10 |
+| 81 | VI-06 | Natal aspectarian (drawing); B. Secondary progressions: Step one SEC |
+| 82 | VI-07 | SEC Step two DATE 8.7.1895; Step three houses; Step four planets |
+| 83 | VI-08 | 2) aspects to natal: ORB 1, ORB RECL, SCAN between SEC and NATAL |
+| 84 | VI-09 | Progressed-vs-natal aspectarian (drawing); C. Transits: Step one C2 |
+| 85 | VI-10 | Transit steps two to five: NATAL, DATE, TIME 12.00, Sun |
+| 86 | VI-11 | 2) Examining transits (a) to natal chart: C1 NATAL SUN, SCAN |
+| 87 | VI-12 | Transit-vs-natal aspectarian (drawing); (b) transits to secondary progressions, step one |
+| 88 | VI-13 | First transit-to-progression answer; transit-vs-progressed aspectarian (drawing) |
+| 89 | VI-14 | "For Details on the Procedures in this Section" reference list |
+
+## 2. KEYS AND CONTROLS (as named on these pages)
+
+Key sequences are shown with boxed caps. Shift state is written beside each sequence by the manual.
+
+- Power: "plug DR-70 into any standard 110 volt outlet. Then insert the key into its slot at the rear of the right panel. Turn it clockwise: you will hear the hum of DR-70's cooling fan. If you don't hear the fan, check to see if the machine is properly plugged in." (p76)
+- Power-on state: "Once the fan is on, DR-70 is all set to cast a natal horoscope in the tropical (classical geocentric) zodiac." (p76)
+- CE: "CE key in the upper section of the right column of the keyboard"; use after a wrong key: "press the CE key ... then begin the entry again with the proper keys. If there is still a problem, refer to section V." (p76)
+- Shift key: "(lower left on the keyboard) should be in its normal (unlighted) position. If it is not, press it once: the light will go out as the key returns to its normal position." (p76). "press the shift key down: it will light and lock in place." (p78). Manual states "shift normal" or "shift lighted"; for C2 "(shift in either position)" (p84).
+- DATE (cap "DATE"): unshifted, used with digits, "." and ENTER (p76, p77, p82, p85).
+- TIME (cap "TIME"): unshifted (p77, p85).
+- LAT (cap "LAT"): unshifted (p77).
+- LONG (cap "LONG"): unshifted (p77).
+- ENTER (cap "ENTER"): ends each entry; alone ("ENTER only") it "Auto-Enters", advancing to next cusp/planet/aspect (p78, p79, p80, p84).
+- Digit keys 0-9 and "." key: drawn as boxes (p76-77).
+- "SE": "coordinate-modifier key SE" (typed "SE" in the text; cap shown only in text, no key picture). Needed for south latitude and east longitude. Details "section XV, pages 01-02" (p77).
+- HOUSE (cap "HOUSE"): unshifted, with "1" and ENTER generates house cusps (p78, p82).
+- House dial: "(above the left-hand side of the keyboard)", position "PLACID" selects Placidus (p78); "leave the house dial set to Placidus" (p82).
+- Planet keys (shift lighted): Sun key drawn as circle with dot, <SUN> (p78); Moon key <MOO> drawn in SCAN example (p80). Other planet keys not shown as pictures on these pages, only in the text list: "Mercury, Venus, Mars, Jupiter, Saturn, Uranus, Neptune, Pluto, Dragon's Head" (p79).
+- Planet lights: "The appropriate planet lights ( <MER> - <NNODE> ) will be illuminated to indicate the planet whose position is being displayed." (p79) (glyph range as drawn: Mercury glyph to node glyph).
+- R, SR, SD lights: "R, SR, SD, etc., lights will appear to the right of the number register when the displayed planet is retrograde, stationary retrograde, stationary direct, etc. Review section IV-G if necessary for the meaning of these lights." (p79)
+- Number register: display; sign glyph shown above its left part; entry-complete mark: a small corner mark at the left top of the register (drawn like a "Gamma/corner" bracket) "appears in the left-hand corner of the number register" when date entry is complete (p77, p82). (The manual's text refers to it with that corner symbol.)
+- SCAN (cap "SCAN"): "high-speed report of major and minor aspects" (p80). "Of the three aspect functions on DR-70, we will use SCAN." (p80). Other two not named here.
+- ORB (cap "ORB"): unshifted: "ORB 1 ENTER" sets orb 1; "ORB "n" ENTER" sets to n (p83). "This orb may be set to any number from 0-360°." (p83).
+- RECL (cap "RECL"): "ORB RECL" (shift normal) "To display the current value of the orb key" (p83).
+- SEC (cap "SEC"): shift lighted: selects chart type secondary progressions: "(shift lighted) SEC" (p81).
+- NATAL (cap "NATAL"): shift lighted: selects natal chart type (p85, p86).
+- C1, C2 (caps "C1", "C2"): chart number keys. "C2 ... The C1 light goes out; the C2 light comes on." (p84, shift in either position). "Chart Two must be used."
+- C1, C2, NATAL, SEC lights: lights that show chart number and chart type; in SCAN they are constant (first-named chart) or blinking (second-named): see section 4.
+- Lights named: C1, C2, NATAL, SEC, sun/moon/planet lights, R, SR, SD (p79, p83, p86, p88).
+- Printer: "If working with a printer, proceed immediately to section XIX. If working without a printer, go on to step five." (p77)
+
+Counts (this section): about 20 distinct keys/controls/lights named (DATE, TIME, LAT, LONG, ENTER, CE, SHIFT, SE, HOUSE, house dial, SCAN, ORB, RECL, SEC, NATAL, C1, C2, planet keys, digits/point, power key). Planet-light group and R/SR/SD lights counted as groups.
+
+## 3. INPUT CONVENTIONS
+
+- Date: "DATE 8 . 7 . 1 8 6 0 ENTER" for "August 7, 1860": order month . day . four-digit year, "." as separator, four digit year (p76). Display "8.7.1860" (p77). Second example "DATE 8 . 7 . 1 8 9 5 ENTER" (p82, p85). No leading zeros used for month and day. Shift normal.
+- Time: "TIME 5 . 5 1 . 3 5 ENTER" for 5:51:35 A.M. Order hours . minutes . seconds, "." separator; display "5.51.35" (p77). No A.M./P.M. key shown. "Give DR-70 the adjusted* time"; "Alan Leo's birth time is a rare case: it requires no adjustment." Footnote: "The vast majority of birth times require adjustments. Before applying the example to charts of your own, consult pages 03-06 of section VII." (p77). Transit time "TIME 1 2 . 0 0 ENTER", "We will use GMT Noon", display not shown (p85). So two groups (hours.minutes) accepted for time; seconds omitted there.
+- Latitude: "LAT 5 1 . 2 9 . 3 0 ENTER" for 51°29'30" North. Order degrees . minutes . seconds; display "51.29.30" (p77). North needs no modifier (no key pressed). "If the latitude of birth is south, coordinate-modifier key SE must be included in the latitude entry. See section XV, pages 01-02" (p77).
+- Longitude: "LONG 0 . 0 . 3 0 ENTER" for 0°0'30" West. Display "0.0.30" (p77). West needs no modifier. "If the longitude of birth is east, coordinate-modifier key SE must be included in the longitude entry. See section XV, pages 01-02" (p77). (The manual says the modifier is "SE" for both south and east; where it is pressed in the sequence is not stated here.)
+- Longitude range/units: not stated; only degrees.minutes.seconds shown. Time-zone entry: not on these pages; "adjusted time" refers to section VII (p77).
+- Chart reuse: "Steps two through five of the natal chart construction need not be repeated. Unless otherwise directed by the user, DR-70 will use the same time, latitude and longitude as was entered for the natal chart." (p82)
+- Transits: "Latitude and longitude entries are not required. House cusps are not a matter of concern. We are interested only in the positions of the planets in the zodiac." (p85)
+- Orb: "ORB 1 ENTER" displays "1.00" on recall (p83). Range "0-360°". Display of 1 "appears in the left of the number register when the entry is complete" (the corner mark; p83).
+- House: "HOUSE 1 ENTER" yields Ascendant first (p78). Cusp numbers 2-12 shown as the number "2" etc. preceding the position (p78).
+- Display of positions: sign glyph above register; house cusp "6 17.07" = sign number, degrees.minutes (p78); planet "5.14.52.45" = sign number . degrees . minutes . seconds (p78). Aspect "-120 0.28" = aspect angle, orb as degrees.minutes (p80: 0.28 means 28'; 5.18 means 5°18'). Minus means "short of exact" (p80).
+- Sign numbers as stated: Leo = "the fifth sign" (p78); Aries = "the first sign" (p79); Virgo displayed as 6 (p78, p82).
+
+## 4. BEHAVIOUR RULES
+
+1. After power-on the machine is set for tropical geocentric natal chart (p76).
+2. Wrong key: CE then re-enter (p76).
+3. Date entry complete when corner mark appears; "If [mark] does not appear within a few seconds, did you press ENTER ? If you did, and [mark] still does not appear, make the entry again." (p77)
+4. House cusps "In a few seconds" after HOUSE 1 ENTER (p78). First cusp is the Ascendant; "ENTER only" advances 2 to 12 (p78). Each cusp preceded by its number.
+5. Planets: shift lighted, Sun key, ENTER; then ENTER advances through "Mercury, Venus, Mars, Jupiter, Saturn, Uranus, Neptune, Pluto, Dragon's Head"; Moon shown first (after Sun) (p78-79).
+6. Planet lights illuminated for the displayed planet; R, SR, SD lights to right of register (p79).
+7. SCAN: shows aspects within the orb; "cold-start" orb is ten degrees: "At present, we are working with DR-70's "cold-start" orb setting of ten degrees." (p80). "DR-70 will advance through the standard aspect triangle to the next aspect within ten degrees of exact." (p80) "Continue to press the ENTER key until "End" appears on the display." (p80)
+8. Aspect display: first number = type of aspect (30 = semi-sextile, 45 = semi-square, 60 = sextile, 0 = conjunction, 120 = trine), second number the orb; "If a minus sign appears, the aspect is short of exact." (p80)
+9. Orb may be user-defined 0-360° (p80, p83). Orb can be recalled with ORB RECL (p83).
+10. SCAN with two charts: "DR-70 will search for aspects within one degree of exact between the two charts. It will stop only when it finds an aspect within the specified orb." (p83) Constant light = progressed chart planet (first named); blinking light = natal chart planet; "If only one planet light is illuminated, the same planet is involved from both charts." (p83-84)
+11. Chart number keys: C2 turns C1 light off, C2 on (p84). NATAL/SEC chart types set after C-number (p85).
+12. Recalling chart: "C1 NATAL SUN ENTER": "Allow 10-15 seconds for the position of the natal Sun to be displayed"; "Chart One, Natal contents are re-activated." (p86). "C1 SEC SUN ENTER": "Allow approximately ten seconds" (p87-88).
+13. Timing: transit SCAN to progressions: "Allow approximately fifteen seconds for the first transit to be displayed" (p88).
+14. Transits "may be calculated without actually displaying the positions of the transiting planets." (p85)
+15. Orb 1 setting "is still appropriate" for the transit scans (p86): aspects up to the value displayed.
+16. Precision claims: not stated in these pages.
+17. Date range: not stated in these pages. Dates used: 1860 and 1895.
+18. Error conditions: only the "did you press ENTER" advice (p77).
+
+## 5. WORKED EXAMPLES
+
+Native data (typeset, p76): Native Alan Leo; Birthplace Westminster, England; Date August 7, 1860; Time 5:51:35 A.M.; Latitude 51°29'30" North; Longitude 0°0'30" West. Displays below are drawings of the display (p77-p79, p82-p88); aspectarians and wheel are hand-lettered drawings.
+
+A. Natal chart (shift normal then lighted)
+1. [DATE][8][.][7][.][1][8][6][0][ENTER] (shift normal) -> "8.7.1860" (p76-77)
+2. [TIME][5][.][5][1][.][3][5][ENTER] -> "5.51.35" (p77)
+3. [LAT][5][1][.][2][9][.][3][0][ENTER] -> "51.29.30" (p77)
+4. [LONG][0][.][0][.][3][0][ENTER] -> "0.0.30" (p77)
+5. House dial PLACID; [HOUSE][1][ENTER] (shift normal) -> <LEO> "5 27.36" (Ascendant, 27°36' Leo) (p78). [ENTER] -> "2" then <VIR> "6 17.07" (p78). Cusps 3-12 not shown on display in text.
+6. (shift lighted) [<SUN>][ENTER] -> <LEO> "5.14.52.45" (p78). [ENTER] -> <ARI> "1 15.20" (Moon) (p79). Further planets by ENTER; the displays of Mercury through Dragon's Head not shown in text.
+7. Wheel drawing (p79). Cusps as lettered: 1 <LEO> 27.36 (left, Asc); next cusps going round, labels: <VIR> 17.07; <LIB> 12.46; <SCO> 16.20; <SAG> 25.15; <CAP> 30.00; <AQU> 27.36; <PIS> 17.07 (partly cut, read "17 0?"); <ARI> 12.46; <TAU> 16.20; <GEM> 25.15; <CAN> 30.00. Planets: <PLU> 9.30 SR; <MOO> 15.21; <NEP> 29.03 R; <URA> 11.20; <VEN> 18.21 R and S/D stacked; <JUP> 8.25; <SUN> 14.53; <MER> 20.11 R; <SAT> 27.35; node glyph (south, 1.57); <NNODE> 1.57 R; <MAR> 20.11 R. (see UNCERTAIN.)
+8. SCAN: (shift lighted) [<SUN>][SCAN][<MOO>][ENTER] -> "-120 0.28" (Sun, Moon lights). Text: "trine ... orb of 28' ... short of exact" (p80). [ENTER] -> Sun and Mercury lights, "0 5.18" (conjunction 5°18' wide) (p80).
+9. Natal aspectarian (p81, drawing of a triangle; each cell = aspect glyph above orb; column heads <SUN> <MOO> <MER> <VEN> <MAR> <JUP> <SAT> <URA> <NEP> <PLU> <NNODE>; rows go down in the order Moon, Mercury, ..., node, i.e. row k pairs with columns 1..k). Cells left to right, (blank) = empty cell:
+ - row 1: -△ 0.28
+ - row 2: ☌ 5.18 | △ 4.51
+ - row 3: -⊻ 3.28 | □ 3.00 | ⊻ 1.50
+ - row 4: ⊼ 5.18 | -□ 4.50 | -⊼ 0.01 | -☍ 1.50
+ - row 5: ☌ 6.27 | -△ 6.55 | (blank) | -⊻ 9.55 | (blank)
+ - row 6: (blank) | -Q 2.45 | ☌ 7.25 | ⊻ 9.15 | -⊼ 7.25 | (blank)
+ - row 7: ✱ 3.33 | →✱ 4.01 | ✱ 8.51 | ⊻ 7.01 | -⊼ 8.51 | →✱ 2.54 | Q 4.16
+ - row 8: Q 0.49 | (blank) | -⊼ 8.53 | (blank) | ✱ 8.53 | △ 9.22 | -⊼ 1.28 | Q 0.16
+ - row 9: □ 5.24 | -⊻ 5.51 | (blank) | ✱ 8.52 | (blank) | -□ 1.03 | (blank) | ⊻ 1.51 | -∠ 4.35
+ - row 10: (blank) | Q 1.22 | (blank) | (blank) | (blank) | -☍ 6.27 | ⊼ 4.22 | △ 9.22 | →✱ 2.54 | □ 7.31
+ The text says "We have included all the aspects that appear on the display" (p81). Glyph meanings are not defined on these pages beyond p80; glyphs are transcribed by appearance only.
+
+B. Secondary progressions for August 7, 1895 (p81-p84)
+1. (shift lighted) [SEC] (p81)
+2. (shift normal) [DATE][8][.][7][.][1][8][9][5][ENTER] (p82)
+3. (shift normal) [HOUSE][1][ENTER] -> <VIR> "6 21.17" progressed Ascendant (p82). Remaining cusps by [ENTER].
+4. (shift lighted) [<SUN>][ENTER] -> <VIR> "6.18.40.44" (p82). Remaining planets by [ENTER].
+5. (shift normal) [ORB][1][ENTER] ("appears in the left of the number register"); [ORB][RECL] -> "1.00" (p83).
+6. (shift lighted) [SEC][<SUN>][SCAN][NATAL][<SUN>][ENTER] (p83). First result: <SUN> <VEN> lights, "60 0.20" (sextile, progressed Sun to natal Venus, 20') (p83). Then ENTER until "End" (p84).
+7. Aspectarian rows natal, columns secondary progressed (p84, drawing):
+ - row <MOO>/col <JUP>: △ 0.33
+ - row <VEN>: col <SUN> ✱ 0.20; col <MER> -S(stationary-like glyph) 0.44
+ - row <JUP>: col <MER> ⊻ 0.37; col <PLU> -□ 0.52
+ - row <SAT>: col <NEP> -⊼ 0.39
+ - row <URA>: col <URA> ☌ 0.41
+ - row <NEP>: col <URA> Q 0.57; col <NEP> ☌ 0.49
+ - row <PLU>: col <MER> -△ 0.26; col <PLU> ☌ 0.11
+ - row <NNODE>: col <SAT> -⊼ 0.03; col <NNODE> ☌ 0.55
+
+C. Transits for August 7, 1895 (p84-p88)
+1. [C2] (shift either) -> C1 light out, C2 on (p84)
+2. (shift lighted) [NATAL] (p85)
+3. (shift normal) [DATE][8][.][7][.][1][8][9][5][ENTER] (p85)
+4. (shift normal) [TIME][1][2][.][0][0][ENTER] "GMT Noon" (p85)
+5. (shift lighted) [<SUN>][ENTER] -> <LEO> "5.14.41.14" (p85)
+6. Natal recall: (shift lighted) [C1][NATAL][<SUN>][ENTER] -> <LEO> "5.14.52.45" after 10-15 seconds (p86)
+7. (shift lighted) [C2][NATAL][<SUN>][SCAN][C1][NATAL][<SUN>][ENTER] -> "0 0.12" (Sun light only) "within 12' of a conjunction" (p86). [ENTER] -> <SUN><MOO> lights, "- 120 0.39" (C1, NATAL, <MOO> blinking) (p86). Then to "End".
+8. Aspectarian transiting (columns) vs natal (rows) (p87, drawing):
+ - row <MOO>: col <SAT> -⊼ 0.33; col <NEP> ✱ 0.51
+ - row <VEN>: col <MOO> □ 0.57; col <VEN> △ 0.08
+ - row <MAR>: col <NNODE> ∠ 0.43
+ - row <JUP>: col <MAR> △ 1.00; col <JUP> ☌ 0.42; col <NEP> S-glyph 0.49
+ - row <SAT>: col <NEP> -Q 0.35
+ - row <URA>: col <PLU> ☌ 0.01
+ - row <NEP>: col <PLU> Q 0.17
+ - row <PLU>: col <MAR> ⊼ 0.04
+ - row <NNODE>: col <NEP> -Q-square 0.47
+9. Transits to progressions: (shift lighted) [C1][SEC][<SUN>][ENTER] -> <VIR> "6.18.40.41" after about ten seconds (p87-88). Then [C2][NATAL][<SUN>][SCAN][C1][SEC][<SUN>][ENTER]; after about fifteen seconds first answer: <SUN><MER> lights, "- 45 0.02" (C1, SEC, <MER> blinking; C2, NATAL, <SUN> constant); "transiting Mercury is within 2' of an exact semisquare with Mr. Leo's progressed Sun" (p88).
+10. Aspectarian transiting (columns) vs secondary progressed (rows) (p88, drawing):
+ - row <SUN>: col <VEN> →✱ 0.12 (with minus)
+ - row <MOO>: col <URA> -△ 0.28
+ - row <MER>: col <MAR> □ 0.23
+ - row <VEN>: col <SUN> -⊼ 0.18
+ - row <MAR>: col <URA> ✱ 0.14
+ - row <JUP>: col <SAT> □ 0.01; col <NEP> -→✱ 0.18
+ - row <SAT>: col <MOO> -Q-square 0.23
+ - row <URA>: col <PLU> ☌ 0.40
+ - row <PLU>: col <MAR> -⊼ 0.08
+ - row <NNODE>: col <VEN> Q 0.35; col <MAR> S-glyph 0.12; col <NEP> Q-square 0.08
+
+## 6. OPEN QUESTIONS (not defined here)
+
+- Orb value shown "5.18" etc. as degrees.minutes; the stated "0.28 ... 28'" supports this (p80).
+- Time-zone/adjusted-time procedure: "pages 03-06 of section VII" (p77).
+- Coordinate-modifier "SE" key usage and cap: section XV pp. 01-02 (p77); parallels XV p. 07 (p89).
+- Printer procedure: section XIX (p77).
+- Reset/CE and error handling: section V (p76).
+- R/SR/SD light meanings: section IV-G (p79).
+- Other two aspect functions (besides SCAN): not named (p80).
+- Aspect glyph meanings: not tabulated on these pages.
+- Reference list p89: Natal chart Section I p.02 (definition); Construction VII; Auto-Enter IX; Aspects VIII and X; Secondary progressions Section I p.02 (definition); Construction XII; Comparison with natal XIV; Transits: Construction XIV p.13; Comparison with natal XIV p.13; Comparison with Secondary XIV p.17; Further analysis: Midpoints VIII p.03; Arabian Parts VIII p.04; Cluster analysis XI; Harmonics XVI; Parallels XV p.07. Intro p76 refers to "Reference List on page VI-14".
+- Sign number to cusp numbering displayed vs sign in cusp "6": Virgo (p78) consistent with "sixth sign" style but the manual says only "fifth sign: Leo" and "first sign: Aries".
+- How orb is set to "n": key marked with quotes "n" (p83), meaning of the key is a digit number.
+- What happens on omission of seconds in TIME: example on p85 omits seconds; no rule stated.
+- Whether first displayed planet after Sun is Moon: yes by example on p79 ("appears ... natal Moon"), though text list starts with Mercury.
+
+## 7. UNCERTAIN
+
+1. p79 wheel: Moon lettered "15 21", but display example on same page says "1 15.20" (15°20'). Discrepancy within the manual; left as-is.
+2. p79 wheel: Mercury and Mars both read "20 11" (Mercury R 20.11, Mars R 20.11). Both read at 400 dpi; not confident they are identical values.
+3. p79 wheel: Pisces/8th cusp label cut by the page edge, reads "17 0?" (alternatives 17.07). Aquarius cusp reads "27 36".
+4. p79 wheel: Venus has "R" and a small stacked "S" over "D"; Pluto "SR"; Neptune "R"; node glyph pair with "R" on one only. Glyph for the south-node-like symbol at "1 57" without R: unsure whether the manual intends it as a labelled point.
+5. p79: the 6th cusp glyph (left, "30 00") drawn like a Cancer glyph; 12th cusp like Cancer; read sign names as above only by glyph resemblance; the cusp sign list in A.7 is read from glyphs.
+6. p81, p84, p87, p88 aspectarians: aspect glyph identification (several small variants: ⊼, ⊻, ∠, Q with bar, "→✱", "S" with bars). Orb numerals readable but "0.01" vs "0.0I", "8.51" vs "8.53", "9.22", "0.16" could vary by one digit. Specific doubts: p81 Moon-Venus? "-Q 2.45"; p81 Jupiter col "-☍ 6.27" and Venus "-☍ 1.50" read as opposition-looking glyph; p81 "0.01" Mercury-Venus? cell. Cell positions in p81 triangle taken from layout, glyphs as seen.
+7. p84 aspectarian: "0.11" (Pluto-Pluto) could read 0.1I; "0.57" Neptune-Uranus.
+8. p87: Jupiter row "△ 1.00" is at the one-degree boundary; digits read as 1.00.
+9. p86/p87/p88 consistency: text says first transit scan result "0 0.12" and "- 120 0.39", but p87 grid shows no entries at Sun/Sun or Sun/Moon cells; and text on p88 gives "- 45 0.02" for Sun-Mercury but p88 grid has no such cell (Sun row has only "→✱ 0.12" at Venus). Text/grid disagreement recorded, not resolved.
+10. p82 progressed Sun "6.18.40.44" vs p88 "6.18.40.41". Both read at normal and enlarged scan resolution; last digit "4"/"1" is as printed in each place.
+11. p85 "5.14.41.14" Sun transit: digits read at normal resolution only.
+12. p77: the SE modifier is written as "SE" (twice); cap text not seen as a key picture.
+13. p80: "1.50 ... 5.18" etc. in text read at normal scan resolution; "Sun-Mercury conjunction 5.18 wide" read as "5°18'".
+14. The corner mark symbol shown at left of register on p77/p82/p83: transcribed as "corner mark"; not named in the text.
