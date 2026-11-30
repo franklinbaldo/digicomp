@@ -1,0 +1,294 @@
+# DR-70 PRIMER transcription (Digicomp Research Corporation, (c) 1978)
+
+Conventions: [KEY] = boxed key. "pdf" = PDF page, "pr" = printed page number. Sign glyphs as <ARI> <TAU> <GEM> <CAN> <LEO> <VIR> <LIB> <SCO> <SAG> <CAP> <AQU> <PSC>. Planet glyph names in {braces}, e.g. {SUN} {MOON} {MERC} {VEN} {MARS} {JUP} {SAT} {URA} {NEP} {PLU} {NODE}. Text in "quotes" is literal. Nothing has been computed or corrected. "┌" is the small top-left bracket mark printed at the left of an entry-complete display.
+
+Where the DR-70 "display" is drawn (a rectangle with typewriter digits, glyphs typed/drawn above it), it is TYPEWRITTEN/TYPESET text in a drawn box, NOT a photographic facsimile of machine output. Chart wheels and aspectarian grids are HAND-DRAWN ink figures (pen lettering, underlined small minutes), apparently part of the original printed manual (same ink on every copy-like page); I cannot prove they are not owner additions, but they look like printed (photocopied-style) figures, same as the typed text. Keyboard graphics (hatched/black cell diagrams with arrows) are printed line art.
+
+## 1. Page range covered
+
+Primer: PDF pages 3-37 (title page through "Summary"). PDF 38 blank; PDF 39 starts a new text ("Greetings:" foreword) = outside primer.
+
+| pdf | printed | content |
+|---|---|---|
+| 3 | none | Title page: "A DR-70 PRIMER: Natal Chart / Secondary Progressions / Transits", "(c) Digicomp Research Corporation, 1978" |
+| 4 | none | blank |
+| 5 | none printed (inferred 1; see UNCERTAIN U1) | "INTRODUCING THE DR-70 DESK-TOP ASTROLOGY COMPUTER"; "I. Casting The Natal Chart"; power on / RESET |
+| 6 | 2 | C1 key; lights C1, NATAL, TROP; Step one: DATE requirements |
+| 7 | 3 | Shift key unlighted for steps 1-5; Carter DATE entry; CE; display 10.01.1924 |
+| 8 | 4 | DATE RECLL; Step two: TIME, "clock time" |
+| 9 | 5 | A. 24-hour clock adjustment; B. GMT adjustment; Carter 7:00 -> 13:00 (handwritten VIP marks) |
+| 10 | 6 | TIME 13.00 entry; Step three latitude explanation |
+| 11 | 7 | LAT entry 32.01 N; Step four longitude explanation, LONG key sequence |
+| 12 | 8 | Display 84.24; summary of steps 1-4; RESET |
+| 13 | 9 | Step five: house dial; HOUSE 1 ENTER; cusp 1 and 2 displays |
+| 14 | 10 | Cusps 3-12 by ENTER; HOUSE 10 ENTER; hand-drawn house wheel; chart header |
+| 15 | 11 | Step six: SHIFT key; {SUN} ENTER key sequence |
+| 16 | 12 | Sun/Moon/Uranus displays; retrograde/station lights |
+| 17 | 13 | Node display; Jupiter key sequence/display; Summary of steps five and six |
+| 18 | 14 | Hand-drawn natal wheel with planets; "Points to be remembered" |
+| 19 | 15 | Planet keys B-D; Step eight: SCAN {SUN}{MOON}; display 30 5.44 |
+| 20 | 16 | Next aspect display; triangle flow diagram; aspect list; cold-start orb 10 |
+| 21 | 17 | Display 135 2.50; End; hand-drawn natal aspectarian; double-check methods |
+| 22 | 18 | General aspect formula; Moon-Pluto 120 0.15; II. Casting The Secondary Progressions: SEC |
+| 23 | 19 | Progressed DATE 3.26.1978; progressed cusp HOUSE 1 ENTER display 4.02.02 |
+| 24 | 20 | Hand-drawn progressed cusp wheel; Step seven progressed Sun/Moon displays |
+| 25 | 21 | Hand-drawn progressed wheel with planets; Step eight: ORB 1 ENTER |
+| 26 | 22 | ORB RECLL 1.00; SEC/NATAL SCAN display - 30 0.27 |
+| 27 | 23 | Chart Comparison Planet Square diagram; display 60 0.48; End; formulas (handwritten VIP) |
+| 28 | 24 | Hand-drawn progressed-vs-natal aspectarian; DR DT comment |
+| 29 | 25 | DR DT display 11.24.1924; III. Calculating The Transits: C2, NATAL, DATE entry |
+| 30 | 26 | TIME 12.00 entry; ORB RECLL 1.00; C1 {SUN} ENTER; 7.08.03.40 |
+| 31 | 27 | Transit SCAN displays 72 0.37, 135 0.51, End; planet square diagram |
+| 32 | 28 | Hand-drawn transit-vs-natal aspectarian; individual formula; display - 120 0.27 |
+| 33 | 29 | Step B transit positions C2 {SUN} ENTER 1.05.28.10; hand-drawn natal+transit wheel |
+| 34 | 30 | Step six: transits to secondary; displays 9.01.27.55, 45 0.53 |
+| 35 | 31 | Display - 180 0.21; End; hand-drawn transit-vs-secondary aspectarian |
+| 36 | 32 | Hand-drawn combined wheel (natal, secondary progressed, transit, natal cusps) |
+| 37 | 33 | "Summary" (closing text) |
+| 38 | none | blank |
+| 39 | none | NEW SECTION (outside primer): "Greetings:" foreword (see sec. 3b) |
+
+Observation (not corrected): in Part I the typed step numbering goes "Step six" (printed 11) then "Step eight" (printed 15); there is no "Step seven" in Part I. Part II runs Step one, two, "three through five", six (pr 19), seven (pr 20), eight (pr 21). Page refs in the text such as "page 3", "page 23" are to printed numbers.
+
+## 2. Worked examples
+
+Shift-state words are the manual's own parentheticals unless noted.
+
+### Example A: Jimmy Carter NATAL chart (Part I, pdf 5-19, printed 1-15)
+
+Pre-conditions
+- pdf 5 (pr 1): "If the computer is not on, start DR-70 by turning the key (at the rear of the right panel) clockwise to a horizontal position." "If the computer is on, press the RESET key in the upper left-hand corner of the keyboard." Key: [RESET]
+- pdf 6 (pr 2): "In either case, now press the C1 (Chart One) key:" Key: [C1]. "The C1, NATAL, and TROPical (zodiac) lights will be illuminated in red on the display (where answers appear):" (display drawing shows C1, NATAL, TROP lights only, no number). "DR-70 is now ready to cast a natal chart in a tropical (classical geocentric) zodiac."
+- pdf 7 (pr 3): "For steps one through five, the shift key should be in its normal (unlighted) position." Shift unlighted shown on graphics by [o] (pdf 6) ; lighted by [+] in box (pdf 15).
+
+Birth data as stated (literal)
+- pdf 7 (pr 3): "Jimmy Carter was born on October 1, 1924."
+- pdf 9 (pr 5): "Jimmy Carter was born in Plains, Georgia, at 7:00 A.M."
+- pdf 9: "Plains, Georgia, is six time zones west of Greenwich."
+- pdf 10 (pr 6): "Plains, Georgia, is 32⁰01' North latitude."  (written 32 then raised 0 then 01')
+- pdf 11 (pr 7): "Plains, Georgia, is 84⁰24' West longitude."
+- pdf 18 (pr 14) header text (typewritten, within chart): "Jimmy Carter / Natal / Tropical / Placidus"; pdf 14 (pr 10) "We now have:" block: "Jimmy Carter / October 1, 1924 / 7:00 A.M. CST / 32N01 / 84W24 / Placidus"
+- Time adjustment (pdf 9, pr 5) literal:
+  "7:00   24-Hour clock time" / "+ 6:00   Time-zone hours west of Greenwich" / "13:00" / "- 0:00   No special "Savings-Time" in effect" / "13:00   Adjusted Time: ready to enter into DR-70."
+  Also: "Jimmy Carter was born at 7:00 A.M. His 24-Hour clock-adjusted time is 7:00. The adjustment for an A.M. time amounts to merely dropping its A.M. notation. Its numerical value is unchanged."
+
+Step one DATE (pdf 6-8, pr 2-4), shift unlighted
+- Keys (pdf 7): [DATE] [1] [0] [.] [0] [1] [.] [1] [9] [2] [4] [ENTER]
+- pdf 7: "The numbers appear on the number display as you press the keys."
+- Display after entry (pdf 7): "┌ 10.01.1924" label "month/day/year"; "appears on the number register."
+- pdf 7: "┌ to the left of the numbers indicates that DR-70 has accepted the date as entered."
+- Recall keys (pdf 8): [DATE] [RECLL] -> "10.01.1924" (no ┌); "┌ does not appear on a "Recall" operation: it appears only at the conclusion of an entry."
+- CE: "If you make a mistake, press CE and begin again."
+
+Step two TIME (pdf 8, 10; pr 4, 6), shift unlighted
+- Keys (pdf 10): [TIME] [1] [3] [.] [0] [0] [ENTER]
+- Display (pdf 10): "┌ 13.00" label "hrs./min."
+- Recall: [TIME] [RECLL] (no value drawn)
+- Statements pdf 8 (pr 4): "Requirements: 24-hour clock / GMT of birth". "The normal conversion of clock time to true local time at the place of birth is not required on DR-70. Sidereal time and longitude corrections are handled internally. Only two simple adjustments of clock time are required."
+
+Step three LATITUDE (pdf 10-11; pr 6-7)
+- Keys (pdf 11): [LAT] [3] [2] [.] [0] [1] [N] [ENTER]
+- Display: "┌ 32.01" label "deg./min"; "The N light is illumined in red to the right of the number register."
+- Recall: [LAT] [RECLL] -> "32,01" (comma-like mark, see U3) label "deg./min."
+- Text pdf 10: ""Coordinate-modifier" keys NW and/or SE indicate whether latitude is north or south, respectively, of the equator. NW, when used in a latitude sequence, reads "north"; SE, in a latitude sequence, reads "south"." (key legend shows [N] and [S] keys, graphic shows [N], [S], [LAT])
+
+Step four LONGITUDE (pdf 11-12; pr 7-8)
+- Keys (pdf 11): [LONG] [8] [4] [.] [2] [4] [W] [ENTER]
+- Display (pdf 12): "┌84.24" label "deg./min."
+- Recall: [LONG] [RECLL] -> "84.24" label "deg./min."
+- Text pdf 11: ""Coordinate-modifier" keys NW and SE now indicate whether longitude is west or east, respectively, of the Greenwich meridian. NW, when used in a longitude sequence, reads "west"; SE, in a longitude sequence, reads "east"." (no sign convention given; keys W and E)
+
+Step five HOUSES (pdf 13-14; pr 9-10)
+- House dial (pdf 13): "we will cast houses according to Placidus. Turn the dial to" PLACID. Dial labels: PLACID, DALTON, KOCH, PORPH, REGIO, MERID, CAMP.
+- Keys cusp 1 (pdf 13): [HOUSE] [1] [ENTER] ("In a few seconds,")
+- Display: <LIB> over "7 26.06" label "sign/deg./min."; text: "President Carter's Ascendant is at 26⁰06' of the seventh sign, Libra."
+- Key [ENTER] -> <SCO> over "8 24.41"; "The number 2 appears, indicating that what follows is the cusp of the second house:" "Put 24⁰41' Scorpio on your horoscope sheet."
+- pdf 14: "each time you press the ENTER key, the next house cusp (3-12) will appear on the number register in a few seconds." (values for cusps 3-9, 11, 12 are NOT given as typeset displays; they appear only on the hand-drawn wheel, below).
+- Individual cusp formula (pdf 14): [HOUSE] [NUMBER KEY]* [ENTER]; "*Grey keys 10 , 11 and 12 should be used for cusps 10, 11 and 12. They should not be used as regular digits (in entries, etc.)."
+- Keys (pdf 14): [HOUSE] [10] [ENTER] -> <CAN> over "4 28.28" ("is displayed for the example chart").
+- Facsimile? Typewritten displays only.
+
+Hand-drawn wheel, natal cusps only (pdf 14, pr 10; same cusps repeat on pdf 18). Readings around circle starting at top, clockwise (all small minute numerals are underlined superscripts; see U4/U5):
+  top <CAN>28°28; <GEM>25°44; <TAU>24°41; right <ARI>26°06; lower-right <ARI>0°32 (glyph drawn looks like <ARI> sign, UNCERTAIN U5); <PSC>0°54; bottom <CAP>28°28 (with <AQU> glyph beside it, no number); <SAG>25°44; <SCO>24°41; left <LIB>26°06; upper-left <LIB>0°32; <VIR>0°54 (with <LEO> glyph beside it).
+
+Step six PLANETS (pdf 15-17; pr 11-13), shift LIGHTED
+- pdf 15: "In this step, you have to use the shift key for the first time. Press it down." Key [SHIFT]. "When pressed down, the shift key lights and locks in place." "Planets, however, are upper-case terms on the DR-70 keyboard." "Single-case keys ( C1, ENTER, RESET, etc.) may be used when the shift key is in either position."
+- Keys (pdf 15): [{SUN}] [ENTER]
+- Sun display (pdf 16): <LIB> over "7.08.03.40" label "sign/deg/min/sec."; {SUN} marker above; "The Sun light and the Libra light are illuminated above the number register. Jimmy Carter's natal Sun is at 8⁰03'40" of the seventh sign, Libra."
+- Key [ENTER] "only. The Sun and Libra lights go out." -> Moon: <SCO> over "8 13.48" label "sign/deg/min." ; text "Mr. Carter's Moon is at 13⁰48' of the eighth sign, Scorpio. (Note that seconds are displayed for the Sun only.)"
+- Planet line text: "Next comes Mercury, then Venus, then Mars, Jupiter, Saturn, Uranus, Neptune, and Pluto. Last in the "Planet Line" comes {NODE}, which is the Moon's north node. {NODE} is used for the north node of the Moon only, and cannot be used to calculate the nodes of any other planets" (sic, no period)
+- Uranus (pdf 16): {URA} glyph and <PSC> glyph over "12 18.47" with "R" (retrograde light) to the right of the number register; "R to the right of the number register tells us that the planet Uranus is retrograde in the President's natal chart." Light legend: "R alone indicates that the planet is retrograde." "SR alone indicates that the planet is stationary and will go retrograde." "SD alone means that the planet is stationary and will go direct." "RSR when illumined simultaneously indicate that the planet is retrograde, just separating from the station-point." "RSD when illumined simultaneously indicate that the planet is still retrograde in its approach to a station-point. It will go direct."
+- Node (pdf 17, pr 13): "When" <LEO> over "5 22.01" with {NODE} glyph and "R" -> "appears on the display, you have completed one cycle of the planet line." (display drawing: {NODE}, <LEO>, R)
+- Jupiter keys (pdf 17): [{JUP}] [ENTER] -> {JUP} marker, <SAG> over "9 14.26"; "If now you press ENTER again, DR-70 will advance to Saturn, etc." (shift lighted shown in graphic)
+- Other planets' natal values appear only on the hand-drawn wheel (pdf 18, pr 14): headed (typewritten left of wheel) "Jimmy Carter / Natal / Tropical / Placidus". Wheel readings (low confidence, hand-drawn, see U6):
+  {SUN} 8 03.40 (in <LIB> sector); {MOON} 13 48; {SAT} 1 55; {MERC} 21 12; {VEN} 23 20; {NEP} 21 48; {PLU} (SR marker) 13 32; node glyph with "SR" 22 01 (two node-like glyphs appear, one in the <VIR>/<LEO> area and one lower with "SR"); {MARS} 25 54; {JUP} 14 26; {URA} (R) 18 47.
+  Cusps on that wheel: same as pdf 14 list above.
+
+Aspect scan, natal (pdf 19-22; pr 15-18) shift LIGHTED
+- Planet keys (pdf 19, pr 15): "PLANET here means "any planet", {SUN} - {NODE}." formula [PLANET] [ENTER]. Series: "Sun, Moon, Mercury, Venus, Mars, Jupiter, Saturn, Uranus, Neptune, Pluto, Moon's north node."
+- Saturn re-request keys: [{SAT}] [ENTER] (no value shown).
+- "DR-70 has three methods of calculating aspects. For the present example, we will use the SCAN function. With the shift key in its lighted position, press:" Keys: [{SUN}] [SCAN] [{MOON}] [ENTER]
+- Display (pdf 19): {SUN}{MOON} markers over "30   5.44" labels "aspect  orb"; "The display is telling us that Jimmy Carter's natal Sun and Moon are within 5⁰44' of forming a semi-sextile."
+- Key [ENTER] (pdf 20, pr 16): {SUN}{VEN} markers over "- 51.26   6.42"; "- = "short""; "Jimmy Carter's natal Sun and Venus are within 6⁰42' of forming a septile: the aspect is short of exact."
+- Aspect key list (pdf 20), literal: Major: conjunction-glyph - 0⁰; sextile-glyph - 60⁰; square-glyph - 90⁰; trine-glyph - 120⁰; opposition-glyph - 180⁰. Minor: semisextile-glyph - 30⁰; "$" glyph - 51⁰26'; quintile-glyph - 72⁰; quincunx-glyph - 150⁰; semisquare-glyph - 45⁰; sesquiquadrate-glyph - 135⁰.
+- Note pdf 20: "At present, DR-70 is scanning with the "cold-start" orb setting of 10⁰. The aspects listed above will be displayed if their orb is ten degrees or less. Details on setting the orb to another range (from 0-360⁰) are given on pages 21-22 and 26."
+- ENTER again (pdf 21, pr 17): {SUN}{MARS} markers over "135   2.50"; "There is no minus sign (-) in the left of the display. The aspect is long (wide of exact)."
+- "Press the ENTER key again. After the next aspect appears (a sextile between the Sun and Jupiter), press the ENTER key again. Continue in this manner until" display "End" "appears." (display drawing: "End")
+- Hand-drawn natal aspectarian (pdf 21, pr 17): see section 4 grid A (low confidence).
+- Double-check (pdf 21-22): "Repeat the operation in full from the beginning. Start with {SUN} SCAN {MOON} again; press the ENTER key after each aspect is displayed." Or individual formula [PLANET] [SCAN] [PLANET] [ENTER]. Keys (pdf 22, pr 18): [{MOON}] [SCAN] [{PLU}] [ENTER] -> {MOON}{PLU} over "120   0,15" ("appears on the display"; comma-like mark, see U7).
+
+### Example B: Jimmy Carter SECONDARY PROGRESSIONS (Part II, pdf 22-29, printed 18-25)
+
+Event data (literal)
+- pdf 23 (pr 19): "If you want to know the position of Jimmy Carter's progressed Moon for Easter, 1978, for example, press:" Date entered "3.26.1978".
+- pdf 23: "Unless otherwise directed by the user, DR-70 will automatically apply the natal time, latitude and longitude to the progressions." "For the present example, we will use the same time, latitude and longitude as for the natal chart. No new entries are required."
+- pdf 24 (pr 20) header (typewritten by wheel): "Jimmy Carter / Secondary Progressed / Placidus Cusps / March 26, 1978"; pdf 25 (pr 21): "Jimmy Carter / Secondary Progressed / March 26, 1978 / Placidus/Tropical"
+
+Key sequences
+1. pdf 22 (pr 18) Step one, "With the shift key still in the lighted position": [SEC]. "All calculations will now be internally adapted to produce a chart of secondary progressions."
+2. Step two: "Press the shift key. The light will go out" -> shift unlighted.
+3. pdf 23 (pr 19) "(shift normal)": [DATE] [3] [.] [2] [6] [.] [1] [9] [7] [8] [ENTER] -> display "┌ 3.26.1978" label "mo./day/year".
+4. Cusps, "(shift normal)": [HOUSE] [1] [ENTER] -> <CAN> over "4.02.02" (display; in the scan a faint smudge is left of the digits). Text: "The progressed Ascendant for March 26, 1978 is at 2⁰02' of the fourth sign, Cancer." "With each pressing of ENTER, DR-70 advances to the next progressed cusp."
+5. pdf 24 (pr 20) Step seven: "First, press the shift key down. It will light and lock in place." "(shift lighted)": [{SUN}] [ENTER] -> {SUN} marker, <SAG> over "9.01.27.55"; "On March 26, 1978, Mr. Carter's progressed Sun is at 1⁰27'55" of the ninth sign, Sagittarius."
+6. [ENTER] -> {MOON} marker, <LIB> over "7.24.08"; "is displayed as the position of Mr. Carter's progressed Moon on March 26, 1978: 24⁰08' of the seventh sign, Libra. (Remember: seconds are displayed for the Sun only.)"
+7. Hand-drawn progressed cusp wheel (pdf 24, pr 20) and planet wheel (pdf 25, pr 21): see sec. 4 grids/wheels.
+8. Orb, pdf 25 (pr 21) Step eight A: "Return the shift key to its normal (unlighted) position." "(shift normal)": [ORB] [1] [ENTER] -> "┌       1" ("appears as the completed entry. Double-check it with ORB RECLL").
+9. pdf 26 (pr 22): ORB RECLL -> "1.00" label "deg./min."; "DR-70 will ignore all aspects with an orb greater than one degree".
+10. Scan natal-vs-secondary (pdf 26): "Press the shift key down." "(shift lighted)": [SEC] [{SUN}] [SCAN] [NATAL] [{SUN}] [ENTER] -> {SUN}{SAT} markers over "-   30   0.27"; "Note that the Saturn and NATAL lights are "blinking"." "The first 1⁰ aspect DR-70 has found is between the secondary Sun and the natal Saturn." "On March 26, 1978, Jimmy Carter's progressed Sun is 27' short of an exact semi-sextile to his natal Saturn." "SEC planets are the first term, NATAL planets are the second term, and SCAN is the operation."
+11. pdf 27 (pr 23) next ENTER: {MOON}{VEN} markers over "60   0.48": "Venus is the blinking light. The aspect is a sextile between the progressed Moon and the natal Venus. The orb is 48'. As there is no minus sign (-) to the left of the aspect, we know that it is wide of exact."
+12. Continue ENTER until display "End" ("appears").
+13. Individual formula (pdf 27): "(shift lighted)" [SEC] [PLANET] [SCAN] [NATAL] [PLANET] [ENTER]; example: "(shift lighted)" [SEC] [{VEN}] [SCAN] [NATAL] [{MARS}] [ENTER] (no value shown).
+14. pdf 28 (pr 24) DR DT: "To see the date actually used in calculating the positions displayed for the progressed planets and cusps, press:" "(shift normal)" [DR DT] [ENTER]. pdf 29 (pr 25): display "11.24.1924" ("is displayed. November 24, 1924 is the ephemeris-date on which DR-70's progressed calculations are based.") "This DR DT key is used for display purposes only. You do not need to give DR-70 this "derived date"."
+- pdf 28 comment (literal): "The chart of secondary progressions is cast "as if" the native were born a certain number of years after the actual birth. The present example is cast for approximately mid-way into Mr. Carter's fifty-fourth year. The progressions are cast "as if" the President were born approximately midway into the fifty-fourth day after his actual birth. DR-70 makes the required adjustment internally."
+- pdf 23: "DR-70 will find the appropriate "as if" birthdate internally."
+- Output form: displays typewritten in boxes; wheels/aspectarians hand-drawn.
+
+### Example C: Jimmy Carter TRANSITS (Part III, pdf 29-36, printed 25-32)
+
+Event data (literal)
+- pdf 29 (pr 25): "We will calculate Jimmy Carter's transits for Easter, 1978." Date keyed 3.26.1978.
+- pdf 30 (pr 26): "Give DR-70 the time for which transits are to be calculated. We'll use GMT 12:00. (7 A.M. EST)"
+- pdf 33 (pr 29): "At 7 A.M. EST on March 26, 1978, the transiting Sun is at 5⁰28'10" Aries."
+- pdf 36 (pr 32): "the following picture of 7 A.M. EST for Mr. Carter on Easter Sunday, 1978:"
+- pdf 30 observation: "Since we are calculating transits, latitude and longitude entries are not required. We are interested only in the positions of the planets in the zodiac at the date and time in question. Zodiacal position is unaffected by terrestrial location of the native."
+
+Key sequences
+1. pdf 29 (pr 25) Step one: [C2]
+2. Step two, "With the shift key in the lighted position": [NATAL]
+3. Step three, "Return the shift key to its unlighted position ... With the shift unlighted": [DATE] [3] [.] [2] [6] [.] [1] [9] [7] [8] [ENTER] (no display drawn)
+4. pdf 30 Step four "(shift unlighted)": [TIME] [1] [2] [.] [0] [0] [ENTER] (no display drawn)
+5. Step five A.1: "Press" [ORB] [RECLL] -> "1.00" ("We know that DR-70 will consider aspects only within one degree of exact."). Orb-set formula "(shift unlighted)" [ORB] [n] [ENTER].
+6. A.2 "(shift lighted)": [C1] [{SUN}] [ENTER] -> {SUN} marker, <LIB> over "7.08.03.40" "re-appears."
+7. pdf 31 (pr 27) A.3 "(shift lighted)": [{SUN}] [SCAN] [C2] [{SUN}] [ENTER] "(Wait 10-15 seconds)" -> {SUN}{MARS} markers over "72   0.37": "Mars is the blinking planet light. C2 is also blinking." "The aspect is a transiting quintile of Mars to the natal Sun. It is 37' wide."
+8. [ENTER] -> {MOON}{JUP} markers over "135   0.51": "Jupiter makes a transiting sesquiquadrate to the natal Moon." Continue ENTER until "End".
+9. pdf 32 (pr 28) individual formula "(shift lighted)": [C1] [NATAL] [PLANET] [SCAN] [C2] [PLANET] [ENTER]; example [C1] [NATAL] [{VEN}] [SCAN] [C2] [{MERC}] [ENTER] -> {MERC}{VEN} markers over "-   120   0.27" ("appears on the number register.")
+10. pdf 33 (pr 29) Step five B, "(shift lighted)": [C2] [{SUN}] [ENTER] -> {SUN} over <ARI> marker above "1.05.28.10": "At 7 A.M. EST on March 26, 1978, the transiting Sun is at 5⁰28'10" Aries."
+11. pdf 34 (pr 30) Step six A (transits to secondary): 1. "(shift unlighted)" [ORB] [RECLL] (no value). 2. "(shift lighted)" [C1] [SEC] [{SUN}] [ENTER] -> {SUN} marker, <SAG> over "9.01.27.55" "re-appears" ("In about seven seconds"). 3. "(shift lighted)" [C2] [NATAL] [{SUN}] [ENTER]. 4. "(shift lighted)" [C1] [SEC] [{SUN}] [SCAN] [C2] [NATAL] [{SUN}] [ENTER] -> ("Allow 25-30 seconds if necessary") {SUN}{PLU} markers over "45   0.53": "The first transit DR-70 has found is a semi-square from Pluto to the secondary Sun. It is 53' wide."
+12. pdf 35 (pr 31): [ENTER] -> {MOON}{MERC} markers over "-   180   0.21": "The Moon light is constant; the Mercury light blinks. The transit is an opposition of Mercury to the secondary Moon. It is 21' shy." Continue to display "End".
+- pdf 34 comment: "Re-activating the two charts in this manner is simply a time-saving device."
+- Hand-drawn transit aspectarians (pdf 32, 35) and wheels (pdf 33, 36): sec. 4.
+
+## 3. Statements on accuracy, range, method, conventions (literal, with page)
+
+3a. In the primer
+- pdf 5 (pr 1): "After reading it, you will be able to cast a natal chart in less than five minutes on the Digicomp Research Corporation Model DR-70 Desk-Top Astrology Computer." "In another five minutes, you can have all the secondary progressions of that natal chart for any date after the birth (from 3000 B.C. to 7000 A.D.)."
+- pdf 6 (pr 2): "DR-70 is now ready to cast a natal chart in a tropical (classical geocentric) zodiac."
+- pdf 8 (pr 4): "Requirements: 24-hour clock / GMT of birth". ""Clock time" is the time in use throughout an entire time zone. For example, a television broadcast scheduled to run at 9 P.M. EST begins at 9:00 P.M. "clock time" throughout the Eastern Time Zone." "The normal conversion of clock time to true local time at the place of birth is not required on DR-70. Sidereal time and longitude corrections are handled internally."
+- pdf 9 (pr 5) rules: "A. 24-Hour Clock Adjustment / 1. For A.M. Times: Clock time as given. (Note: Midnight-1:00 A.M. is read as 0: hours plus "n" minutes. Example: 12:17 A.M. is read as 0:17.) / 2. For P.M. Times: (Exception: 12-12:59 P.M. Use clock time.) Clock time plus 12 hours. / In both cases, the A.M.-P.M. notation is dropped once the 24-Hour clock adjustment is made."
+  "B. GMT Adjustment / 1. For Time Zones West of Greenwich: 24-Hour clock time / + Whole number of time zones west of Greenwich / - Daylight Savings or War Time if in effect / 2. For Time Zones East of Greenwich: 24-Hour clock time / - Whole* number of time zones east of Greenwich / + Any special "Savings-Time" that may be in effect. (*Exception: for India, subtract 5½ hours.)"
+- pdf 11 (pr 7): longitude modifier keys W / E ("NW ... reads "west"; SE ... reads "east"").
+- pdf 12 (pr 8): "As long as DR-70 remains on, this "input" date, time, latitude and longitude will be used." "If you turn the machine off, all user-defined information is erased." No statement on sign of longitude beyond the W/E keys.
+- pdf 13 (pr 9): House Dial labels PLACID, DALTON, KOCH, PORPH, REGIO, MERID, CAMP; Carter cast with Placidus.
+- pdf 20 (pr 16): cold-start orb "10⁰"; orb range "0-360⁰"; aspect angle list (sec. 2 Ex. A).
+- pdf 23 (pr 19): progressions use natal time/latitude/longitude by default.
+- pdf 28-29 (pr 24-25): progressed "as if" day-for-year; DR DT shows "11.24.1924" ephemeris-date.
+- Primer contains no statement of calculation precision or of ephemeris source. No GMT sign convention statement other than the adjustment recipes above.
+
+3b. Outside the primer (pdf 39, "Greetings:" foreword) - quoted because the task asks for accuracy statements; NOT part of the primer:
+- "From 1800-2000, our Sun positions are accurate within two seconds of arc; our Moon positions are accurate within forty seconds of arc; positions for the other planets are accurate within one minute of arc. Going back to 300 A.D., our Sun and Moon are both accurate within one minute of arc. And back to 100 B.C., our Sun is accurate within two minutes of arc."
+- "All these accuracies as quoted above have been carefully examined against tapes provided by the U.S. Naval Observatory in Washington, D.C."
+- "Our positions for planets other than the Sun and Moon have not been examined against Naval Observatory tapes for dates outside the 1800-2000 range. With the exception of Pluto, however, accuracy may reasonably be expected to be within a degree."
+- "Corrections have been applied to ensure accuracy within thirty minutes of arc from 1928-1998." (asteroids)
+
+## 4. Hand-drawn figures (low confidence readings; see UNCERTAIN)
+
+Grid conventions: columns/rows use the glyph order {SUN}{MOON}{MERC}{VEN}{MARS}{JUP}{SAT}{URA}{NEP}{PLU}{NODE}. Aspect glyph names: CONJ, SEXT, SQ, TRI, OPP, SEMISEXT, "$"(septile-type), QUINT, QUINCUNX, SEMISQ, SESQUI. Numbers are the small underlined orb minutes preceded by a dot, written here as .NN. Parentheses around a cell content are drawn on the original.
+
+Grid A, pdf 21 (pr 17), natal aspectarian triangle (row k lists cells from the left; each row labelled at its right end with the planet named). Best readings, every numeral uncertain:
+- row Moon: (SEMISEXT .44?)   [text pdf 19 says 5⁰44']
+- row Merc: blank; SEXT .24?
+- row Venus: ($ .42?) [text pdf 20 says 6⁰42']; SQ .33?; SEMISEXT .09?
+- row Mars: SESQUI .50 [pdf 21 text "135   2.50"]; blank; (QUINCUNX .?? ); OPP .37?
+- row Jupiter: SEXT .23?; SEMISEXT .33?; SQ .46; TRI .54; QUINT .33?
+- row Saturn: (SEMISEXT .08?); blank; (SEMISQ .15?); SEXT .55; TRI .02; ($ .55?)
+- row Uranus: blank; TRI .00?; OPP .24?; (QUINCUNX .33?); (SEMISEXT .06?); SQ .21; SESQUI .52?
+- row Neptune: ($ .10?); SQ .00?; SEMISEXT .36?; CONJ .32?; OPP .06?; TRI .22; QUINT .52?; (QUINCUNX .21?)
+- row Pluto: SQ .29?; TRI .15 [pdf 22 text: Moon-Pluto "120   0,15"]; SEXT .40?; SEMISEXT .48?; (SESQUI .39?); QUINCUNX .54?; blank; TRI .15?; (SEMISEXT .16?)
+- row Node: ($ .59?); SQ .14?; SEMISEXT .49?; CONJ .19?; OPP .53?; TRI .20?; SEXT .54?; (QUINCUNX .15?); CONJ .13?; (SEMISEXT .29?)
+Statement printed below: "The aspects in parentheses are minor aspects whose orbs are too large to be considered significant."
+
+Grid B, pdf 28 (pr 24), progressed (columns, "Progressed Planets") vs natal (rows, "Natal Planets"). Cells (row planet / column planet):
+- Sun row: col Saturn SEMISEXT .12?; col Neptune SEMISQ .18? (drawn ∠ .28 or .18); col Node "$" .29?
+- Moon row: col Pluto TRI .32
+- Venus row: col Moon SEXT .48; col Neptune CONJ .44
+- Mars row: col Venus TRI .07?
+- Saturn row: col Sun SEMISEXT .27 [pdf 26 shows - 30 0.27]; col Mercury SEMISQ .25; col Uranus SESQUI .41
+- Neptune row: col Neptune CONJ .48
+- Pluto row: col Pluto CONJ .17
+- Node row: col Neptune CONJ .35
+(The text-displayed sextile Moon(prog)-Venus(natal) 0.48 on pdf 27 matches the Venus-row/Moon-col cell as drawn.)
+
+Grid C, pdf 32 (pr 28), transiting (rows) vs natal (columns):
+- Mercury row: col Venus TRI .27
+- Venus row: col Mercury QUINCUNX .19; col Neptune TRI .55
+- Mars row: col Sun QUINT .37 [pdf 31 text "72   0.37"]; col Mars QUINCUNX .27
+- Jupiter row: col Moon SESQUI .51 [pdf 31 text "135   0.51"]
+- Neptune row: col Uranus SQ .29
+- Pluto row: col Venus "$" .49
+- Node row: col Neptune SEMISQ .55
+
+Grid D, pdf 35 (pr 31), transiting (rows) vs secondary-progressed (columns, "Secondary Planets"):
+- Moon row: col Node QUINT .51 (drawn like Q)
+- Mercury row: col Moon OPP .21 [pdf 35 text "-   180   0.21" shown with Moon/Mercury]; col Jupiter TRI .46
+- Mars row: col Venus SQ .20; col Jupiter QUINCUNX .53
+- Saturn row: col Moon SEXT .17; col Jupiter TRI .0? (".08"/".00")
+- Uranus row: col Mars TRI .20
+- Neptune row: col Mercury CONJ .59; col Uranus SQ .43
+- Pluto row: col Sun SEMISQ .53 [pdf 34 text "45   0.53"]; col Mars QUINCUNX .03
+- Node row: col Mercury QUINT .33
+
+Wheel E, pdf 24 (pr 20) progressed cusps only (header: "Jimmy Carter / Secondary Progressed / Placidus Cusps / March 26, 1978"). Reading from top, clockwise: <PSC>15°20; <AQU>17°24; <CAP>24°01; right <CAP>2°02; <SAG> glyph without number; <SCO>27°20; <LIB>19°37; bottom <VIR>15°20; <LEO>17°24; <CAN>24°01; left <CAN>2°02; <GEM> glyph without number; <TAU>27°20; <ARI>19°37.
+
+Wheel F, pdf 25 (pr 21) same cusps plus planets (header "Jimmy Carter / Secondary Progressed / March 26, 1978 / Placidus/Tropical"). Planet notes (low confidence): Mars glyph 15 37?; Uranus (SR) 17 36; node-glyph 17 07 (upper right <AQU>/<CAP> sector, no R); Jupiter 24 33; Mercury 17 20; Sun "1 27.58"? (printed text on pdf 24 gives 1⁰27'55"); Saturn 8 15; Venus 25 47; Moon 24 08; Pluto (R) 13 15; Neptune (SR) 22 36; node-glyph (R) 17 07.
+
+Wheel G, pdf 33 (pr 29): natal cusps with natal planets inside and transit planets outside (labels NATAL, TRANSIT). Transit readings (low confidence): {SAT} (R) 24 26; {MARS} 25 27; {JUP} 27 57; {PLU} (R) 13 32? [natal 13 32 SR inner]; {MERC} 23 47; {VEN} 20 53; node-glyph (R) 5 53 (two node-type glyphs: one at right R 5 53, one upper-left R 5 53); {SUN} 5 28.10; {VEN?}/Pluto (R) 15 35 (upper left); {MOON} 28 16; {URA} (R) 15 53; {NEP} (SR) 18 17.
+
+Wheel H, pdf 36 (pr 32): four rings (labels NATAL, SECONDARY PROGRESSED, TRANSIT, NATAL CUSPS). Same values as wheels F and G; additionally readable: transit {MOON}? "D 28 16" (left); progressed {MOON} 24 08 and {VEN} 25 47; transit {MARS} (glyph) 15 33 and {URA} "RSD" 17 36 (lower right, progressed ring); transit {NEP} "R SR 18 17"; transit node "R 5 53" and "Pluto R 15 35"; Mars 25 27 transit; Saturn progressed 8 16 (vs 8 15 on pdf 25).
+
+## 5. Handwritten annotations by a previous owner (NOT manual text)
+- pdf 9 (pr 5): ink "V I P" (top right, underlined) near heading "1. For A.M. Times:"; ink circle around "0:17.)" with a hand-drawn line/tick from the left margin pointing to "as 0: hours plus"; possible ink tick/underline marks beside "(Exception: 12-12:59 P.M. Use clock time.)" at right end (U2: which underlines are ink vs typewriter underscores).
+- pdf 27 (pr 23): ink brace "}" at right of the paragraph "Venus is the blinking light. ... wide of exact." and ink "V I P" next to it.
+- pdf 25 (pr 21): a short ink stroke "/" at top of the page above the page number (stray mark).
+- No other handwriting identified. The chart wheels/aspectarians are NOT treated as annotations (see header note).
+
+## UNCERTAIN (all items)
+
+U1. pdf 5: page has no printed number; printed number 1 is inferred (pdf 6 is "2", text on pdf 34/37 refers to "page one").
+U2. pdf 9: which underlines/checks are ink vs typewritten (underlines under "For P.M. Times:" and "Clock time" look typed; ink: V I P, circle around "0:17.)", leftmargin tick/line, right end tick).
+U3. pdf 11 (pr 7): RECLL latitude display reads "32,01" or "32.01" (comma-like low dot; the entry display above it is "┌ 32.01").
+U4. pdf 14/18: natal cusp minute numerals on hand-drawn wheel are tiny: <CAN>28 "28" (alt 28 or 20), <GEM>25 "44", <TAU>24 "41" (alt 47/44), <ARI>26 "06", lower right <ARI>0 "32", <PSC>0 "54" (alt 51/57), <CAP>28 "28", <SAG>25 "44", <SCO>24 "41", <LIB>26 "06", <LIB>0 "32", <VIR>0 "54". Only cusps 1, 2, 10 have typeset values (26.06, 24.41, 28.28) to cross-check; no computation done here.
+U5. pdf 14/18: lower-right cusp "0 32" sign glyph drawn like <ARI>; I did not verify which sign; recorded as <ARI>.
+U6. pdf 18: natal planet values hand-drawn: Venus 23 20 (alt 23 26/23 28), Neptune 21 48 (alt 21 46/21 43), Mars 25 54 (alt 25 51/25 57), node 22 01 (with "SR" or "R" marker; two node-like glyphs), Pluto 13 32 (alt 13 22), Mercury 21 12, Saturn 1 55, Jupiter 14 26 (alt 14 28), Uranus 18 47 (alt 18 41), "SR" markers.
+U7. pdf 22 (pr 18): display reads "120   0,15" with comma-like mark (alt 0.15).
+U8. pdf 21 (pr 17): every numeral and several glyph assignments in Grid A (see sec. 4); only cells with typeset confirmation: Sun-Moon 5.44 (pdf 19), Sun-Venus 6.42 (pdf 20), Sun-Mars 2.50 (pdf 21), Moon-Pluto 0.15 (pdf 22).
+U9. pdf 28 (pr 24): Grid B numerals (e.g., Sun/Neptune .18 vs .28; Mars/Venus .07 vs .02; Node/Sun "$" .29 vs .25) and glyphs.
+U10. pdf 24 (pr 20): progressed cusp minute numerals (17 "24" alt 21/27, 24 "01" alt 04, 2 "02", 27 "20" alt 28/26, 19 "37" alt 31, 15 "20" alt 28).
+U11. pdf 25 (pr 21): progressed planet values: Sun "1 27.58" (alt 1 27.55 as typed), Mars 15 37 (alt 15 33), Uranus 17 36 (alt 17 38), node 17 07 (alt 17 01), Jupiter 24 33 (alt 24 35), Mercury 17 20 (alt 17 29), Saturn 8 15 (alt 8 16), Venus 25 47 (alt 25 42), Moon 24 08, Pluto 13 15 (alt 13 13), Neptune 22 36 (alt 22 38); which node glyph is ascending/descending.
+U12. pdf 32 (pr 28): Grid C numerals (.27/.29/.37/.51/.49/.55/.19) and glyph types (Mars QUINCUNX .27, Node SEMISQ .55 vs sesquiquadrate).
+U13. pdf 33 (pr 29): wheel G transit values (24 26, 25 27, 27 57, 23 47, 20 53, 5 53, 15 35, 28 16, 15 53, 18 17, 5 28.10) and which glyph is Pluto/Venus/node at "R 15 35" and "R 5 53".
+U14. pdf 35 (pr 31): Grid D numerals, especially Saturn/Jupiter ".08" vs ".00" and glyph on Moon/Node (QUINT vs sesquiquadrate-like).
+U15. pdf 36 (pr 32): wheel H duplicates of U6, U11, U13 values plus progressed Mars 15 33 vs 15 37 and Saturn 8 16 vs 8 15.
+U16. pdf 23 (pr 19): faint smudge left of "4.02.02" display (read as clean "4.02.02"); alt reading with a leading character not excluded.
+U17. pdf 20 (pr 16): glyph shapes in the aspect key (quintile vs biquintile "Q"; "$" septile-type glyph) transcribed by shape only; the printed text and displays show 51⁰26' for "$" and 72⁰ for "Q".
+U18. pdf 16 (pr 12): glyphs above Uranus display (a Uranus glyph plus a Pisces glyph, drawn offset) and "R" suffix smeared (reads "R" with trailing dot).
+U19. Degree/minute marks in typed text (e.g., "32⁰01'") are a raised 0 followed by an apostrophe; recorded as "⁰" and "'" , exact typeface mark not verifiable.

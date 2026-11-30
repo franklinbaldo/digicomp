@@ -1,0 +1,20 @@
+Leituras de trabalho do manual do DR-70 de 1978 (F19 em docs/sources.md).
+
+Material bruto do marco M2 do docs/roadmap.md. NAO e corpus e nenhum valor
+daqui foi aceito como referencia. Cada arquivo e a saida de um leitor
+automatico que viu apenas as imagens das paginas.
+
+xix-impressora-leitura-a.txt          capitulo XIX completo, folhas 234-298, 50 blocos
+xix-impressora-leitura-b-parcial.txt  segunda leitura independente, INCOMPLETA: 21 impressoes,
+                                      folhas 240, 242-246, 248-253, 257-259, 261, 262, 264, 265
+primer-leitura-a.txt                  primer, folhas 3-37, exemplo Jimmy Carter
+formatos-numericos-leitura-a.txt      formatos numericos e token final do cabecalho
+
+Estado do confronto A x B no capitulo XIX: nas folhas lidas pelos dois, 32 das 34
+linhas do tipo "rotulo = valor" coincidem caractere a caractere. As duas divergencias
+estao so no sufixo de movimento (Marte, Urano), ja listado como incerto na leitura A.
+As grades de aspectos e de pontos medios ainda nao foram confrontadas.
+
+Falta para fechar o M2: segunda leitura das folhas 234-239, 241, 247, 254-256, 260,
+263 e 266-298; segunda leitura do primer; leituras dos capitulos VI-XIV e XX; diff
+resolvido contra a imagem; particao desenvolvimento/holdout por folha.
