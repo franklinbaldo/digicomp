@@ -2,7 +2,7 @@
 type: Documento
 title: "Especificação do DR-70: teclado"
 description: "Tabela das teclas do DR-70 linha a linha com as duas legendas e a definição de cada uma, regra do SHIFT e teclas de legenda única, conforme o manual de 1978."
-timestamp: 2026-11-29T22:00:00-04:00
+timestamp: 2026-11-29T23:30:00-04:00
 estado: provisorio
 ---
 
@@ -21,7 +21,7 @@ Parte da [especificação operacional](README.md). Fonte: seção III do manual,
 
 ## Disposição
 
-**incerto**, folha 60: o desenho tem cinco fileiras. A fileira 0, elevada e parcial, começa na quarta coluna; as fileiras 1 a 4 têm dez posições, e ENTER ocupa duas na fileira 4. A leitura registra C1 e C2 como células de uma fileira cada, ao lado de ENTER, mas admite que sejam células altas. A numeração de colunas da fileira 0 na própria leitura é inconsistente (diz "columns 1-8" e numera até 10). Os diagramas da seção V falam em quatro fileiras mais uma superior.
+**declarado**, conferido em segunda leitura, folha 60 (p. III-01), lida a 300 dpi. O desenho tem cinco fileiras e dez colunas; a numeração c0 a c9 é do leitor, não do manual. A fileira 0 tem só sete células, de c3 a c9: `NATAL`/`HOUSE`, `PRIM`/`10`, `SEC`/`11`, `TERT`/`12`, `<SUN> RTN`/`JL DT`, `<MOO> RTN`/`ST`, `<SUN> ARC`/`DR DT`; c0 a c2 não têm caixa nessa fileira. As fileiras 1 a 4 têm dez posições. Na coluna c9 ficam `C`/`CE` (fileira 1), `C1` (fileira 2) e `C2` (fileira 3), cada uma célula de uma fileira só; `ENTER` é uma célula que ocupa c8 e c9 na fileira 4. A primeira leitura deixava em aberto se C1 e C2 eram células altas e numerava as colunas da fileira 0 de modo inconsistente. Folha 71 (p. V-02): "Keys with only a single term on them ( C1 , C2 , ENTER , RESET ) can be used when the shift key is in either position."
 
 ## Tabela de teclas
 
@@ -44,7 +44,7 @@ Legendas como impressas na tecla, superior / inferior. Definições **declaradas
 | Legenda superior | Definição | Legenda inferior | Definição |
 | --- | --- | --- | --- |
 | `RESET` (única) | "Reset key: returns machine to cold-start values." (f. 60) | | |
-| `A` | "A: user-definable key; see" (f. 60, referência em branco) | `ORB` | "Orb: user-definable orb setting for aspects, directions, etc." (f. 60) |
+| `A` | "A: user-definable key; see" (f. 60; a frase termina em "see", ver notas) | `ORB` | "Orb: user-definable orb setting for aspects, directions, etc." (f. 60) |
 | `P LON` | "Planetary longitude key: sets planetary coordinate to zodiacal longitude." (f. 61) | `RECLL` | "Recall key: recalls user-defined information. See section V." (f. 61) |
 | `TROP` | "Tropical key: sets zodiac type to Tropical." (f. 61) | `DATE` | "Date key: used to enter and recall user-selected dates." (f. 61) |
 | `<SUN>` | "Sun key" (f. 61) | `1` | "1: used as house cusp or as arithmetical integer." (f. 61) |
@@ -102,15 +102,15 @@ Legendas como impressas na tecla, superior / inferior. Definições **declaradas
 
 | Item | Grau | Folha |
 | --- | --- | --- |
-| A, B, C, D: a definição termina em "see" sem alvo na página. | declarado | 60 (p. III-01) |
-| Sinal de divisão de `PART`: traço com pontos acima e abaixo, lido como divisão pelo texto "Division key". | incerto quanto ao desenho | 60, 62 |
-| `A ORB`: a leitura do teclado o registra como uma tecla de legenda `A ORB` sobre `-`; a leitura do prefácio não decide se é uma tecla `A ORB` ou duas, `[A]` e `[ORB]`. | incerto | 54, 63 |
+| A, B, C, D: cada definição termina em "see", sem nada depois na linha ou abaixo; o manual não diz o alvo. O mais próximo é a folha 74: "The formulas for defining these keys are introduced along with their applications later in the manual. (See index)". | o manual não diz; folha conferida em segunda leitura a 300 dpi | 60 (p. III-01), 74 |
+| Sinal de divisão de `PART`: óbelo, traço horizontal com um ponto acima e um abaixo (÷); folha 62: "Division key: divides in decimal, 60-base and zodiacal number formats." A primeira leitura deixava o desenho incerto. | declarado, conferido em segunda leitura | 60, 62 |
+| `A ORB` é uma tecla só, legenda `A ORB` sobre `-`: folha 63, "Aspect-orb key: searches for major and minor aspects of a single planet or cusp within user-specified orb."; folha 54, "DR-70's A ORB and SCAN functions". A leitura do prefácio admitia duas teclas, `[A]` e `[ORB]`. | declarado, conferido em segunda leitura | 54, 63 |
 | Nodo: "refers to the north lunar node only; nodes of other planets can not be calculated by means of this key." | declarado | 99 (p. VII-10) |
 | Teclas 10, 11, 12: "In this display format (decimal), use only digit keys 0 - 9. Do not use keys 10 11 or 12." | declarado | 65 (p. IV-02) |
 | Teclas brancas e cinzentas: "use white keys 0-9; do not use grey keys 10-11-12" | declarado | 340 (p. AI-03) |
-| Grafia da tecla de rechamada: `RECLL` no teclado (f. 61, 73), `RECL` nas sequências das folhas 83 e 345 e no sumário. | declarado, duas grafias | 61, 83, 345 |
-| Grafia da tecla de casa: `HOUSE` no teclado, `HSE` nas sequências do apêndice. | declarado, duas grafias | 61, 355, 357 |
-| Teclas de hemisfério: duas teclas, `NW` e `SE`, pela tabela; nas sequências da seção VII aparecem caixas `N`, `S`, `W`, `E`. | incerto | 61, 96–97 |
+| Grafia da tecla de rechamada: `RECLL` na tecla (f. 60), na caixa da f. 61 e nas folhas 72–74; `RECL` nas sequências da folha 83 ("[ORB] [RECL]") e da folha 345 ("series # RECL"). | inconsistência do manual | 60–61, 72–74, 83, 345 |
+| Grafia da tecla de casa: `HOUSE` no teclado (f. 60–61) e em "HOUSE 1 ENTER" (f. 78); `HSE` no apêndice, "TABLE HSE 1 ENTER" (f. 355, 357). | inconsistência do manual | 60–61, 78, 355, 357 |
+| Teclas de hemisfério: são duas, `NW` e `SE`. Folha 61: "North/West key: appended to LAT, P LAT or DECL indicates north; appended to LONG indicates west." e "South/East key: appended to LAT, P LAT or DECL indicates south; appended to LONG indicates east." As caixas `N`, `S`, `W`, `E` das sequências e diagramas das folhas 96–97 são as mesmas teclas desenhadas pelo sentido; o texto diz "Coordinate-modifier keys NW and/or SE" (f. 96). O manual não diz numa frase que a caixa `N` é a tecla `NW`. | declarado, conferido em segunda leitura | 61, 96–97 |
 | ENTER: "The keys leading up to the ENTER key tell DR-70 what you want it to do. The ENTER key says, "Do it now."" | declarado | 71 (p. V-02) |
 | ENTER pedido de data derivada: "press DR DT ENTER (Do not use the RECLL key with DR DT)" | declarado | 71 (p. V-02) |
 | RESET: "All user-defined information is erased." | declarado | 75 (p. V-06) |

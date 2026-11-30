@@ -2,7 +2,7 @@
 type: Documento
 title: "Especificação do DR-70: precisão e limites declarados"
 description: "Exatidão e faixas de datas declaradas pelo fabricante, limites de latitude dos sistemas de casas, faixas de entrada, capacidade do display e tempos de resposta citados no manual de 1978."
-timestamp: 2026-11-29T22:00:00-04:00
+timestamp: 2026-11-29T23:30:00-04:00
 estado: provisorio
 ---
 
@@ -32,28 +32,29 @@ Outras afirmações de exatidão:
 - **declarado**, folha 195 (p. XV-06): na troca de coordenadas, os pares D e E usam fórmulas diferentes para a longitude planetária; ""E" is more accurate."
 - **declarado**, folha 52 (p. I-05): DALTON usa um "approximation method"; PLACID "uses a more accurate method".
 - **declarado**, folha 67 (p. IV-04): com O'FLOW aceso, "If any answer is displayed, it is approximate at best."
-- O manual não declara regra de arredondamento ou truncamento, nem no display (leitura das folhas 39–59) nem na impressora (seção 3.3 da leitura do capítulo XIX).
+- Arredondamento ou truncamento e casas decimais além do limite de oito dígitos: **o manual não diz** no display (folhas conferidas em segunda leitura: 39, 57, 64, 65). Só há "Eight digits is the maximum for any number displayed." (f. 64) e "If seconds come out to .00, they will not be displayed even for the Sun." (f. 57). Na impressora, só a primeira leitura do capítulo XIX registra a ausência (seção 3.3); a segunda leitura não abriu o capítulo para esta pergunta.
 
 ## Faixa de datas
 
-- O manual não declara uma faixa de datas aceitas pela máquina. As faixas acima são de exatidão, não de operação; as datas citadas vão de "100 B.C." a 1998.
+- Faixa de datas aceitas pela máquina: **o manual não diz** (folhas conferidas em segunda leitura: 39, 65). As faixas acima são de exatidão, não de operação; as datas citadas vão de "100 B.C." a 1998. O único indício é que datas antes de Cristo se exibem com sinal de menos.
 - **declarado**, folha 65 (p. IV-02): "(For B.C. dates, a minus sign is used.)"
 - **declarado**, folha 75 (p. V-06): a data juliana conta "the number of days (fractions included) that a date is plus-or-minus from January 0, 1900."
-- **declarado**, folha 51 (p. I-04): o ayanamsha refere-se a "Jan. 1, 1900" e "is internally precessed approximately 50.26"/year +/- from the cold-start or user-defined figure as required by the date in use."
+- **declarado**, conferido em segunda leitura a 300 dpi, folha 51 (p. I-04): o ayanamsha "indicates the difference in sidereal and tropical longitudes as of Jan. 1, 1900. It is internally precessed approximately 50.26"/year ± from the cold-start or user-defined figure as required by the date in use." O sinal impresso é "±", não "+/-" como na primeira leitura. O ponto de partida é o valor de partida a frio ou o definido pelo usuário; 1º de janeiro de 1900 é a data a que o ayanamsha se refere. Qual sinal vale para qual data **o manual não diz**.
 - Datas usadas nos exemplos das leituras: 1860, 1895, 1899, 1949, 1977, 1979 (folhas 57, 65, 74, 76, 85, 354).
 
 ## Limites de latitude das casas
 
-**declarado**, folha 52 (p. I-05), na ordem impressa: "Above 73 deg, it completely breaks down: 'Error' is always lighted for the intermediate cusps. Between 66 deg and 73 deg, DALTON may display an answer for a non-existent cusp. PLACID will not. PLACID will display 'Error' to indicate that the Placidean system breaks down for the latitude and sidereal time in use. For latitudes above 66 deg, use PLACID."
+**declarado**, conferido em segunda leitura a 300 dpi, folha 52 (p. I-05), na ordem impressa: "DALTON is not meant for high latitudes. Above 73°, it completely breaks down: "Error" is always lighted for the intermediate cusps. Between 66° and 73°, DALTON may display an answer for a non-existent cusp. PLACID will not. PLACID will display "Error" to indicate that the Placidean system breaks down for the latitude and sidereal time in use. For latitudes above 66°, use PLACID." Os números 73 e 66 são claros.
 
 | Faixa de latitude | DALTON | PLACID | Grau |
 | --- | --- | --- | --- |
-| até 66° | sem restrição declarada | sem restrição declarada | inferido da ausência de regra |
-| 66° a 73° | "may display an answer for a non-existent cusp" | mostra ERROR quando o sistema "breaks down for the latitude and sidereal time in use" | declarado |
-| acima de 73° | "it completely breaks down: 'Error' is always lighted for the intermediate cusps" | ver nota | declarado; sujeito incerto |
+| até 66° | nenhuma restrição declarada | nenhuma restrição declarada | o manual não diz |
+| 66° a 73° | "may display an answer for a non-existent cusp" | "PLACID will not."; mostra "Error" quando o sistema "breaks down for the latitude and sidereal time in use" | declarado |
+| acima de 73° | "it completely breaks down: "Error" is always lighted for the intermediate cusps" | "For latitudes above 66°, use PLACID." | declarado |
 
-- **incerto**: o "it" de "Above 73 deg, it completely breaks down" pode ser DALTON ou o sistema placidiano em geral. A recomendação "For latitudes above 66 deg, use PLACID" convive com a afirmação de que PLACID mostra ERROR nessa faixa. Os números 73 e 66 foram lidos com boa confiança, mas sem ampliação.
-- **declarado**, folha 52: Meridian é o único sistema independente da latitude; os demais são "latitude-dependent". Nenhum limite de latitude é declarado para Koch, Porphyry, Regiomontanus, Campanus ou Meridian.
+- O sujeito de "it completely breaks down" é DALTON, a frase anterior (**declarado**, conferido em segunda leitura). A primeira leitura deixava o sujeito em aberto entre DALTON e o sistema placidiano.
+- **inconsistência do manual**, folha 52: a recomendação "For latitudes above 66°, use PLACID." convive com "PLACID will display "Error" to indicate that the Placidean system breaks down for the latitude and sidereal time in use."; o manual não diz em que latitude isso ocorre.
+- **declarado**, folha 52: "With the exception of Meridian (also called Zariel), each of the remaining house systems on DR-70 is latitude-dependent." Limites de latitude de Koch, Porphyry, Regiomontanus, Campanus e Meridian: **o manual não diz** (folhas conferidas em segunda leitura: 48, 52); a folha 52 remete a "Dona Marie Lorenz's Tools of Astrology: Houses".
 
 ## Faixas de entrada e capacidade
 

@@ -2,7 +2,7 @@
 type: Documento
 title: "Roadmap: do manual de 1978 à reconstrução comportamental"
 description: "Caminho crítico em seis marcos seriais, com produto e critério de parada, mais uma trilha humana paralela que depende de decisão do mantenedor."
-timestamp: 2026-11-29T19:00:00-04:00
+timestamp: 2026-11-29T23:30:00-04:00
 estado: provisorio
 ---
 
@@ -50,7 +50,7 @@ Os marcos são seriais. Um marco só começa quando o anterior atingiu o critér
 | Marco | Produto | Critério de parada |
 | --- | --- | --- |
 | **M0 Ingestão** | Entrada no catálogo de fontes com SHA-256, índice de todas as páginas, nota de direitos | Toda página classificada; o PDF fica fora do Git |
-| **M1 Especificação operacional** | Teclas, chaves e diais, formatos de entrada, programas, sistemas de casas, gramática da impressora, precisão e faixa de datas declaradas | Todo item com página; nenhum item inferido |
+| **M1 Especificação operacional** | Teclas, chaves e diais, formatos de entrada, programas, sistemas de casas, gramática da impressora, precisão e faixa de datas declaradas | Todo item com folha e grau explícito (declarado, inferido, incerto, inconsistência do manual, o manual não diz); segunda leitura independente dos pontos em aberto; toda inferência de que a especificação depende listada como hipótese de trabalho, com o que a confirmaria e o que a derrubaria |
 | **M2 Corpus de referência** | Cada exemplo resolvido como tupla entrada → teclas → saída | Duas transcrições independentes com diff resolvido contra a imagem; holdout separado antes de qualquer comparação numérica |
 | **M3 Modelo numérico** | Resíduos contra comparador moderno e hipóteses concorrentes sobre série, tempo, obliquidade e arredondamento | Critério de refutação escrito antes da comparação; um modelo passa no holdout ou o empate é declarado |
 | **M4 Modelo de formato e teste de Carlson** | Renderizador da impressora conferido contra os fac-símiles; confronto da figura de Carlson em layout e em perfil de resíduos | Veredito graduado: compatível, específico ou incompatível, com o controle negativo usado |
@@ -74,12 +74,14 @@ O pedido é pequeno e específico: fotos legíveis da placa, uma impressão com 
 4. **Holdout antes dos números.** A partição se define por página, antes de comparar qualquer valor.
 5. **O comparador moderno mede, não corrige.** A diferença para uma efeméride atual é parte do comportamento a reproduzir.
 6. **Carlson é teste, não dado.** A figura só é confrontada depois que formato e modelo numérico estiverem fixados sem ela.
+7. **Inferência tem rótulo.** O que o manual declara e o que o projeto infere ficam separados em todo documento. Uma hipótese de trabalho pode sustentar o marco seguinte, mas o resultado herda o grau dela e ela só vira fato por observação.
 
 ## Estado
 
 | Marco | Estado em 29/11/2026 |
 | --- | --- |
 | M0 | Concluído: [F19](sources.md) e [índice de páginas](manual-1978-indice.md) |
-| M1 | Primeira leitura feita: [especificação operacional](especificacao/README.md). Não concluído: restam itens inferidos e as [pendências](especificacao/pendencias.md) para a segunda leitura |
-| M2–M5 | Não iniciados |
+| M1 | Concluído pelo critério revisto em 30/11/2026: [especificação operacional](especificacao/README.md) com grau em cada item, [segunda leitura](especificacao/segunda-leitura.md) das 83 pendências (46 resolvidas, 15 inconsistências do manual, 25 sem resposta no manual, 4 ainda incertas) e quatro [hipóteses de trabalho](especificacao/hipoteses-de-trabalho.md) rotuladas |
+| M2 | Próximo. Leitura A do capítulo XIX e do primer já preservada; falta a segunda leitura e os capítulos VI–XIV e XX |
+| M3–M5 | Não iniciados |
 | M6 | Aguarda decisão do mantenedor |

@@ -2,7 +2,7 @@
 type: Documento
 title: "Manual de 1978: o último token do cabeçalho da impressora"
 description: "O cabeçalho das tabelas impressas pelo DR-70 termina em 10B ou ZOD conforme o formato numérico ativo; fac-símiles, grau de cada leitura e o que isso prevê para a figura de Carlson."
-timestamp: 2026-11-29T20:40:00-04:00
+timestamp: 2026-11-29T23:30:00-04:00
 estado: provisorio
 ---
 
@@ -28,11 +28,22 @@ A folha 199 (p. XVI-02) apresenta a tecla `10 B`: seleciona o formato numérico 
 
 - **Conferido em imagem por dois leitores:** as três primeiras linhas da tabela acima e a tecla `10 B` da folha 199. Nas folhas 353 e 358, em 200 dpi, o token é `ZOD` sem ambiguidade: os zeros da mesma impressão são cortados (`H01`, `20`) e o `O` de `ZOD` não é.
 - **Passagem única, a reconferir no M2:** que todos os demais cabeçalhos de TABLE e LIST terminam em `10B`; que os cabeçalhos da função CHART não têm o sexto campo; que na folha 355 (AI-18) a mesma tabela Porphyry, sem tecla de formato, sai com `10B`; que a tabela da folha 358 segue a entrada `MEM 2.20.30 ZOD ENTER`.
-- **Ambíguo:** em `10B`, o último caractere também admite `8`.
+- **Ambíguo na primeira leitura, resolvido na segunda:** em `10B`, o último caractere admitia `8`.
 - **Inferência:** a ligação entre o token e o formato numérico. Nenhuma página a declara. A tabela de notação da impressora (folha 256) e o resumo de notação do capítulo XX (folha 336) não mencionam o campo. A folha 307 promete uma explicação dos cabeçalhos numa "Part VI" que não a traz.
 - **Não testado:** não há fac-símile impresso com o formato de base 60, então `60B` no cabeçalho é previsão sem observação.
 
-Contra a leitura proposta pesa um ponto: na folha 265 (XIX-32) há uma tabela de pontos médios legendada "Zodiac format" cujo cabeçalho foi transcrito com `10B`. Ou o token não acompanha o formato em toda função, ou a legenda descreve a apresentação dos valores e não a tecla pressionada. Fica em aberto.
+## Segunda leitura (29/11/2026)
+
+Um leitor independente, que viu só as imagens, releu os pontos em aberto. As [notas brutas](../data/manual-1978/leituras/m1-segunda-leitura-234-299.txt) estão no repositório.
+
+- **`10B`, não `108`.** Na folha 242, o último caractere do token foi comparado com o `0`, o `8` e o `B` impressos na mesma página: não tem corte, tem haste esquerda reta com cantos retos e barra central plana, como o `B` de `ORB`. A ambiguidade registrada acima fica resolvida.
+- **Cabeçalhos de CHART não têm o campo.** As folhas 249, 253, 296, 298 e 356 terminam no sistema de casas. Os de TABLE, LIST e PRINT têm.
+- **O contraexemplo da folha 265 se desfaz.** A tabela legendada "Zodiac format" imprime `10B`, e a sequência de teclas que o manual dá para ela não contém a tecla `ZOD`. O mesmo token aparece sob as legendas "Degree-minute format" (folha 262) e "SCAN format" (folha 259). A legenda descreve a apresentação da tabela; o token não depende dela.
+- **O formato numérico é estado persistente.** Folha 194 (p. XV-05): "DR-70 remains in the last-specified number format until a new number format is specified."
+
+- **A folha 357 (p. AI-20) traz o par controlado.** Na mesma página, `[TABLE] [HSE] [1] [ENTER]` imprime `C1 NATAL TROP P.LONG PORP 10B`; em seguida o manual manda `[MEM] [2] [.] [2] [0] [.] [3] [0] [ZOD] [ENTER]` e de novo `[TABLE] [HSE] [1] [ENTER]`, e a impressão correspondente, na folha 358, é `C1 NATAL TROP P.LONG PORP ZOD`. Mesma função, mesmo mapa, mesmo sistema de casas; entre as duas impressões há a tecla `ZOD`, junto com a mudança do tissue 46 e do valor em memória. Conferido na imagem pelo coordenador.
+
+Com isso, todas as observações cabem na leitura proposta: `ZOD` nos dois fac-símiles que seguem a tecla `ZOD` (folhas 353 e 358) e `10B` em todos os outros. Ela continua sendo **inferência**: nenhuma página declara o significado do campo, e `60B` nunca foi visto impresso.
 
 ## O que muda para a figura de Carlson
 
