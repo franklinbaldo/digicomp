@@ -6,7 +6,8 @@ Lê data/manual-1978/leituras/m2-leitor{1,2}-lote*.json e escreve
 data/manual-1978/corpus/posicoes.json. Uma posição só entra como
 "lido-duas-vezes" se os dois leitores a leram igual na mesma folha.
 Rótulo e sufixo são registrados à parte: quando os leitores discordam,
-ficam as duas formas. Nada é corrigido nem calculado.
+ficam as duas formas. As posições saem na ordem em que o leitor 2 leu a
+página, para não perder a sequência das tabelas. Nada é corrigido nem calculado.
 """
 import collections
 import glob
@@ -39,7 +40,8 @@ def ler(leitor):
             folha["cabecalhos"] += [re.sub(r"\s+", " ", c).strip() for c in impressao.get("linhas_cabecalho", [])]
             for pos, rotulo, sufixo in entradas(impressao):
                 pos = RESOLVIDAS.get((impressao["folha"], pos), pos)
-                folha["posicoes"][pos].append((rotulo, sufixo))
+                folha["contador"] = folha.get("contador", 0) + 1
+                folha["posicoes"][pos].append((rotulo, sufixo, folha["contador"]))
     return por_folha
 
 
@@ -63,11 +65,14 @@ def main():
                 b = l2[i] if i < len(l2) else None
                 if a and b:
                     estado = "resolvido-pela-imagem" if (numero, pos) in {(n, v) for (n, _), v in RESOLVIDAS.items()} else "lido-duas-vezes"
-                    posicoes.append({"posicao": pos, "rotulo": par(a[0], b[0]), "sufixo": par(a[1], b[1]), "estado": estado})
+                    posicoes.append({"posicao": pos, "rotulo": par(a[0], b[0]), "sufixo": par(a[1], b[1]),
+                                     "estado": estado, "ordem_de_leitura": b[2]})
                 else:
                     so = a or b
                     posicoes.append({"posicao": pos, "rotulo": so[0], "sufixo": so[1],
-                                     "estado": "so-leitor-1" if a else "so-leitor-2"})
+                                     "estado": "so-leitor-1" if a else "so-leitor-2", "ordem_de_leitura": so[2]})
+        # Ordem em que o leitor 2 leu a página: preserva a sequência das tabelas e das linhas.
+        posicoes.sort(key=lambda p: p["ordem_de_leitura"])
         saida.append({"folha": numero,
                       "conjunto": "holdout" if numero in HOLDOUT else "desenvolvimento",
                       "cabecalhos": {"leitor_1": f1["cabecalhos"], "leitor_2": f2["cabecalhos"]}
